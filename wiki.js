@@ -282,6 +282,17 @@
       const entries = parseGerman(page.text);
       if (!entries.length) continue;
       const real = entries.filter(e => !FORM_POS.test(e.pos));
+      // a real word beats an inflected form: "gift" (a form of giften) opens Gift, the noun
+      if (!real.length) {
+        const other = variants(page.title).find(x => x !== page.title);
+        const op = other ? await wikitext(DE_API, other) : null;
+        const oe = op ? parseGerman(op.text).filter(e => !FORM_POS.test(e.pos)) : [];
+        const base = entries.find(e => e.baseForm);
+        if (oe.length) {
+          oe.forEach(e => { e.syn = e.syn.filter(x => x.w !== op.title); e.ant = e.ant.filter(x => x.w !== op.title); });
+          return { title: op.title, entries: oe, alsoForm: base && base.baseForm !== op.title ? { form: page.title, base: base.baseForm } : null };
+        }
+      }
       if (!real.length) {
         const base = entries.find(e => e.baseForm);
         if (base && base.baseForm !== page.title) {

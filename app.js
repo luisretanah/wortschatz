@@ -48,13 +48,13 @@ const saveWords = () => store.set('words', words);
 const saveStats = () => store.set('stats', stats);
 
 function cachePut(q, r) {
-  cache[q.toLowerCase()] = { t: Date.now(), r };
+  cache['v2|' + q] = { t: Date.now(), r };  // exact spelling: Gift and gift are different words
   const keys = Object.keys(cache);
   if (keys.length > 160) keys.sort((a, b) => cache[a].t - cache[b].t).slice(0, keys.length - 160).forEach(k => delete cache[k]);
   store.set('cache', cache);
 }
 function cacheGet(q) {
-  const c = cache[q.toLowerCase()];
+  const c = cache['v2|' + q];
   return c && Date.now() - c.t < 30 * DAY ? c.r : null;
 }
 
@@ -481,6 +481,7 @@ function entryHTML(r, e, i) {
 
 function renderResult(r) {
   return (r.formOf ? `<p class="formof"><b>${esc(r.formOf.form)}</b> ist eine Form von <b>${esc(r.title)}</b>${r.formOf.info ? ` (${esc(r.formOf.info.replace(/ des (Verbs|Substantivs|Adjektivs) .*$/, ''))})` : ''}</p>` : '')
+    + (r.alsoForm ? `<p class="formof"><b>${esc(r.alsoForm.form)}</b> ist auch eine Form von <a href="#/suchen/${encodeURIComponent(r.alsoForm.base)}">${esc(r.alsoForm.base)}</a></p>` : '')
     + (r.also ? `<p class="formof">Gemeint war vielleicht: <a href="#/suchen/${encodeURIComponent(r.also)}">${esc(r.also)}</a></p>` : '')
     + r.entries.map((e, i) => entryHTML(r, e, i)).join('');
 }
@@ -735,41 +736,50 @@ async function renderPractice() {
   if (!location.hash.startsWith('#/ueben') || location.hash.split('/')[2]) return;
     const c = practiceCounts();
     const st = streak(), td = stats.days[today()] || 0;
+  backTo = '#/ueben';
+  const mix = ['bedeutung', 'luecken', 'artikel', 'regeln-quiz'].filter(k => k !== 'artikel' || c.nouns).filter(k => k === 'regeln-quiz' || c.meaning)[new Date().getDate() % 4] || 'regeln-quiz';
+  const daily = c.due ? 'karten' : mix;
   view.innerHTML = `<div class="head"><h1 class="page-title">Üben, <em>jeden Tag ein bisschen.</em></h1>
     <p class="page-sub">${td ? `Heute ${td} ${td === 1 ? 'Aufgabe' : 'Aufgaben'} geübt` : 'Heute noch nicht geübt'}${st > 1 ? ` · ${st} Tage in Folge` : ''}</p></div>
+    <button class="card today" data-go="${daily}"><div><h2>Heute üben</h2><p>${c.due ? 'Deine Karteikarten sind dran' : 'Eine gemischte Runde'}</p></div><span class="go-pill">Los</span></button>
+    <div class="lbl" style="margin-top:22px">Oder selbst wählen</div>
+    <button class="card mode" data-go="woerter"><span class="ico cards">${ICON.cards}</span><div><h2>Wörter</h2><p>Karteikarten, Bedeutung, Lückentext, eigener Satz</p></div><span class="chev">${ICON.chev}</span></button>
+    <button class="card mode" data-go="grammatik"><span class="ico tricks">der</span><div><h2>Grammatik</h2><p>Artikel, Formen, Satzbau wie USADO und je … desto</p></div><span class="chev">${ICON.chev}</span></button>`;
+  $$('[data-go]').forEach(b => b.onclick = () => go('#/ueben/' + b.dataset.go));
+  hydrate();
+}
+
+function wordsPage() {
+  backTo = '#/ueben/woerter';
+  const c = practiceCounts();
+  view.innerHTML = `<div class="session-top"><button class="round" id="quit" aria-label="Zurück">${ICON.x}</button><div class="progress" style="visibility:hidden"></div></div>
+    <div class="head"><h1 class="page-title">Wörter</h1><p class="page-sub">Welche Wörter? Wähl die Stufe.</p></div>
     <div class="seg level" role="group" aria-label="Stufe">${[[1, 'Leicht'], [2, 'Mittel'], [3, 'Schwer']].map(([k, n]) => `<button class="${(prefs.lvl || 2) === k ? 'on' : ''}" data-lvl="${k}" aria-pressed="${(prefs.lvl || 2) === k}">${n}</button>`).join('')}</div>
     <button class="card mode" data-go="karten" ${c.total ? '' : 'disabled'}>
       <span class="ico cards">${ICON.cards}</span><div><h2>Karteikarten</h2><p>${c.total ? `${c.due ? `Heute ${c.due} fällig` : 'Heute nichts fällig'}` : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
     ${c.total ? `<div class="dir">Zuerst zeigen:<div class="seg">${[['mix', 'Gemischt'], ['wb', 'Wort'], ['bw', 'Bedeutung']].map(([k, n]) => `<button class="${prefs.dir === k ? 'on' : ''}" data-dir="${k}">${n}</button>`).join('')}</div></div>` : ''}
-    <button class="card mode" data-go="artikel" style="margin-top:14px" ${c.nouns ? '' : 'disabled'}>
-      <span class="ico art3"><i style="background:var(--der)"></i><i style="background:var(--die)"></i><i style="background:var(--das)"></i></span>
-      <div><h2>der, die oder das?</h2><p>${c.nouns ? 'Den Artikel finden, mit Tipps' : 'Erst Nomen merken'}</p></div><span class="chev">${ICON.chev}</span></button>
-    <button class="card mode" data-go="bedeutung" ${c.meaning ? '' : 'disabled'}>
+    <button class="card mode" data-go="bedeutung" style="margin-top:14px" ${c.meaning ? '' : 'disabled'}>
       <span class="ico opts"><i></i><i></i><i class="on"></i><i></i></span><div><h2>Bedeutung wählen</h2><p>${c.meaning ? 'Was passt? Wähl ein Wort.' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
-    <button class="card mode" data-go="formen" ${c.forms ? '' : 'disabled'}>
-      <span class="ico gap">Pl.</span><div><h2>Formen üben</h2><p>${c.forms ? 'Plural, Vergangenheit, Komparativ' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
     <button class="card mode" data-go="luecken" ${c.cloze ? '' : 'disabled'}>
-      <span class="ico gap">a_c</span><div><h2>Lückentext</h2><p>${c.cloze ? `Das passende Wort im Satz ergänzen` : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
+      <span class="ico gap">a_c</span><div><h2>Lückentext</h2><p>${c.cloze ? 'Das passende Wort im Satz ergänzen' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
     <button class="card mode" data-go="satz" ${c.meaning ? '' : 'disabled'}>
-      <span class="ico pen">${ICON.pen}</span><div><h2>Eigener Satz</h2><p>${c.meaning ? 'Selbst schreiben und prüfen' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
-    <button class="card mode" data-go="regeln">
-      <span class="ico tricks">USA</span><div><h2>Grammatik</h2><p>Regeln leicht merken</p></div><span class="chev">${ICON.chev}</span></button>`;
+      <span class="ico pen">${ICON.pen}</span><div><h2>Eigener Satz</h2><p>${c.meaning ? 'Selbst schreiben und prüfen' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>`;
+  $('#quit').onclick = () => go('#/ueben');
   $$('[data-go]').forEach(b => b.onclick = () => go('#/ueben/' + b.dataset.go));
-  $$('[data-dir]').forEach(b => b.onclick = () => { prefs.dir = b.dataset.dir; store.set('prefs', prefs); renderPractice(); });
-  $$('[data-lvl]').forEach(b => b.onclick = () => { prefs.lvl = +b.dataset.lvl; store.set('prefs', prefs); renderPractice(); });
-  hydrate();
+  $$('[data-dir]').forEach(b => b.onclick = () => { prefs.dir = b.dataset.dir; store.set('prefs', prefs); wordsPage(); });
+  $$('[data-lvl]').forEach(b => b.onclick = () => { prefs.lvl = +b.dataset.lvl; store.set('prefs', prefs); wordsPage(); });
 }
-
+let backTo = '#/ueben';
 function countPractice() { stats.days[today()] = (stats.days[today()] || 0) + 1; saveStats(); }
 
 function sessionTop(i, n) {
   return `<div class="session-top"><button class="round" id="quit" aria-label="Üben beenden">${ICON.x}</button><div class="progress" role="progressbar" aria-valuenow="${i}" aria-valuemax="${n}"><i style="width:${Math.round(i / n * 100)}%"></i></div><span class="num">${Math.min(i + 1, n)} / ${n}</span></div>`;
 }
-function bindQuit() { $('#quit').onclick = () => go('#/ueben'); }
+function bindQuit() { $('#quit').onclick = () => go(backTo); }
 
 function doneScreen(title, statsHTML, again) {
   view.innerHTML = `<div class="done"><div class="glyph">${ICON.check.replace('class="i"', 'class="i" style="width:56px;height:56px;stroke-width:1.6"')}</div><div class="big">${title}</div>${statsHTML}
-    <div class="btn-row"><a class="btn" href="#/ueben">Fertig</a><button class="btn primary" id="again">Noch eine Runde</button></div></div>`;
+    <div class="btn-row"><a class="btn" href="${backTo}">Fertig</a><button class="btn primary" id="again">Noch eine Runde</button></div></div>`;
   $('#again').onclick = again;
 }
 
@@ -782,7 +792,8 @@ async function startSession(kind) {
   if (kind === 'formen') return formsSession();
   if (kind === 'bedeutung') return meaningSession();
   if (kind === 'satz') return sentenceSession();
-  if (kind === 'regeln') return rulesPage();
+  if (kind === 'woerter') return wordsPage();
+  if (kind === 'regeln' || kind === 'grammatik') return rulesPage();
   if (kind === 'regeln-quiz') return rulesQuiz();
   if (kind.startsWith('regeln-')) return rulesQuiz(kind.slice(7));
   go('#/ueben');
@@ -1139,21 +1150,34 @@ function verbItems() {
     { r: VERB_RULE, q: `${v} ${pr} + ___`, opts: [CASE[c], CASE[c === 'A' ? 'D' : 'A']], why: `${v} ${pr} + ${CASE[c]}`, kind: 'case' },
   ]);
 }
+const RULE_GROUPS = [
+  ['Satzbau', ['usado', 'nebensatz', 'tekamolo', 'nicht', 'paare', 'vergleich', 'umzu', 'passiv']],
+  ['Präpositionen und Fälle', ['verben', 'dogfu', 'dativ', 'wechsel', 'genitiv']],
+  ['Verben', ['vorsilben', 'perfekt']],
+];
 function rulesPage() {
+  backTo = '#/ueben/grammatik';
+  const c = practiceCounts();
   const card = (id, name, sub, body) => `<details class="card rcard" id="r-${id}"><summary><span><b>${esc(name)}</b><small>${esc(sub)}</small></span>${ICON.chev}</summary>${body}<button class="link-btn" data-one="${id}">Nur das üben</button></details>`;
-  const verbs = card('verben', 'Verben mit Präposition', 'warten auf, träumen von …',
-    ['A', 'D'].map(c => `<div class="vp-head">+ ${CASE[c]}</div><ul class="vp">${VP().filter(x => x[2] === c).map(([v, pr]) => `<li>${esc(v)} <b>${esc(pr)}</b></li>`).join('')}</ul>`).join('') +
+  const html = {};
+  html.verben = card('verben', 'Verben mit Präposition', 'warten auf, träumen von …',
+    ['A', 'D'].map(cs => `<div class="vp-head">+ ${CASE[cs]}</div><ul class="vp">${VP().filter(x => x[2] === cs).map(([v, pr]) => `<li>${esc(v)} <b>${esc(pr)}</b></li>`).join('')}</ul>`).join('') +
     `<p class="rule-tip">${esc(window.VERB_PREP_TIP || '')}</p>`);
-  const cards = RD().map(r => card(r.id, r.name, r.words.join(', '),
-    `<p class="rule-text">${esc(r.rule)}</p><p class="ex">${markEx(r.ex)}</p><p class="rule-tip">${esc(r.tip)}</p>`));
-  const at = RD().findIndex(r => r.id === 'passiv') + 1;
-  cards.splice(at || cards.length, 0, verbs);
+  RD().forEach(r => { html[r.id] = card(r.id, r.name, r.words.join(', '), `<p class="rule-text">${esc(r.rule)}</p><p class="ex">${markEx(r.ex)}</p><p class="rule-tip">${esc(r.tip)}</p>`); });
   view.innerHTML = `<div class="session-top"><button class="round" id="quit" aria-label="Zurück">${ICON.x}</button><div class="progress" style="visibility:hidden"></div></div>
-    <div class="head"><h1 class="page-title">Grammatik</h1><p class="page-sub">Regeln leicht merken. Tipp auf eine Regel.</p></div>
-    <button class="btn primary wide" id="all">Jetzt üben</button>
-    ${cards.join('')}`;
-  bindQuit();
+    <div class="head"><h1 class="page-title">Grammatik</h1><p class="page-sub">Tipp auf eine Regel, dann „Nur das üben“.</p></div>
+    <button class="btn primary wide" id="all">Alles gemischt üben</button>
+    <div class="lbl" style="margin-top:22px">Artikel und Formen</div>
+    <button class="card mode" data-go="artikel" ${c.nouns ? '' : 'disabled'}>
+      <span class="ico art3"><i style="background:var(--der)"></i><i style="background:var(--die)"></i><i style="background:var(--das)"></i></span>
+      <div><h2>der, die oder das?</h2><p>${c.nouns ? 'Den Artikel finden, mit Tipps' : 'Erst Nomen merken'}</p></div><span class="chev">${ICON.chev}</span></button>
+    <button class="card mode" data-go="formen" ${c.forms ? '' : 'disabled'}>
+      <span class="ico gap">Pl.</span><div><h2>Formen üben</h2><p>${c.forms ? 'Plural, Vergangenheit, Komparativ' : 'Erst Wörter merken'}</p></div><span class="chev">${ICON.chev}</span></button>
+    ${html.endungen || ''}
+    ${RULE_GROUPS.map(([name, ids]) => `<div class="lbl" style="margin-top:22px">${name}</div>${ids.map(id => html[id] || '').join('')}`).join('')}`;
+  $('#quit').onclick = () => go('#/ueben');
   $('#all').onclick = () => go('#/ueben/regeln-quiz');
+  $$('[data-go]').forEach(b => b.onclick = () => go('#/ueben/' + b.dataset.go));
   $$('[data-one]').forEach(b => b.onclick = () => go('#/ueben/regeln-' + b.dataset.one));
 }
 function rulesQuiz(only) {

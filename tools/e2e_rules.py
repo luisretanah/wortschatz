@@ -9,8 +9,8 @@ async def main():
         pg = await ctx.new_page(); errs = []
         pg.on('pageerror', lambda e: errs.append('PAGEERROR ' + str(e)))
         pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
-        await pg.goto(BASE + '#/ueben'); await pg.wait_for_selector('[data-go="regeln"]')
-        await pg.click('[data-go="regeln"]'); await pg.wait_for_selector('.card.rcard')
+        await pg.goto(BASE + '#/ueben'); await pg.wait_for_selector('[data-go="grammatik"]')
+        await pg.click('[data-go="grammatik"]'); await pg.wait_for_selector('.card.rcard')
         print('rules on page:', await pg.locator('.card.rcard').count())
         await pg.screenshot(path=f'{OUT}/r-page.png', full_page=True)
         await pg.click('#all')

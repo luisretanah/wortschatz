@@ -5,6 +5,9 @@ keep = {w['word'] for w in json.load(open(os.path.join(HERE, 'top_words.json')))
 keep |= {w['word'] for w in json.load(open(os.path.join(HERE, 'batches', 'b22.json')))}
 # hand-written fixes for everyday words the frequency mapping sent elsewhere ("pausen" -> pausen, not Pause)
 keep |= {w['w'] for w in json.load(open(os.path.join(HERE, 'out', 'b23_manual.json')))}
+# everyday nouns hidden behind a lowercase subtitle form (Sonne, Schule, Gift): hidden_nouns.py
+HIDDEN = json.load(open(os.path.join(HERE, 'hidden_nouns.json'))) if os.path.exists(os.path.join(HERE, 'hidden_nouns.json')) else []
+keep |= {w['word'] for w in HIDDEN}
 data = {}
 for p in sorted(glob.glob(os.path.join(HERE, 'out', '*.json'))):
     for it in json.load(open(p)):
@@ -18,6 +21,8 @@ RUDE = re.compile(r'grob|vulgär|Schimpfwort|beleidig|abwertend', re.I)
 info = {w['word']: (w['rank'], w['art'], w['pos']) for w in json.load(open(os.path.join(HERE, 'top_words.json')))}
 for w in json.load(open(os.path.join(HERE, 'batches', 'b22.json'))):
     info.setdefault(w['word'], (6000, w['art'], w['pos']))
+for w in HIDDEN:
+    info.setdefault(w['word'], (w['rank'], w['art'], 'noun'))
 POS = {'noun': 'n', 'verb': 'v', 'adj': 'a', 'adv': 'd'}
 pool = []
 for w, (m, x) in data.items():

@@ -12,7 +12,7 @@ async def main():
         await pg.goto(BASE + '#/suchen'); await pg.wait_for_selector('#wotd-body .def', timeout=20000)
         print('word of the day:', await pg.inner_text('#wotd-hw'), '|', (await pg.inner_text('#wotd-body .def'))[:60])
         await pg.screenshot(path=f'{OUT}/p-home.png')
-        await pg.goto(BASE + '#/ueben'); await pg.wait_for_selector('[data-lvl]')
+        await pg.goto(BASE + '#/ueben/woerter'); await pg.wait_for_selector('[data-lvl]')
         print('buttons above the cards:', await pg.locator('.seg.level button').count())
         await pg.screenshot(path=f'{OUT}/p-practice.png', full_page=True)
         for lvl in ('1', '3', '2'):

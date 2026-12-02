@@ -1,0 +1,5193 @@
+[
+{
+"word": "Ich",
+"rank": 1,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Plural selten",
+"der Geist einer Person, der sich selbst wahrnimmt"
+]
+},
+{
+"word": "Sie",
+"rank": 2,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Weibchen; ein weibliches Wesen"
+]
+},
+{
+"word": "Die",
+"rank": 7,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Halbleiter-Chip-Plättchen ohne (Plastik-/Keramik-)Gehäuse"
+]
+},
+{
+"word": "Mir",
+"rank": 18,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein orientalischer Teppich, der nach dem Mir-Muster geknüpft wurde"
+]
+},
+{
+"word": "Nein",
+"rank": 38,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"eine negative Antwort, eine endgültige Ablehnung"
+]
+},
+{
+"word": "Habe",
+"rank": 39,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"das, was man besitzt"
+]
+},
+{
+"word": "Hast",
+"rank": 49,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Ausführung von Tätigkeiten in großer Geschwindigkeit unter innerer Anspannung",
+"unüberlegte, vorschnelle Ausführung von Tätigkeiten"
+]
+},
+{
+"word": "Sein",
+"rank": 56,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"das Tatsächlich-vorhanden-Sein, Dasein, Existenz"
+]
+},
+{
+"word": "Nichts",
+"rank": 75,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Ort, an dem nichts existiert, Raum, der leer ist",
+"Gegenteil von Sein"
+]
+},
+{
+"word": "Man",
+"rank": 76,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"früheres persisches Gewichtsmaß, das zwischen zirka 3 (Tabrizer Man = 2,944 kg) und 6 (königliches Man = 5,888 kg) Kilogramm lag"
+]
+},
+{
+"word": "Muss",
+"rank": 77,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"etwas, das absolut notwendig ist"
+]
+},
+{
+"word": "Etwas",
+"rank": 83,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"etwas nicht näher Bestimmtes"
+]
+},
+{
+"word": "Mehr",
+"rank": 85,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"ein größerer Betrag, eine größere Anzahl oder Menge als vorher",
+"die relative oder absolute Mehrheit von Stimmen nach einer Wahl oder Abstimmung"
+]
+},
+{
+"word": "Einer",
+"rank": 114,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Boot, das nur für eine Person ausgelegt ist",
+"die erste Vorkommastelle im Dezimalsystem"
+]
+},
+{
+"word": "Okay",
+"rank": 118,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Erlaubnis zur Durchführung einer Handlung"
+]
+},
+{
+"word": "Frau",
+"rank": 153,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"erwachsener, weiblicher Mensch",
+"verheiratete Frau, Ehefrau"
+]
+},
+{
+"word": "Zwei",
+"rank": 169,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Eins und der Drei",
+"die Ziffer Zwei (2, ٢, 二, 貳)"
+]
+},
+{
+"word": "Liebe",
+"rank": 188,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"inniges Gefühl der Zuneigung für jemanden oder für etwas",
+"sexuell oder erotisch motivierte Neigung zu jemandem oder zu einer Sache"
+]
+},
+{
+"word": "Jemand",
+"rank": 192,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Individuum als handelndes Subjekt (insbesondere im Gegensatz zum Niemand)"
+]
+},
+{
+"word": "Paar",
+"rank": 200,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"zwei durch eine (wie auch immer geartete) Beziehung miteinander verbundene Menschen (Lebewesen); zwei Menschen in einer engen, persönlichen (intimen) Verbindung",
+"Zahlklassifikator für zwei gleiche, zusammengeführte, zusammengefügte, zusammengehörige, zusammengestellte, gruppierte Dinge"
+]
+},
+{
+"word": "Selbst",
+"rank": 209,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"die eigene Person in ihrer Gesamtheit"
+]
+},
+{
+"word": "Denke",
+"rank": 256,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine bestimmte Geisteshaltung"
+]
+},
+{
+"word": "Drei",
+"rank": 258,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Zwei und der Vier",
+"die Ziffer Drei (3, ٣, 三, 叄)"
+]
+},
+{
+"word": "Warte",
+"rank": 263,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Wartturm in einem mittelalterlichen Befestigungs- und Sicherungssystem",
+"höher gelegene Stelle, von der aus die Umgebung überblickt werden kann"
+]
+},
+{
+"word": "Niemand",
+"rank": 305,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person ohne viel Bedeutung; bedeutungslose Person; jemand, dem nicht viel Bedeutung geschenkt wird"
+]
+},
+{
+"word": "Mache",
+"rank": 357,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"übertriebene, unechte Darstellung, um sich selbst wichtig zu machen, um etwas besonders positiv erscheinen zu lassen",
+"Art der Ausführung"
+]
+},
+{
+"word": "Sage",
+"rank": 359,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"alte Erzählung unwahrer Ereignisse, welche oft historische Sachverhalte erklären soll oder auf solchen aufbaut"
+]
+},
+{
+"word": "All",
+"rank": 384,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Weltall"
+]
+},
+{
+"word": "Eins",
+"rank": 393,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen Null und Zwei",
+"die arabische Ziffer 1 oder die römische Ziffer Ⅰ (I)"
+]
+},
+{
+"word": "Bisschen",
+"rank": 400,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"kleiner Bissen"
+]
+},
+{
+"word": "Ruhe",
+"rank": 468,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Abwesenheit von Ablenkung, Störung, Geräusch und Bewegung; (fast völlige) Stille und Bewegungslosigkeit",
+"Zustand von Menschen und Tieren in beschaulicher Untätigkeit oder Entspannung"
+]
+},
+{
+"word": "Fünf",
+"rank": 490,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Vier und der Sechs",
+"die Ziffer Fünf (5, ٥, V (Ⅴ), 五, 伍)"
+]
+},
+{
+"word": "Erste",
+"rank": 493,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die eine Rang- oder Reihenfolge anführt"
+]
+},
+{
+"word": "Schau",
+"rank": 510,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"thematisch organisierte öffentliche Ausstellung",
+"öffentliche Aufführung eines Ereignisses"
+]
+},
+{
+"word": "Vier",
+"rank": 515,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Drei und der Fünf",
+"die Ziffer Vier (4, IIII, IV, ٤, 四, 肆)"
+]
+},
+{
+"word": "Schule",
+"rank": 559,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"öffentliche oder private Einrichtung/Anstalt für den Unterricht",
+"kurz für Schulgebäude/Unterrichtsgebäude; Gebäude, in dem der Schulunterricht erteilt wird"
+]
+},
+{
+"word": "Teil",
+"rank": 576,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"ein Element, Stück oder Teilmenge eines Ganzen",
+"ein Kleidungsstück"
+]
+},
+{
+"word": "Mensch",
+"rank": 578,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Lebewesen; Spezies, der Klasse der Säugetiere angehörend, die sich durch folgende besondere Eigenschaften auszeichnet: aufrechter Gang, Sprache, Erfindertum, Vorausdenken und Nachahmung",
+"[1] als einzelnes Individuum"
+]
+},
+{
+"word": "Rede",
+"rank": 616,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Ansprache, Vortrag vor anderen Personen",
+"Verwendung des Sprachsystems beim Schreiben oder Sprechen"
+]
+},
+{
+"word": "Papa",
+"rank": 617,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Kosewort zu Vater (als Anrede nur für den eigenen Vater)"
+]
+},
+{
+"word": "Zehn",
+"rank": 646,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neun und der Elf",
+"die (römische, chinesische, tamilische) Ziffer Zehn (X, 十/拾, ௰ …)"
+]
+},
+{
+"word": "Stunde",
+"rank": 650,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zeiteinheit, entspricht dem 24. Teil eines Tages",
+"Zeitpunkt, (ungenauer als unter ^([1]) gefasste) Zeitspanne: Augenblick, Moment"
+]
+},
+{
+"word": "Sechs",
+"rank": 657,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Fünf und der Sieben",
+"die Ziffer Sechs (6, ٦, 六, 陸)"
+]
+},
+{
+"word": "Stelle",
+"rank": 701,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"berufliche Anstellung; Arbeitsplatz",
+"Bezeichnung für den Teil einer Zahl"
+]
+},
+{
+"word": "Suche",
+"rank": 719,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Prozess der Lokalisierung eines gewünschten Objektes; Bemühung mit dem Ziel, etwas Bestimmtes zu finden"
+]
+},
+{
+"word": "Erde",
+"rank": 783,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der feste Boden, die Landoberfläche von ^([3])",
+"der lockere Bestandteil von ^([1]), das Erdreich"
+]
+},
+{
+"word": "Körper",
+"rank": 792,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Organismus eines Lebewesens in seiner Gesamtheit",
+"der Rumpf"
+]
+},
+{
+"word": "Schöne",
+"rank": 833,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"schöne weibliche Person"
+]
+},
+{
+"word": "Stimme",
+"rank": 848,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein mit dem Kehlkopf erzeugter Laut, um sich zu verständigen beziehungsweise sich verständlich zu machen; der typische Laut eines Tieres",
+"Fähigkeit zu Reden und zu Singen"
+]
+},
+{
+"word": "Acht",
+"rank": 903,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Sieben und der Neun; die Ziffer 8",
+"etwas, das der Form der Ziffer 8 ähnelt; Verformung (eines Rades)"
+]
+},
+{
+"word": "Nähe",
+"rank": 919,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"geringe räumliche Entfernung, von einem bestimmten Punkt aus gesehen",
+"eine Zeit, die (von einem bestimmten Zeitpunkt aus gesehen) nicht weit in der Zukunft liegt"
+]
+},
+{
+"word": "Hole",
+"rank": 925,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Ziel beim Golfspiel; Loch auf dem Grün, in das der Ball gespielt wird; die gesamte Spielbahn"
+]
+},
+{
+"word": "Sieben",
+"rank": 947,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Sechs und der Acht",
+"die Ziffer Sieben (7, ٧, 七, 柒)"
+]
+},
+{
+"word": "Ärger",
+"rank": 956,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"spontane, innere, emotionale Reaktion hochgradiger Unzufriedenheit auf eine Situation, eine Person oder eine Erinnerung, die der Verärgerte lieber anders gesehen hätte",
+"ein ärgerliches Erlebnis"
+]
+},
+{
+"word": "Agent",
+"rank": 975,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person, die Vermittlungsdienstleistungen für ihre Kunden erbringt, insbesondere für Künstler, Schriftsteller, Sportler; allgemein Vermittler, Handelsvertreter",
+"Person, die im Staatsauftrag oder im Auftrag einer Organisation im Geheimen tätig ist"
+]
+},
+{
+"word": "Gedanken",
+"rank": 991,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Vorgang des Denkens",
+"eine Erkenntnis"
+]
+},
+{
+"word": "Werd",
+"rank": 992,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"von Wasser umgebenes Stück Land (häufig von mehreren Flussarmen umflossen)"
+]
+},
+{
+"word": "Klappe",
+"rank": 1019,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorrichtung, die an einer Seite befestigt ist, bewegt werden kann und eine Öffnung verschließt",
+"Vorrichtung, die an einer Seite befestigt ist, bewegt werden kann und eine Öffnung verschließt / Mechanismus an Blasinstrumenten zum Öffnen und Schließen der Tonlöcher"
+]
+},
+{
+"word": "Tolle",
+"rank": 1058,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Frisur, bei der der lange vordere Haarschopf wellenartig nach oben gekämmt oder geföhnt wird"
+]
+},
+{
+"word": "Sucht",
+"rank": 1089,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Abhängigkeit von Substanzen oder Tätigkeiten",
+"starkes Verlangen"
+]
+},
+{
+"word": "Ehre",
+"rank": 1123,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"innere Würde, die ein Mensch sich selbst gegenüber empfindet",
+"Bezeugung der Hochachtung, die ein Mensch durch andere erfährt"
+]
+},
+{
+"word": "Süße",
+"rank": 1149,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"süßer Geschmack, Geruch",
+"das Süßsein"
+]
+},
+{
+"word": "Wunder",
+"rank": 1166,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"etwas, das über das alltägliche Verständnis hinausgeht; eine Überschreitung der anerkannten Naturgesetze"
+]
+},
+{
+"word": "Näher",
+"rank": 1169,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person, die (meist beruflich) näht"
+]
+},
+{
+"word": "Haut",
+"rank": 1193,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"größtes Sinnesorgan bei Menschen und Tieren, das gleichzeitig als Schutz des darunterliegenden Gewebes, Atmung, Wärmeregulierung und anderem dient",
+"Rohmaterial für Leder"
+]
+},
+{
+"word": "Wette",
+"rank": 1194,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine zwischen zwei oder mehr Personen getroffene Verabredung, wonach bei Eintreten oder Nichteintreten eines Ereignisses oder bei Nachweis der Gültigkeit oder Nichtgültigkeit einer Behauptung ein vereinbarter Einsatz zwischen den Personen wechselt"
+]
+},
+{
+"word": "Bleibe",
+"rank": 1216,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"vorübergehende Unterkunft"
+]
+},
+{
+"word": "Sonne",
+"rank": 1218,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der Erde nächster Stern, Zentrum unseres Sonnensystems",
+"Sonnenschein oder -licht"
+]
+},
+{
+"word": "Lust",
+"rank": 1259,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Verlangen, Wunsch nach etwas",
+"positives, zufriedenes Gefühl"
+]
+},
+{
+"word": "Anderer",
+"rank": 1302,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"von einer bestimmten Person unterschiedliche Person",
+"(dieselbe) Person, die sich (im Laufe der Zeit) verändert hat oder anders erscheint als zuvor"
+]
+},
+{
+"word": "Zweite",
+"rank": 1303,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person/Sache, die in einer Rang- oder Reihenfolge unmittelbar auf die Erste folgt"
+]
+},
+{
+"word": "Hau",
+"rank": 1316,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"heftiger Schlag mit einem Gegenstand",
+"Bereich in einem Wald, in dem Bäume gefällt werden"
+]
+},
+{
+"word": "Schritt",
+"rank": 1406,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Aufsetzen eines Fußes; das Schreiten",
+"Längenmaß, das sich aus dem Abstand der Füße beim Gehen ergibt"
+]
+},
+{
+"word": "Neun",
+"rank": 1415,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Acht und der Zehn",
+"die Ziffer Neun (9, ٩, 九, 玖)"
+]
+},
+{
+"word": "Stopp",
+"rank": 1446,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Haltestelle",
+"Pause, Unterbrechung (während einer Fahrt)"
+]
+},
+{
+"word": "Schlampe",
+"rank": 1448,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"unordentlich, liederliche, ungepflegte Person",
+"promiskuitive Frau"
+]
+},
+{
+"word": "Schöner",
+"rank": 1449,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"schöne Person"
+]
+},
+{
+"word": "Eis",
+"rank": 1480,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Wasser im festen Aggregatzustand; gefrorenes Wasser",
+"Speiseeis, eine gefrorene Süßspeise"
+]
+},
+{
+"word": "Falle",
+"rank": 1525,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorrichtung zum Fangen von Wildtieren",
+"Konstrukt zum Fangen, Festhalten, Überlisten, Hinterhalt"
+]
+},
+{
+"word": "Unterschied",
+"rank": 1598,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Nicht-Übereinstimmung zweier Objekte beziehungsweise Dinge",
+"einschätzende Unterscheidung von etwas; Abgrenzung zu etwas"
+]
+},
+{
+"word": "Wand",
+"rank": 1604,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Seite oder Fläche, die irgendeinen Raum oder Hohlkörper begrenzt",
+"(einzelne) senkrechte, steile Fläche"
+]
+},
+{
+"word": "Spreche",
+"rank": 1626,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Art und Weise zu sprechen; Sprechweise",
+"gesprochene Sprache, mündliche Form der Sprache"
+]
+},
+{
+"word": "Tommy",
+"rank": 1634,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Spitzname für den (einfachen) Soldaten (mit dem untersten Dienstgrad) der Streitkräfte des Vereinigten Königreichs Großbritannien und Nordirland im Ersten und Zweiten Weltkrieg"
+]
+},
+{
+"word": "Lüge",
+"rank": 1646,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"falsche Aussage, mit der andere bewusst getäuscht werden sollen"
+]
+},
+{
+"word": "Bombe",
+"rank": 1695,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Kampfmittel, das eine Explosion verursacht (selbst explodiert)",
+"bei einen Vulkanausbruch herausgeschleuderter Pyroklast mit einem Durchmesser von mehr als 64 mm"
+]
+},
+{
+"word": "Heilige",
+"rank": 1719,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche, als heilig verehrte Person",
+"rechtschaffene, tugendhafte weibliche Person"
+]
+},
+{
+"word": "Fräulein",
+"rank": 1759,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"unverheiratete Frau",
+"Titel, Anrede, Namenszusatz für ein Fräulein^([1])"
+]
+},
+{
+"word": "Runde",
+"rank": 1773,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"das Absolvieren eines Weges, der wieder an seinen Ausgangspunkt zurückkehrt",
+"ein kleiner zusammengehöriger Personenkreis"
+]
+},
+{
+"word": "Weiße",
+"rank": 1798,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"hellhäutige weibliche Person; Angehörige der weißen Rasse",
+"Weizenbier"
+]
+},
+{
+"word": "Reihe",
+"rank": 1906,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"etwas geradlinig Angeordnetes",
+"eine bestimmte Abfolge, Anzahl, Reihenfolge"
+]
+},
+{
+"word": "Rechte",
+"rank": 1938,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"die rechts gelegene Hand",
+"ein Schlag, ein Treffer mit der rechten Hand"
+]
+},
+{
+"word": "Griff",
+"rank": 1975,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"derjenige Teil eines Gegenstandes, der dafür vorgesehen ist, dass man ihn ergreift, wenn man den Gegenstand benutzt",
+"das Greifen, Zugreifen, Anpacken"
+]
+},
+{
+"word": "Wache",
+"rank": 1998,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Beobachtung von jemandem oder etwas zwecks Kontrolle oder zur Erhöhung der Sicherheit",
+"Dienststelle der Polizei oder Feuerwehr"
+]
+},
+{
+"word": "Knie",
+"rank": 2001,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"vorderer Teil des Kniegelenks beim Menschen und anderen Säugetieren",
+"an einem Hosenbein oder Strumpf, die Stelle, an der sich das Knie^([1]) befindet"
+]
+},
+{
+"word": "Pfund",
+"rank": 2070,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Maßeinheit der Masse für zirka beziehungsweise genau 500 Gramm",
+"453,59237 Gramm"
+]
+},
+{
+"word": "Trage",
+"rank": 2117,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine waagerechte Liege mit Griffen an den Enden, um einen Liegenden zu transportieren"
+]
+},
+{
+"word": "Hexe",
+"rank": 2142,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"weibliches, bösgesinntes und dämonisches Märchen- oder Sagenwesen zumeist in Gestalt einer hässlichen, zauberkräftigen Greisin mit einem Buckel und einer langen, krummen Nase, die Schadenszauber auf den Menschen ausüben kann und mit dem Teufel durch einen Pakt oder Buhlschaft verbündet ist",
+"(weibliche) Person, die angeblich Zauberkräfte besitzen und mit dem Teufel verbündet sein soll"
+]
+},
+{
+"word": "Post",
+"rank": 2200,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Infrastruktur, mit deren Hilfe Informationen oder Gegenstände befördert werden",
+"Logistikunternehmen (oder früher -Behörden), welche die Post-Infrastruktur^([1]) betreiben"
+]
+},
+{
+"word": "Flucht",
+"rank": 2216,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"rasches Entfliehen von einer Sache, die Gefahr oder Unglück verheißt",
+"das Befreien von einem Zwang oder einer negativen Situation"
+]
+},
+{
+"word": "Trottel",
+"rank": 2226,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"schwachsinniger Mensch, ein unter Kretinismus leidender Mensch",
+"ein nicht sehr kluger oder nur wenig gebildeter, einfältiger Mensch"
+]
+},
+{
+"word": "Zwölf",
+"rank": 2268,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen Elf und Dreizehn",
+"die oberste „Ziffer“ (Markierung) an einer Uhr (XII, 12 oder nur ein Strich)"
+]
+},
+{
+"word": "Schrieb",
+"rank": 2270,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"schriftliche Nachricht"
+]
+},
+{
+"word": "Hure",
+"rank": 2288,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Frau, die für Geld sexuelle Handlungen vornimmt; Prostituierte",
+"Frau, die als moralisch leichtfertig angesehen wird, weil sie außerehelich oder wahllos mit Männern geschlechtlich verkehrt"
+]
+},
+{
+"word": "Leichter",
+"rank": 2330,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"oben offenes Wasserfahrzeug ohne Antrieb"
+]
+},
+{
+"word": "Dritte",
+"rank": 2336,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die in einer Rang- oder Reihenfolge nach dem oder der Zweiten steht"
+]
+},
+{
+"word": "Presse",
+"rank": 2339,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerät, das zum Pressen dient",
+"Gesamtheit der Zeitungen und Zeitschriften sowie deren Mitarbeiter und Angestellte"
+]
+},
+{
+"word": "Schreibe",
+"rank": 2362,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Art, Stil sich schriftlich auszudrücken",
+"geschriebene Sprache"
+]
+},
+{
+"word": "Bastard",
+"rank": 2421,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"uneheliches Kind, besonders eines gesellschaftlich hoch gestellten Vaters und einer Mutter aus niedrigerem Stand",
+"verabscheuter Mensch beziehungsweise Mistkerl"
+]
+},
+{
+"word": "Trug",
+"rank": 2431,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"das absichtliche Erwecken eines falschen Eindrucks, absichtliches in die Irre Führen",
+"getäuschte Sinneswahrnehmung; Wahrnehmung von etwas, das nicht vorhanden ist"
+]
+},
+{
+"word": "Rate",
+"rank": 2433,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"in Prozent ausgedrücktes Verhältnis zwischen zwei Größen",
+"fester Satz der Abzahlung von Krediten"
+]
+},
+{
+"word": "Schnauze",
+"rank": 2436,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"vorspringender Maul- und Nasenbereich bei Tieren",
+"Mund"
+]
+},
+{
+"word": "Decke",
+"rank": 2483,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"geschlossene Oberfläche",
+"großes, wärmendes Stück Stoff"
+]
+},
+{
+"word": "Ross",
+"rank": 2506,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"edles Pferd, besonders zum Reiten",
+"Pferd, Hauspferd"
+]
+},
+{
+"word": "Strafe",
+"rank": 2519,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sanktion, wegen Fehlverhalten erhaltene Reaktion",
+"Geldstrafe"
+]
+},
+{
+"word": "Schwere",
+"rank": 2560,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Eigenschaft, ein (hohes) Gewicht zu haben",
+"Schwerkraft"
+]
+},
+{
+"word": "Schiffe",
+"rank": 2584,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"flüssiges Ausscheidungsprodukt der Harnblase"
+]
+},
+{
+"word": "Spitze",
+"rank": 2588,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der oberste, schmal zulaufende Teil eines Gegenstandes oder einer Formation",
+"der höchste Punkt eines Berges"
+]
+},
+{
+"word": "Esse",
+"rank": 2595,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Rauchfang über dem Herd",
+"bauliche Vorrichtung zum Abführen des Rauchs"
+]
+},
+{
+"word": "Melde",
+"rank": 2628,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Nachricht, das Gemeldete, Mitteilung",
+"die Pflanzengattung der Atriplex (deutsch: Melden) in der Familie der Fuchsschwanzgewächse"
+]
+},
+{
+"word": "Null",
+"rank": 2635,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die ganze (und je nach Definition natürliche) Zahl vor der Eins; die Kardinalität der leeren Menge",
+"die Ziffer Null (0 – in Fremdsprachen auch: ٠, 零, 〇)"
+]
+},
+{
+"word": "Pater",
+"rank": 2662,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Anrede für Priester, insbesondere Ordenspriester",
+"metonymisch: die Person selbst Ordenspriester"
+]
+},
+{
+"word": "Angel",
+"rank": 2703,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"längliches Gerät für den Fischfang",
+"zumeist metallener Stift, der, in einen Griffpunkt gelegt, eine stabile Drehbewegung ermöglicht"
+]
+},
+{
+"word": "Tausend",
+"rank": 2709,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die Zahl eintausend"
+]
+},
+{
+"word": "Frische",
+"rank": 2720,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"als angenehm empfundene kühlende Wirkung",
+"ein Zustand, in dem noch keine (unerwünschten) Alterungs- oder Verfallsprozesse eingesetzt haben"
+]
+},
+{
+"word": "Fliege",
+"rank": 2725,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"fliegendes Insekt der Unterordnung Fliegen (Brachycera)",
+"Kleidungsstück, das überwiegend von Männern um den Hals getragen wird"
+]
+},
+{
+"word": "Ficken",
+"rank": 2732,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"sexueller Verkehr"
+]
+},
+{
+"word": "Stärke",
+"rank": 2773,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Kraft, Macht, Potenz, Vermögen, insbesondere",
+"Kraft, Macht, Potenz, Vermögen, insbesondere / (besonders ausgeprägte) Fähigkeit oder Fertigkeit"
+]
+},
+{
+"word": "Klang",
+"rank": 2802,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"die Art, wie etwas klingt",
+"Ton oder Geräusch, als musikalisch empfunden"
+]
+},
+{
+"word": "Schnitt",
+"rank": 2874,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"der Durchschnitt zweier Mengen, also die Menge aller beiden gemeinsamen Elemente (Punkte, wenn es sich um Punktmengen handelt)",
+"zeichnerische maßstäbliche Darstellung einer durch die Längs- oder Querachse gehenden Schnittfläche von Bauteilen (Längsschnitt, Querschnitt)"
+]
+},
+{
+"word": "Fresse",
+"rank": 2973,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Mund",
+"Gesicht"
+]
+},
+{
+"word": "Zeuge",
+"rank": 2980,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"eine Person, die etwas Bestimmtes gesehen oder auf andere Art wahrgenommen hat und dies auch bestätigen kann/könnte"
+]
+},
+{
+"word": "Führe",
+"rank": 2987,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"genau beschriebene Strecke (zum Gipfel, für eine Felswand)"
+]
+},
+{
+"word": "Probe",
+"rank": 3034,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"das Einstudieren bei aufführenden Künsten",
+"die Untersuchung auf bestimmte Eigenschaften oder deren Prüfung"
+]
+},
+{
+"word": "Elf",
+"rank": 3087,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"keltische und germanische Märchen- und Sagengestalt; Naturgeist mit guter oder schlechter Gesinnung",
+"menschenähnliches Wesen eher guter Gesinnung"
+]
+},
+{
+"word": "Viertel",
+"rank": 3115,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"ein Teil von etwas durch vier geteiltem; 25 Prozent (%) von etwas",
+"eine Wohngegend, ein Quartier; ein Häuserblock"
+]
+},
+{
+"word": "Schwachsinn",
+"rank": 3142,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"geistige Behinderung, bei der ein Intelligenzquotient von unter 70 vorliegt",
+"etwas Unsinniges"
+]
+},
+{
+"word": "Hundert",
+"rank": 3151,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neunundneunzig und der Hunderteins"
+]
+},
+{
+"word": "Dusche",
+"rank": 3226,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Einrichtung, meist im Badezimmer, die das Wasser aus größerer Höhe auf den Körper fallen lässt und so das schnelle Waschen des Körpers erlaubt",
+"der Vorgang des Waschens unter einer Dusche^([1])"
+]
+},
+{
+"word": "Lese",
+"rank": 3352,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Entnahme von Früchten (besonders von Weintrauben) zur Erzeugung von Lebensmitteln",
+"Umsetzung gedruckter Texte zu hörbaren vor Publikum"
+]
+},
+{
+"word": "Stahl",
+"rank": 3353,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"metallische Legierung, deren Hauptbestandteil Eisen ist; der Kohlenstoffgehalt liegt zwischen 0,02% und 2,06%.",
+"kurze zweischneidige, blanke Stichwaffe (Dolch, Schwert, Messer oder Ähnliches)"
+]
+},
+{
+"word": "Höhle",
+"rank": 3429,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"durch natürliche Prozesse entstandener, für Menschen zugänglicher hohler Raum in der Erdkruste, der relativ nah an der Oberfläche ist und teilweise oder ganz von Gestein umgeben ist",
+"Erdloch oder -tunnel, meist als Behausung für Tiere, Wohnung"
+]
+},
+{
+"word": "Nix",
+"rank": 3470,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Wassergeist",
+"Mond Plutos"
+]
+},
+{
+"word": "Mauer",
+"rank": 3476,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Wand eines Gebäudes aus Stein, Beton oder auch Lehm",
+"Bauwerk in Form einer freistehenden Wand (manchmal mit einem Gang darin)"
+]
+},
+{
+"word": "Eile",
+"rank": 3507,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Verhalten oder Situation, etwas dringend erledigen zu müssen"
+]
+},
+{
+"word": "Schütze",
+"rank": 3562,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"jemand, dessen Tätigkeit das Schießen ist",
+"Person, die einen Schuss aus einer Waffe abgegeben hat"
+]
+},
+{
+"word": "Kette",
+"rank": 3571,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Reihe aus beweglichen, ineinandergefügten Gliedern",
+"Schmuckstück aus [1]"
+]
+},
+{
+"word": "Vögeln",
+"rank": 3592,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"die Ausübung von Geschlechtsverkehr"
+]
+},
+{
+"word": "Heiliger",
+"rank": 3610,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"als heilig verehrte Person",
+"rechtschaffene, tugendhafte männliche Person"
+]
+},
+{
+"word": "Jünger",
+"rank": 3689,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"einer der zunächst zwölf Männer, die Schüler und Anhänger von Jesus waren und die später als Apostel das Evangelium verkündeten",
+"jemand, der von einer Sache oder einer Person überzeugt ist und dieser anhängt; jemand, der ein Schüler einer Person ist"
+]
+},
+{
+"word": "Stille",
+"rank": 3794,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die Abwesenheit von akustischen Signalen wie Lärm, Musik, Geräusch",
+"die Abwesenheit von Bewegung, Zustand des Stillseins"
+]
+},
+{
+"word": "Linke",
+"rank": 3808,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"die links gelegene Hand",
+"Gruppe politisch Aktiver, die dem linken Spektrum zugerechnet werden"
+]
+},
+{
+"word": "Schwäche",
+"rank": 3813,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"mangelnde körperliche oder geistige Kraft",
+"charakterlicher Mangel"
+]
+},
+{
+"word": "Leere",
+"rank": 3831,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zustand einer Gegend/eines Raumes, nichts zu enthalten",
+"Gefühl einer Person, nichts zu haben, das sie erfüllt"
+]
+},
+{
+"word": "Leib",
+"rank": 3892,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"lebendiger Körper von Mensch oder Tier",
+"Körper ohne Kopf und Gliedmaßen: Rumpf"
+]
+},
+{
+"word": "Knarre",
+"rank": 3905,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"hölzernes Lärm- und Musikinstrument, teilweise auch aus Kunststoff hergestellt",
+"Schraubwerkzeug, das aus Handhebel mit aufgesetztem, austauschbarem Werkzeugteil besteht"
+]
+},
+{
+"word": "Beute",
+"rank": 3991,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"durch Diebstahl, Raub oder Plünderung angeeignete Güter",
+"von Jägern getötete Tiere"
+]
+},
+{
+"word": "Weißer",
+"rank": 4056,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Mensch heller Hautfarbe; auch als Teil von rassistischen Weltanschauungen: Angehöriger der „weißen Rasse“"
+]
+},
+{
+"word": "Strecke",
+"rank": 4063,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Stück eines Weges",
+"beidseitig begrenzte gerade Linie"
+]
+},
+{
+"word": "Passe",
+"rank": 4100,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"das im hinteren Schulterbereich von Hemden eingenähte Stoffstück, das Rücken- und Vorderteil miteinander verbindet",
+"„vorderer, das Gesicht schützender Rand am Damenhut“"
+]
+},
+{
+"word": "Dicke",
+"rank": 4134,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Ausdehnung einer länglichen oder flächigen Struktur senkrecht zur längsten Achse"
+]
+},
+{
+"word": "Bete",
+"rank": 4160,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"artenreiches Rübengewächs, meist Rote Bete ‘rote Rübe’"
+]
+},
+{
+"word": "Verdächtige",
+"rank": 4161,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die verdächtigt wird, etwas getan zu haben, wobei man noch nicht weiß, ob die Person das tatsächlich getan hat"
+]
+},
+{
+"word": "Schlief",
+"rank": 4214,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"unausgebackene Masse, noch rohe Stelle"
+]
+},
+{
+"word": "Begriff",
+"rank": 4222,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"gedankliche oder semantische Einheit als Konzept, das alle Merkmale eines Gegenstandes oder Sachverhaltes vereint; man bezeichnet durch ein Symbol (Wort oder Wortgruppe) einen Begriff, mit dem man über eine Realität (Ding oder Idee) spricht",
+"eine klare Vorstellung"
+]
+},
+{
+"word": "Freier",
+"rank": 4270,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Mann, der eine Frau umwirbt, um sie zu heiraten",
+"männlicher Kunde einer Prostituierten oder eines Strichjungen"
+]
+},
+{
+"word": "Laute",
+"rank": 4277,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Saiteninstrument mit birnenförmigem Korpus und angesetztem Hals"
+]
+},
+{
+"word": "Furcht",
+"rank": 4310,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Emotion angesichts drohender Gefahr"
+]
+},
+{
+"word": "Summe",
+"rank": 4575,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Ergebnis einer Addition mehrerer Zahlen",
+"bestimmte Menge Geld"
+]
+},
+{
+"word": "Lade",
+"rank": 4576,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kastenartiges Fach in einem Möbelstück, das herausziehbar ist",
+"verschließbares, kastenartiges Behältnis"
+]
+},
+{
+"word": "Liege",
+"rank": 4591,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"flaches Möbelstück, auf dem man liegen und ruhen kann"
+]
+},
+{
+"word": "Grüne",
+"rank": 4627,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"in der freien Natur, in die freie Natur"
+]
+},
+{
+"word": "Trank",
+"rank": 4640,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"flüssiges Nahrungsmittel"
+]
+},
+{
+"word": "Bestand",
+"rank": 4697,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Menge von vorhandenen Gegenständen",
+"fortdauernde Existenz von etwas"
+]
+},
+{
+"word": "Achte",
+"rank": 4716,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Synonym für den Monat August im kaufmännischen und Verwaltungsbereich"
+]
+},
+{
+"word": "Avenue",
+"rank": 4722,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Straße, die zu einem bestimmten Ort führt",
+"Prachtstraße in einer Stadt, die mit Bäumen bepflanzt ist"
+]
+},
+{
+"word": "Schnelle",
+"rank": 4744,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"(hohe) Geschwindigkeit beim Zurücklegen einer Strecke oder Erledigen einer Sache",
+"Gerät zum Schnellen/Wegschleudern von etwas"
+]
+},
+{
+"word": "Socken",
+"rank": 4757,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Socke"
+]
+},
+{
+"word": "Stufe",
+"rank": 4796,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"meist einzelner Teil einer Treppe, der zum Höher- oder Tiefersteigen dient, Trittfläche",
+"einzelner Abschnitt einer Erscheinung, Entwicklung, Skala oder eines Systems"
+]
+},
+{
+"word": "Klinge",
+"rank": 4825,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"flacher, geschärfter Teil diverser Werkzeuge (zum Beispiel Beil, Sichel, Sense) und Waffen (Messer, Dolch, Axt), welcher die Schneide enthält",
+"Waffe, welche einen länglichen, flachen, geschärften Part besitzt"
+]
+},
+{
+"word": "Schließe",
+"rank": 4852,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"metallische Verschlussvorrichtung, etwa für Schmuckstücke, Gürtel oder Bücher"
+]
+},
+{
+"word": "Leine",
+"rank": 4892,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"längere feste Schnur, an der etwas festgemacht wird oder mit der etwas festgemacht wird; dünnes Seil"
+]
+},
+{
+"word": "Klage",
+"rank": 4952,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"sprachlich gefasste Äußerung unlustvoller Gefühle von Schmerz, Leid oder Trauer, etwa über den Tod eines Menschen",
+"sprachlich gefasste Äußerung unlustvoller Gefühle von Enttäuschung, Unzufriedenheit, Ärger oder Ressentiment, mit Implikationen von Kritik oder Schelte"
+]
+},
+{
+"word": "Betrieb",
+"rank": 4983,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"produktive Tätigkeit, Geschäftigkeit",
+"Ort, Gesellschaft, Firma, Produktionsstätte, wo man produktive Tätigkeit ausführt"
+]
+},
+{
+"word": "Fette",
+"rank": 5003,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die sehr fett ist"
+]
+},
+{
+"word": "Zwang",
+"rank": 5014,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"innerer oder äußerer Druck, etwas zu tun"
+]
+},
+{
+"word": "Schoss",
+"rank": 5024,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"langer, gerader, meist junger Trieb einer Pflanze"
+]
+},
+{
+"word": "Pfeife",
+"rank": 5214,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerät zum Erzeugen von Tönen, bei dem Luft in der Regel über eine Kante geblasen wird",
+"die Hupe von Schiffen und Lokomotiven"
+]
+},
+{
+"word": "Nadel",
+"rank": 5225,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"längliches, dünnes Werkzeug mit Spitze, je nach Verwendungszweck unterschiedlich geformt",
+"das nadelförmig umgebildete Blatt des Nadelbaums"
+]
+},
+{
+"word": "Zwanzig",
+"rank": 5321,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neunzehn und der Einundzwanzig",
+"etwas/jemand mit der Zahl/Nummer"
+]
+},
+{
+"word": "Riss",
+"rank": 5351,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Trennungsspalt, der durch das Zerreißen eines materiellen Gegenstandes entsteht",
+"schmerzende Trennung im psychischen Bereich"
+]
+},
+{
+"word": "Spritze",
+"rank": 5484,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"medizinisches Gerät, um Flüssigkeiten in einen Körper zu injizieren",
+"Vorgang der Injektion einer Flüssigkeit in einen Körper"
+]
+},
+{
+"word": "Loser",
+"rank": 5488,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Jugendsprache, Verlierer, Versager",
+"Trottel"
+]
+},
+{
+"word": "Schneide",
+"rank": 5496,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die schneidende Kante eines Werkzeugs (Messer, Schere und so weiter) oder einer Waffe",
+"die sichtbare Kante der Lamellen"
+]
+},
+{
+"word": "Leite",
+"rank": 5628,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gelände, das (stark) abschüssig ist"
+]
+},
+{
+"word": "Bot",
+"rank": 5709,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Computerprogramm, das meist kleine aber häufig auftretende Aufgaben erfüllt, zum Beispiel Fehler behebt",
+"Tempelraum, heiligstes Gebäude in einem Wat, einer buddhistischen Tempelanlage"
+]
+},
+{
+"word": "Drehe",
+"rank": 5784,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"nähere Umgebung eines Ortes oder dergleichen"
+]
+},
+{
+"word": "Dicker",
+"rank": 5793,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"korpulente männliche Person",
+"Kosename für eine dicke männliche Person, ein dickes männliches Tier"
+]
+},
+{
+"word": "Angesicht",
+"rank": 5851,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"menschliches Gesicht",
+"direkte Sichtverbindung zu etwas beziehungsweise Erwartung von etwas Vorsehbarem"
+]
+},
+{
+"word": "Feste",
+"rank": 5863,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"veraltet, dichterisch:",
+"Burg, Festung"
+]
+},
+{
+"word": "Schalte",
+"rank": 5868,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"innerhalb einer Radio-/Fernsehsendung (live) hergestellte Verbindung zu einem Reporter/einer Reporterin an einem anderen Ort"
+]
+},
+{
+"word": "Irrer",
+"rank": 5942,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"(männliche^☆) Person, die an einer Psychose leidet, die verrückt ist"
+]
+},
+{
+"word": "Schenke",
+"rank": 5996,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kleiner Alkohol-Ausschank-Betrieb"
+]
+},
+{
+"word": "Kacke",
+"rank": 6010,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"meist feste Ausscheidung des Darmes, Kot",
+"widrige, belastende Dinge/Umstände"
+]
+},
+{
+"word": "Wuchs",
+"rank": 6111,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"die Entwicklung, das Größerwerden von Pflanzen, Tieren, Menschen",
+"die Art, das Erscheinungsbild von etwas Gewachsenem"
+]
+},
+{
+"word": "Kürze",
+"rank": 6157,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sparsamkeit mit Worten",
+"ein kleiner Zeitraum"
+]
+},
+{
+"word": "Flagge",
+"rank": 6248,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"an einer Leine befestigte Fahne als Hoheits- oder Ehrenzeichen eines Staates",
+"Erkennungszeichen und Verständigungsmittel"
+]
+},
+{
+"word": "Seife",
+"rank": 6304,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein wasserlösliches Reinigungsmittel für Körperhygiene",
+"Salz einer Fettsäure"
+]
+},
+{
+"word": "Steige",
+"rank": 6450,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"befahrbarer steiler Straßen- oder Wegabschnitt",
+"Packmittel aus Holz, Kunststoff oder Pappe mit Stapelhilfen"
+]
+},
+{
+"word": "Gewann",
+"rank": 6458,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"die Ackergrenze, an der der Pflug gewendet wird",
+"die Gesamtheit aller Felder, die an eine gemeinsame Grenzlinie reichen (also die durch alle Pflugwenden bestimmte Feldfläche)"
+]
+},
+{
+"word": "Non",
+"rank": 6498,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"liturgisches Gebet zur neunten Stunde (um etwa 15 Uhr), der Todesstunde Christi"
+]
+},
+{
+"word": "Eisen",
+"rank": 6526,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"chemisches Element, silberweißes, bei Feuchtigkeit leicht oxidierendes Metall",
+"Gegenstand aus Eisen oder aus Eisenverbindungen"
+]
+},
+{
+"word": "Ernte",
+"rank": 6536,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"sämtliche Arbeiten, die zum Einbringen landwirtschaftlicher Gewächse und Früchte notwendig sind",
+"Ertrag der Ernte^([1])"
+]
+},
+{
+"word": "Wärme",
+"rank": 6558,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zustand des Warmseins, Besitz einer mäßig hohen Temperatur",
+"über eine Systemgrenze hinweg transportierte thermische Energie"
+]
+},
+{
+"word": "Klemme",
+"rank": 6561,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Werkzeug oder Vorrichtung um etwas zu klemmen, anzuklemmen, festzuklemmen, zuzuklemmen",
+"schwierige Situation"
+]
+},
+{
+"word": "Spinne",
+"rank": 6578,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kleines achtbeiniges Tier, das häufig Fäden spinnt"
+]
+},
+{
+"word": "Gitter",
+"rank": 6593,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Geflecht, meist aus Draht, Stahl oder Holz",
+"Elektrode einer Elektronenröhre"
+]
+},
+{
+"word": "Welle",
+"rank": 6605,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Erhebung von Wasser",
+"Art der Energieausbreitung, zum Beispiel des Schalls oder Lichts"
+]
+},
+{
+"word": "Lehre",
+"rank": 6618,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"sprachliche Darstellung eines Wissensgebietes in Lehrbüchern oder Vorträgen",
+"Ausbildung, in der man durch Anleitung und Unterweisung Wissen und Können erwirbt"
+]
+},
+{
+"word": "Karre",
+"rank": 6674,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Transportfläche auf Rädern ohne eigenen Antrieb",
+"umgangssprachlich bis Slang; oft abfällig: Automobil"
+]
+},
+{
+"word": "Bedarf",
+"rank": 6676,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"etwas, das gebraucht wird"
+]
+},
+{
+"word": "Messe",
+"rank": 6687,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"katholische Gottesdienstform, die aus Wortgottesdienst und Eucharistiefeier besteht",
+"Musikgattung, in der Texte der religiösen Messe vertont werden"
+]
+},
+{
+"word": "Anwesen",
+"rank": 6688,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Gesamtheit eines zusammenhängenden Immobilienbesitzes; als Wohnsitz genutztes, bebautes Grundstück"
+]
+},
+{
+"word": "Fotze",
+"rank": 6717,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"weibliches Geschlechtsorgan (Vulva)",
+"ein vulgäres Schimpfwort für eine Frau"
+]
+},
+{
+"word": "Pflanze",
+"rank": 6909,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eukaryotischer Organismus, der meist in der Lage ist, Photosynthese zu betreiben",
+"eigenartiger, ungeratener Mensch"
+]
+},
+{
+"word": "Schere",
+"rank": 6974,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerät zum Schneiden von Papier und anderer dünner Materialien",
+"Organ zum Greifen bei Krebstieren"
+]
+},
+{
+"word": "Kampagne",
+"rank": 6975,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Feldzug",
+"Aktion für oder gegen etwas oder jemanden, meist kurzzeitig"
+]
+},
+{
+"word": "Lache",
+"rank": 7012,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kleine, temporäre Ansammlung von Flüssigkeit auf dem Boden, kleinste Form des Stillgewässers"
+]
+},
+{
+"word": "Wende",
+"rank": 7024,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"einschneidende Veränderung, Umbruch",
+"friedliche Revolution 1989 in mehreren Ostblock-Ländern, insbesondere die Wende in der DDR"
+]
+},
+{
+"word": "Geschwister",
+"rank": 7036,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Gesamtheit der Schwestern",
+"die Gesamtheit der Brüder und Schwestern einer Generation, Kinder derselben Eltern"
+]
+},
+{
+"word": "Schiss",
+"rank": 7099,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"der Vorgang des Ausscheidens von Kot",
+"ausgeschiedener Kot"
+]
+},
+{
+"word": "Verdächtiger",
+"rank": 7151,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Person, die verdächtigt wird, etwas getan zu haben, wobei man noch nicht weiß, ob die Person das tatsächlich getan hat"
+]
+},
+{
+"word": "Strich",
+"rank": 7164,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"eine in der Regel von einem Schreibgerät gezogene meist kurze unregelmäßige Linie",
+"den linienförmigen Abrieb eines farbgebenden Gegenstandes"
+]
+},
+{
+"word": "Blase",
+"rank": 7204,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Harnblase",
+"ein Gas in einer Flüssigkeit (Gasblase)"
+]
+},
+{
+"word": "Obst",
+"rank": 7235,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"roh essbare, meist saftige Früchte, die von Bäumen, Sträuchern und mehrjährigen Stauden stammen, mit überwiegend süßlichem oder säuerlichem, „fruchtigem“ Geschmack"
+]
+},
+{
+"word": "Enge",
+"rank": 7240,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Mangel an Raum",
+"schmaler Streifen von Land oder Wasser, Pass"
+]
+},
+{
+"word": "Moses",
+"rank": 7364,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"jüngstes Mitglied des Personals auf einem Schiff, das den niedrigsten Rang hat",
+"kleinstes Beiboot auf Schiffen oder Yachten"
+]
+},
+{
+"word": "Schenk",
+"rank": 7400,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Diener, der für das Einschenken zuständig ist",
+"der Wirt einer Schenke"
+]
+},
+{
+"word": "Agentin",
+"rank": 7403,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"weibliche Person, die Vermittlungsdienstleistungen für ihre Kunden erbringt, insbesondere für Künstler, Schriftsteller, Sportler; allgemein Vermittlerin, Handelsvertreterin",
+"weibliche Person, die im Staatsauftrag oder im Auftrag einer Organisation im Geheimen tätig ist"
+]
+},
+{
+"word": "Bass",
+"rank": 7412,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"tiefe Singstimme bei Männern",
+"Sänger mit tiefer Singstimme"
+]
+},
+{
+"word": "Kurve",
+"rank": 7438,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"durch eine mathematische Beziehung definierte Linie",
+"Biegung einer Straße, eines Verkehrsweges"
+]
+},
+{
+"word": "Pest",
+"rank": 7462,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"hochgradig ansteckende Krankheit, die durch das Bakterium Yersinia pestis verursacht wird.",
+"konkrete Pestepidemie, in einem bestimmten Zeitraum und bestimmtem Gebiet"
+]
+},
+{
+"word": "Schwindel",
+"rank": 7519,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Beeinträchtigung des Gleichgewichtssinns; Gefühl zu taumeln, wanken",
+"(nicht sehr schwerwiegende) unwahre Aussage"
+]
+},
+{
+"word": "Ana",
+"rank": 7550,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sammlung von Aussprüchen berühmter Personen"
+]
+},
+{
+"word": "Biss",
+"rank": 7563,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"der Vorgang des Beißens",
+"Wundstelle, Wundmal, die durch das Beißen entstanden ist"
+]
+},
+{
+"word": "Quentin",
+"rank": 7570,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"der vierte Teil eines Loths"
+]
+},
+{
+"word": "Verband",
+"rank": 7575,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Organisation von Personen gleichen Interesses",
+"Abdeckung einer Wunde"
+]
+},
+{
+"word": "Blicke",
+"rank": 7651,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Fisch aus der Gattung Blicca"
+]
+},
+{
+"word": "Hülle",
+"rank": 7749,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die äußere Schicht von etwas",
+"eine Verpackung"
+]
+},
+{
+"word": "Floh",
+"rank": 7751,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"flügelloses Insekt mit flachem Körper, langen Sprungbeinen und Mundwerkzeugen zum Blutsaugen",
+"Geld"
+]
+},
+{
+"word": "Spende",
+"rank": 7770,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine freiwillige, unentgeltliche Gabe für einen wohltätigen Zweck in Form von Geld, Sach- oder Dienstleistungen"
+]
+},
+{
+"word": "Sang",
+"rank": 7798,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Gesang, Dichtung"
+]
+},
+{
+"word": "Weite",
+"rank": 7955,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"räumliche Ausdehnung",
+"erreichte Leistung, Strecke"
+]
+},
+{
+"word": "Trieb",
+"rank": 8050,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"junger, neu entstandener Spross (Pflanzenteil)",
+"inneres Verlangen; innerer Antrieb, die eigenen Bedürfnisse zu befriedigen"
+]
+},
+{
+"word": "Cross",
+"rank": 8079,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Ball, der diagonal in das gegnerische Feld gespielt wird",
+"Wettbewerb, bei dem die Strecke durch Wälder und/oder über Hügel führt"
+]
+},
+{
+"word": "Plane",
+"rank": 8086,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Decke aus dichtem, meist imprägniertem Gewebe oder aus Kunststoff, vorwiegend zur Abdeckung von Fahrzeugen und Waren, als Sichtschutz und zum Schutz vor Regen und Sonneneinstrahlung"
+]
+},
+{
+"word": "Dienstmädchen",
+"rank": 8115,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"weibliche Person, die zur Verrichtung von Haushaltsaufgaben angestellt ist"
+]
+},
+{
+"word": "Quere",
+"rank": 8136,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Lage/Verlauf, wobei der Verlauf von etwas anderem geschnitten wird"
+]
+},
+{
+"word": "Herd",
+"rank": 8152,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"(zentrale) Feuerstelle, Wärmequelle und Kochstelle eines Hauses",
+"mit Elektrizität oder Gas betriebenes Gerät, auf dem Speisen gekocht werden können"
+]
+},
+{
+"word": "Beichte",
+"rank": 8178,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sündenbekenntnis (und anschließende Sündenvergebung)",
+"Schuldbekenntnis"
+]
+},
+{
+"word": "Drang",
+"rank": 8219,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein schwer beherrschbarer Antrieb, ein heftiges Streben (stärker als „Lust zu etwas“, schwächer als „Trieb“)"
+]
+},
+{
+"word": "Segel",
+"rank": 8314,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Stück Stoff zur Nutzung des Windes für die Fortbewegung von Schiffen, Fluggeräten und Fahrzeugen"
+]
+},
+{
+"word": "Weiche",
+"rank": 8332,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Möglichkeit, von einem Weg abzuweichen oder auszuweichen, Gleiskonstruktion, mit der Schienenfahrzeuge ohne Fahrtunterbrechung von einem Gleis auf ein anderes gelangen können",
+"elektronische Schaltung, die Wechselspannungen verschiedener Frequenzen auf unterschiedliche Leitungen aufteilt"
+]
+},
+{
+"word": "Locke",
+"rank": 8439,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"gekräuseltes Haar",
+"kurz für den Lockmarsch"
+]
+},
+{
+"word": "Pflege",
+"rank": 8558,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Fürsorge, Betreuung und Versorgung von Menschen oder Tieren, die gewisse Hilfe benötigen",
+"sämtliche Maßnahmen und Handlungen, die dazu dienen, etwas (Materielles oder Geistiges) zu erhalten, zu bewahren"
+]
+},
+{
+"word": "Binde",
+"rank": 8569,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"schmaler gewebter oder geschnittener Stoffstreifen",
+"schmaler gewebter oder geschnittener Stoffstreifen / als Verband um ein Körperteil mit einer Verletzung"
+]
+},
+{
+"word": "Kerker",
+"rank": 8747,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Gefängnis, Zuchthaus, Justizvollzugsanstalt"
+]
+},
+{
+"word": "Hebe",
+"rank": 8847,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Abgabe, Spende"
+]
+},
+{
+"word": "Geige",
+"rank": 8858,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Violine, aus der Viola da braccio hervorgegangenes Streichinstrument mit flachem Korpus und vier Saiten, welche in G-D-A-E gestimmt sind"
+]
+},
+{
+"word": "Schwamm",
+"rank": 8930,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Tier aus dem Stamm der Schwämme",
+"Bade- oder Putzutensil als Naturschwamm aus [1], ersatzweise aus Gummi, Kunststoff oder Ähnlichem"
+]
+},
+{
+"word": "Leichnam",
+"rank": 8946,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Körper eines Verstorbenen"
+]
+},
+{
+"word": "Fünfzehn",
+"rank": 8962,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die Kardinalzahl zwischen der Vierzehn und der Sechzehn"
+]
+},
+{
+"word": "Ritt",
+"rank": 9059,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Fortbewegung auf dem Rücken eines Pferdes oder eines anderen Reittiers"
+]
+},
+{
+"word": "Butch",
+"rank": 9152,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"sich im Aussehen und/oder Verhalten betont männlich gebende lesbische Frau"
+]
+},
+{
+"word": "Fetter",
+"rank": 9157,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Person, die sehr fett ist"
+]
+},
+{
+"word": "Kapsel",
+"rank": 9167,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kleines, meist rundes oder ovales Behältnis",
+"Schutzhülle um Pflanzensamen"
+]
+},
+{
+"word": "Neger",
+"rank": 9174,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein dunkelhäutiger Mensch subsaharischer Abstammung",
+"Vorläufer des Teleprompters"
+]
+},
+{
+"word": "Kehre",
+"rank": 9196,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Wendeschleife auf einer Fahrstrecke",
+"Schleife auf einer Eisenbahnstrecke, die zum Bewältigen von Höhenmetern angelegt wurde, also zum Auf- oder Abstieg der Strecke"
+]
+},
+{
+"word": "Haue",
+"rank": 9374,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Prügel, Hiebe",
+"Hacke"
+]
+},
+{
+"word": "Mordkommission",
+"rank": 9387,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Einheit der Kriminalpolizei, die sich mit der Aufklärung von Mordfällen befasst"
+]
+},
+{
+"word": "Knabe",
+"rank": 9425,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Kind männlichen Geschlechts"
+]
+},
+{
+"word": "Net",
+"rank": 9436,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"System von mehreren miteinander verbundenen Computern"
+]
+},
+{
+"word": "Bedacht",
+"rank": 9469,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"heute nur noch in den folgenden Wendungen üblich:",
+"mit Überlegung, Umsicht, Sorgfalt"
+]
+},
+{
+"word": "Blauer",
+"rank": 9502,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Anhänger oder Politiker der Freiheitlichen Partei Österreichs (FPÖ)",
+"Beamter der Polizei"
+]
+},
+{
+"word": "Log",
+"rank": 9601,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Messgerät zur Bestimmung der Fahrgeschwindigkeit eines Schiffes"
+]
+},
+{
+"word": "Rast",
+"rank": 9764,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Unterbrechung einer Reise oder Wanderung zur Erholung"
+]
+},
+{
+"word": "Peitsche",
+"rank": 9828,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"längerer biegsamer Stock, an dessen einem Ende eine Schnur oder ein Lederriemen befestigt ist und der insbesondere dazu verwendet wird, Zugtiere anzutreiben, früher aber auch als Instrument zur Züchtigung diente",
+"ein Stängel oder eine Ranke in peitschenförmig zulaufender Form"
+]
+},
+{
+"word": "Obhut",
+"rank": 9902,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"beschützende Aufsicht über jemanden",
+"Aufsicht über jemanden oder etwas"
+]
+},
+{
+"word": "Fraß",
+"rank": 9904,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Nahrung für Tiere",
+"Essen, das man nicht mag"
+]
+},
+{
+"word": "Pike",
+"rank": 9918,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Stangenwaffe von Fußsoldaten"
+]
+},
+{
+"word": "Dreißig",
+"rank": 9991,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neunundzwanzig und der Einunddreißig",
+"das Alter von etwa dreißig Jahren"
+]
+},
+{
+"word": "Forscher",
+"rank": 9995,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person, die Erscheinungen der Welt und ihre möglichen Zusammenhänge wissenschaftlich untersucht und somit möglichst valide Erkenntnisse über die Welt gewinnen möchte"
+]
+},
+{
+"word": "Taufe",
+"rank": 9999,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sakrament innerhalb christlicher Religionsgemeinschaften zu Aufnahme in das christliche Volk Gottes",
+"säkularer, feierlicher Akt der Namensgebung"
+]
+},
+{
+"word": "Fünfzig",
+"rank": 10045,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neunundvierzig und der Einundfünfzig",
+"etwas/jemand mit der Zahl/Nummer 50"
+]
+},
+{
+"word": "Gucke",
+"rank": 10047,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Beutel aus Papier oder Plastik"
+]
+},
+{
+"word": "Bengel",
+"rank": 10071,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"frecher, ungehobelter Junge"
+]
+},
+{
+"word": "Weiser",
+"rank": 10126,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Mensch mit hoher (sozialer) Kompetenz oder großem Sachverstand"
+]
+},
+{
+"word": "Winde",
+"rank": 10136,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorrichtung, mit der man Lasten heben, senken oder heranziehen kann",
+"Vertreter der Pflanzengattung Convolvulus"
+]
+},
+{
+"word": "Pisse",
+"rank": 10142,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"flüssige Ausscheidung der Blase, Urin",
+"ein Geschehen, Zustand, Umstand, der jemandem gar nicht gefällt"
+]
+},
+{
+"word": "Gemeine",
+"rank": 10156,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gemeinde"
+]
+},
+{
+"word": "Wiege",
+"rank": 10173,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"entweder mit zwei abgerundeten Kufen beziehungsweise Schaukelbrettern versehenes beziehungsweise in ein spezielles Gestell eingehängtes oder frei von der Decke hängendes kastenförmiges Bettchen für Säuglinge, mithilfe dessen der Säugling (in Längs- oder Querrichtung) gewiegt beziehungsweise geschaukelt werden kann",
+"zu [1]; Plural selten; Ort, an dem etwas entsteht, sich entwickelt; Ort, von dem etwas ausgeht, entspringt"
+]
+},
+{
+"word": "Roch",
+"rank": 10291,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"riesiger Vogel in arabischen Märchen"
+]
+},
+{
+"word": "Bremse",
+"rank": 10439,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorrichtung, die dazu dient, eine Bewegung zu verlangsamen oder anzuhalten",
+"Klemme; Knebel; Schraube"
+]
+},
+{
+"word": "Rande",
+"rank": 10461,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Rote Beete; rotes Knollengemüse; roh oder gekocht essbar."
+]
+},
+{
+"word": "Wanze",
+"rank": 10482,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Unterordnung der Insekten innerhalb der Schnabelkerfen",
+"kleines Abhörmikrofon, oft von Spionen verwendet"
+]
+},
+{
+"word": "Plage",
+"rank": 10512,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine (übernatürliche) Bestrafung",
+"ein (natürlicher) Umstand im Sinne einer Bestrafung"
+]
+},
+{
+"word": "Streife",
+"rank": 10515,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Personengruppe (von Militär, Polizei, Sicherheitsdienst), die Fahrten oder Gänge zwecks Kontrolle eines Bereichs durchführt",
+"Kontrolle eines Bereichs"
+]
+},
+{
+"word": "Kappe",
+"rank": 10519,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"dicht den Kopf umschließende Kopfbedeckung",
+"technische Vorrichtung zur Abdeckung oder zum Verschluss von etwas"
+]
+},
+{
+"word": "Flint",
+"rank": 10540,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Feuerstein; ein Stein, mit dem man Funken schlagen und damit ein Feuer anfachen kann"
+]
+},
+{
+"word": "Backe",
+"rank": 10580,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"einer der zwei Zwischenräume im Mund zwischen seitlichen Zähnen und der Schleimhaut außerhalb der Zähne (leer oder gefüllt)",
+"eine Hälfte des Gesäßes"
+]
+},
+{
+"word": "Schwur",
+"rank": 10589,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"verbindliche Festlegung auf etwas",
+"Eid vor einer dazu berechtigten Institution"
+]
+},
+{
+"word": "Wärmer",
+"rank": 10612,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Gegenstand, der einen Wärmeverlust verhindern soll"
+]
+},
+{
+"word": "Perle",
+"rank": 10675,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kugelförmiges Abfallprodukt bestimmter Muschelarten aus Perlmutt, das zu (kostbarem) Schmuck verarbeitet wird",
+"durchbohrter, meist rundlicher Gegenstand, der zu mehreren auf Fäden oder Ketten aufgereiht als Schmuck verwendet wird"
+]
+},
+{
+"word": "Zwecke",
+"rank": 10741,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kurzer Nagel mit breitem Kopf"
+]
+},
+{
+"word": "Irrenhaus",
+"rank": 10795,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"psychiatrische Klinik"
+]
+},
+{
+"word": "Puste",
+"rank": 10858,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Fähigkeit von Lunge, Herz und Kreislauf, dem Körper Sauerstoff zu liefern",
+"Atem"
+]
+},
+{
+"word": "Schliefen",
+"rank": 10876,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Jagdtechnik, bei der ein Dachshund in den Bau kriecht, um die Beute herauszutreiben",
+"kriechendes Passieren von Engstellen"
+]
+},
+{
+"word": "Razzia",
+"rank": 10945,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"militärischer Streifzug (auf feindlichem Gebiet), begrenzte offensive Militäroperation; unerwarteter Angriff; räuberische Unternehmung",
+"zumeist von der Polizei, den Ordnungsbehörden oder von anderen Sicherheitskräften (im großen Stil geplante) unangekündigte, lokal begrenzte Fahndungsaktion nach verdächtigen Personen"
+]
+},
+{
+"word": "Grüner",
+"rank": 11009,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Polizist",
+"Mitglied, Anhänger oder Angehöriger einer Partei, die besonders für ökologische Belange oder Umweltschutz eintritt"
+]
+},
+{
+"word": "Sol",
+"rank": 11047,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"römischer Sonnengott"
+]
+},
+{
+"word": "Träger",
+"rank": 11060,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Lebewesen, welches etwas oder jemanden trägt",
+"eine Bahn oder Band aus Stoff, Leder oder anderem Material, welche über die Schulter läuft und ein Bekleidungsstück, Transportbehältnis, Lasten oder Ähnliches trägt"
+]
+},
+{
+"word": "Hupe",
+"rank": 11101,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gegenstand zum Erzeugen eines Warn- oder Signaltones"
+]
+},
+{
+"word": "Russe",
+"rank": 11114,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Staatsbürger Russlands",
+"Person russischer Herkunft oder Angehöriger des russischen Kulturkreises"
+]
+},
+{
+"word": "Dreizehn",
+"rank": 11129,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Zwölf und der Vierzehn"
+]
+},
+{
+"word": "Schleife",
+"rank": 11148,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Schlinge; Verknüpfung, die leicht lösbar ist; lose, kunstvoll verknüpftes Band; Knoten",
+"meistens zu einem Hemd, zu einer Bluse oder im Haar getragenes Schmuckstück (Accessoire)"
+]
+},
+{
+"word": "Schlinge",
+"rank": 11176,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"runde Form eines zu verknüpfenden Stückes, zum Beispiel einer Schnur, eines Drahts",
+"Fanggerät in Form einer Schlinge"
+]
+},
+{
+"word": "Lehne",
+"rank": 11212,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sitzmöbelteil, an den man sich anlehnen oder auf den man sich stützen kann",
+"Abhang, sanfter Berghang"
+]
+},
+{
+"word": "Leiste",
+"rank": 11277,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"schmales, meistens langes Bauteil aus Holz, Metall oder Kunststoff",
+"ein Heroldsbild"
+]
+},
+{
+"word": "Haupt",
+"rank": 11306,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Kopf",
+"Person an der obersten Stelle einer Hierarchie"
+]
+},
+{
+"word": "Pumpe",
+"rank": 11519,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Gerät oder eine Maschine, die Flüssigkeiten, Gase oder Ähnliches von einem Raum in einen anderen befördert, meist gegen ein Höhen- oder Druckgefälle",
+"das Herz"
+]
+},
+{
+"word": "Kotze",
+"rank": 11645,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"das Erbrochene"
+]
+},
+{
+"word": "Schwelle",
+"rank": 11749,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"unterer Querbalken eines Türrahmens, über den man zum Eintreten geht",
+"an der Schwelle von etwas: am (zeitlichen oder örtlichen) Anfang von etwas"
+]
+},
+{
+"word": "Reife",
+"rank": 11792,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vollendung eines Wachstumsprozesses (bei Menschen physisch oder geistig)",
+"ausreichende geistige Entwicklung sowie Kenntnisse für eine Ausbildungsstufe wie Schulabschluss"
+]
+},
+{
+"word": "Zicke",
+"rank": 11855,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"weibliche Ziege",
+"störrische, launenhafte Frau"
+]
+},
+{
+"word": "Niete",
+"rank": 11877,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Los ohne Gewinn",
+"unfähiger Mensch, Versager"
+]
+},
+{
+"word": "Durchschnitt",
+"rank": 11918,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Summe der Eigenschaften verschiedener Dinge, geteilt durch deren Anzahl",
+"ungefährer Erfahrungswert; Objekt oder Wesen mit „normalen“ Eigenschaften seiner Klasse"
+]
+},
+{
+"word": "Double",
+"rank": 11969,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Akteur, der einen anderen bei bestimmten Szenen oder Events vertritt"
+]
+},
+{
+"word": "Sehne",
+"rank": 12009,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Band aus Bindegewebe zwischen Muskeln und Knochen zur wechselseitigen Übertragung der im Bewegungsablauf auftretenden mechanischen Kräfte",
+"die kürzeste Verbindungsstrecke zwischen zwei Punkten auf einem Kreis oder einer anderen gekrümmten Kurve."
+]
+},
+{
+"word": "Säge",
+"rank": 12124,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Werkzeug zum Zerteilen von festem Material, insbesondere von Holz"
+]
+},
+{
+"word": "Breite",
+"rank": 12160,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"horizontale Ausdehnung, Dimension, als Gegenstück zur Länge, Höhe oder Tiefe eine messbare Strecke an zweidimensionalen oder dreidimensionalen, rechtwinkligen Objekten, an Flächen und Körpern",
+"augenfällige, beträchtliche, erhebliche Ausdehnung, zum Beispiel nach rechts oder links oder auch in die Tiefe"
+]
+},
+{
+"word": "Fülle",
+"rank": 12244,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"große Menge",
+"Überfluss, das reichliche Vorhandensein von etwas"
+]
+},
+{
+"word": "Türglocke",
+"rank": 12340,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerät zum Klingeln an einer Haus- oder Wohnungstür"
+]
+},
+{
+"word": "Express",
+"rank": 12417,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"für einen Fernschnellzug, kurz für Expresszug",
+"in der Wendung per Express: durch Eilboten"
+]
+},
+{
+"word": "Sperre",
+"rank": 12432,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Bauwerk, das den freien Verkehr einschränkt",
+"die Verhinderung einer Tätigkeit"
+]
+},
+{
+"word": "Pfiff",
+"rank": 12434,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"kurzer, natürlich oder künstlich erzeugter Laut; Lautäußerung durch Pfeifen; vereinbarter oder festgelegter Signalton",
+"ein Trick, ein besonderer Reiz an etwas"
+]
+},
+{
+"word": "Kippe",
+"rank": 12508,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Müllkippe, auch Halde mit anderem Inhalt",
+"Zwischenstadium einer dramatischen Wendung"
+]
+},
+{
+"word": "Knete",
+"rank": 12588,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"formbares, weiches Material zum Basteln und Modellieren; Spielzeug",
+"Geld"
+]
+},
+{
+"word": "Gemahl",
+"rank": 12693,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"der vermählte Mann"
+]
+},
+{
+"word": "Gatte",
+"rank": 12706,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"der Ehemann",
+"die Eheleute"
+]
+},
+{
+"word": "Milde",
+"rank": 12727,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die Charaktereigenschaft der Sanftmut",
+"die Eigenschaft von Speisen und Getränken, keine Reizstoffe zu enthalten (nicht scharf, gewürzt, salzig oder hochalkoholisch zu sein)"
+]
+},
+{
+"word": "Rechter",
+"rank": 12768,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Mann, der einer rechten (beispielsweise konservativen, rechtspopulistischen, rechtsextremen) Partei nahesteht"
+]
+},
+{
+"word": "Potential",
+"rank": 12770,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Entwicklungsmöglichkeit, noch nicht ausgeschöpfte Möglichkeit",
+"Fähigkeit eines Kraftfelds, eine Arbeit zu verrichten, unabhängig von den beteiligten Körpern"
+]
+},
+{
+"word": "Dope",
+"rank": 12817,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"allgemein, : Rauschgift",
+"speziell, : Haschisch"
+]
+},
+{
+"word": "Weide",
+"rank": 12878,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Laubgehölz aus der Gattung Salix",
+"Holzart des Laubbaumes aus der Gattung Salix"
+]
+},
+{
+"word": "League",
+"rank": 12953,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"historisches, in Nordamerika und England verwendetes Längenmaß"
+]
+},
+{
+"word": "Spucke",
+"rank": 12954,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Sekret einer Speicheldrüse"
+]
+},
+{
+"word": "Vierzig",
+"rank": 12987,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neununddreißig und der Einundvierzig",
+"etwas/jemand mit der Zahl/Nummer 40"
+]
+},
+{
+"word": "Haube",
+"rank": 12995,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Kopfbedeckung (allgemein)",
+"Haube des Kochs im speziellen"
+]
+},
+{
+"word": "Flöte",
+"rank": 12998,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Blasinstrument, ein Musikinstrument",
+"viele Karten einer Farbe, manchmal auch speziell eine direkte, lückenlose Folge von Karten derselben Farbe, zum Beispiel 7-8-9-10-Bube in Pik"
+]
+},
+{
+"word": "Nippel",
+"rank": 13013,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"kurzes Rohrverbindungsstück, mit kleinerem Außendurchmesser, für Rohrmuffen, mit passend, größerem Innendurchmesser",
+"Brustwarze"
+]
+},
+{
+"word": "Item",
+"rank": 13091,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"etwas Einzelnes, eine einzelne Größe"
+]
+},
+{
+"word": "Flanke",
+"rank": 13195,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Seite des Körpers vierbeiniger Säugetiere",
+"Übergang eines Signals zwischen zwei Zuständen"
+]
+},
+{
+"word": "Widerrede",
+"rank": 13210,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Worte, mit denen eine gegensätzliche Haltung deutlich gemacht wird",
+"Vortrag (Gegenrede) als Antwort auf eine zuerst gehaltene Rede"
+]
+},
+{
+"word": "Spüle",
+"rank": 13241,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Einrichtungsgegenstand in der Küche, an dem verschmutztes Besteck und Geschirr gereinigt werden kann"
+]
+},
+{
+"word": "Durchreise",
+"rank": 13299,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Reise durch einen Ort, der nicht das eigentliche Reiseziel ist (komplett ohne Halt oder nur mit einem Zwischenstopp)"
+]
+},
+{
+"word": "Ficke",
+"rank": 13449,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Tasche in einem Kleidungsstück",
+"Zwickmühle"
+]
+},
+{
+"word": "Kühler",
+"rank": 13465,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Gefäß/Behälter zum Kühlhalten von Getränken",
+"Vorrichtung zum Kühlen des Motors von einem Kraftfahrzeug"
+]
+},
+{
+"word": "Spare",
+"rank": 13492,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"das Abräumen aller zehn Pins mit zwei Würfen"
+]
+},
+{
+"word": "Linker",
+"rank": 13558,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"politisch links eingestellte Person"
+]
+},
+{
+"word": "Eiche",
+"rank": 13671,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Laubbaum der Gattung Quercus",
+"Holzart von [1]"
+]
+},
+{
+"word": "Jungfer",
+"rank": 13731,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine junge, unverheiratete Frau, Jungfrau",
+"sich durch unbefruchtete Eier mit der Jungfernzeugung vermehrende Tiere"
+]
+},
+{
+"word": "Leihe",
+"rank": 13821,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die unentgeltliche Überlassung von beweglichen oder unbeweglichen Gütern bei Verpflichtung der Rückgabe",
+"Leihhaus"
+]
+},
+{
+"word": "Exempel",
+"rank": 13857,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"lehrreiches Beispiel, das man als Vorbild nehmen kann",
+"Rechenaufgabe"
+]
+},
+{
+"word": "Trompete",
+"rank": 13971,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"hochtöniges Blechblasinstrument mit Kesselmundstück"
+]
+},
+{
+"word": "Putze",
+"rank": 14047,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Putzfrau",
+"Druckwesen: „verschmutzte Punze“"
+]
+},
+{
+"word": "Imperator",
+"rank": 14178,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Titel von Personen, die die militärische Befehlsgewalt über ein Gebiet oder einen Militärverband haben",
+"Person, die die militärische Befehlsgewalt über ein Gebiet oder einen Militärverband hat"
+]
+},
+{
+"word": "Degen",
+"rank": 14292,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Handwaffe mit Griff und langer Klinge zum Schlagen oder Stoßen",
+"eine der Fechtwaffen, Stoßwaffe"
+]
+},
+{
+"word": "Verbot",
+"rank": 14295,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"strenge Aufforderung, eine Handlung oder Tätigkeit zu unterlassen",
+"Gesetz, das die Ausführung einer bestimmten Tätigkeit oder Handlung unter bestimmten Umständen verbietet"
+]
+},
+{
+"word": "Gemahlin",
+"rank": 14412,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"weibliche Person, mit der jemand verheiratet ist"
+]
+},
+{
+"word": "Vierzehn",
+"rank": 14421,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Dreizehn und der Fünfzehn"
+]
+},
+{
+"word": "Schraube",
+"rank": 14427,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Stift mit Gewinde, der in eine Unterlage oder in ein Schraubenmutter genanntes Gegenstück gedreht wird",
+"als Schiffsschraube bezeichneter unter Wasser laufender Propeller"
+]
+},
+{
+"word": "Grundgütiger",
+"rank": 14430,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"der einzige, allmächtige, unfehlbare Herr"
+]
+},
+{
+"word": "Muse",
+"rank": 14558,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"altgriechische Göttin der Künste und Wissenschaften",
+"Frau, die einen Künstler inspiriert"
+]
+},
+{
+"word": "Schürze",
+"rank": 14645,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Kleidungsstück, welches man über der restlichen Kleidung trägt, um diese vor Schmutz zu schützen",
+"ein Schutzgehäuse bei technischen Geräten"
+]
+},
+{
+"word": "Poet",
+"rank": 14696,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"ein Künstler, der poetische Werke schafft"
+]
+},
+{
+"word": "Pole",
+"rank": 14767,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Staatsbürger von Polen",
+"ein Mensch, dessen (Mutter-)Sprache und Kultur polnisch sind"
+]
+},
+{
+"word": "Schlich",
+"rank": 14992,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"eine bestimmte Art, listig zu handeln, oft zu Lasten eines Opfers",
+"feinkörniges Erz"
+]
+},
+{
+"word": "Knecht",
+"rank": 15067,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Mann, der auf einem Bauernhof niedere Arbeiten verrichtet",
+"unfreier, abhängiger Mann"
+]
+},
+{
+"word": "Patsche",
+"rank": 15123,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Hand",
+"schlammiger Dreck, Morast"
+]
+},
+{
+"word": "Durchlaucht",
+"rank": 15147,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Anrede für Angehörige des höheren Adels ab dem Rang eines Fürsten"
+]
+},
+{
+"word": "Wecke",
+"rank": 15182,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Brötchen",
+"auf die Spitze gestellte Rhombe"
+]
+},
+{
+"word": "Träne",
+"rank": 15190,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"salziger Tropfen, den das Auge beim Weinen vergießt"
+]
+},
+{
+"word": "Zwinge",
+"rank": 15249,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Werkzeug mit verstellbaren Backen, zwischen denen etwas eingeklemmt werden kann",
+"fester Ring, um etwas zusammenzuhalten"
+]
+},
+{
+"word": "Röhre",
+"rank": 15269,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein längerer, zylinderförmiger Hohlkörper von schmalem Durchmesser zur Weiterleitung von Flüssigkeiten oder Gasen",
+"ein röhrenförmiges Gefäß zum Aufbewahren von Gegenständen mit kleinem Durchmesser"
+]
+},
+{
+"word": "Urkunde",
+"rank": 15442,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Schriftstück, das etwas beglaubigt oder bestätigt;",
+"verkörperte Gedankenerklärung, die zum Beweis im Rechtsverkehr geeignet und bestimmt ist und ihren Aussteller erkennen lässt."
+]
+},
+{
+"word": "Neige",
+"rank": 15451,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der allerletzte Rest einer Flüssigkeit (meist Getränk) in einem Behältnis wie, Glas, Flasche, Tasse, Becher",
+"etwas ist fast aufgebraucht oder zu Ende."
+]
+},
+{
+"word": "Zelte",
+"rank": 15541,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Nebenform zu Zelten, einer Art Lebkuchen, Früchtebrot"
+]
+},
+{
+"word": "Miau",
+"rank": 15547,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"ein Laut, den eine Katze von sich gibt"
+]
+},
+{
+"word": "Krähe",
+"rank": 15553,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Rabenvogel mit starkem Schnabel (mittelgroße Arten der Gattung Corvus)"
+]
+},
+{
+"word": "Ohrfeige",
+"rank": 15809,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Schlag mit der flachen Hand ins Gesicht"
+]
+},
+{
+"word": "Antlitz",
+"rank": 15874,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"vorderer Teil des Kopfes bei Menschen und Säugetieren",
+"als Pars pro Toto (Teil für das Ganze) für Gesamtpersönlichkeit"
+]
+},
+{
+"word": "Abi",
+"rank": 15904,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Abschlussprüfung an einer höheren Schule, deren erfolgreiche Absolvierung zum Hochschulstudium berechtigt"
+]
+},
+{
+"word": "Bürgersteig",
+"rank": 15961,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"(durch eine Bordsteinkante von der Fahrbahn abgegrenzter, erhöhter) Weg für Fußgänger und Fußgängerinnen, der entlang einer Straße führt"
+]
+},
+{
+"word": "Stütze",
+"rank": 16017,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Bauteil, der Teile eines Gebäudes trägt",
+"technische Vorrichtung, um einer Person oder Sache Halt zu geben"
+]
+},
+{
+"word": "Rubel",
+"rank": 16173,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"russische und weißrussische Währung; Sowjetischer Rubel, Russischer Rubel, Weißrussischer Rubel, Transnistrischer Rubel, Tadschikischer Rubel, Lettischer Rubel"
+]
+},
+{
+"word": "Gurke",
+"rank": 16188,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine Pflanzengattung in der Familie der Kürbisgewächse",
+"eine Art innerhalb der Gattung der Gurken"
+]
+},
+{
+"word": "Hinterwäldler",
+"rank": 16231,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"früher Siedler im Osten der heutigen USA",
+"ein rückständiger, provinzieller Mensch"
+]
+},
+{
+"word": "Schmiere",
+"rank": 16392,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ölige, fetthaltige Substanz, besonders Schmiermittel und Schuhcreme",
+"Hautpflegemittel, bei dem die wirksamen Substanzen mit einer (fettigen) Masse vermengt sind"
+]
+},
+{
+"word": "Starre",
+"rank": 16405,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zustand der Bewegungslosigkeit"
+]
+},
+{
+"word": "Taste",
+"rank": 16495,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Teil einer Tastatur oder einer Klaviatur, der Druck einer Taste hat ein spezifisches Ereignis zur Folge, er erzeugt zum Beispiel einen Buchstaben oder einen Ton",
+"Bedienelement von Geräten, das durch Druck ein Ereignis auslöst"
+]
+},
+{
+"word": "Olympia",
+"rank": 16551,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Olympische Spiele der Neuzeit"
+]
+},
+{
+"word": "Festmahl",
+"rank": 16589,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"ein Essen in festlichem Rahmen"
+]
+},
+{
+"word": "Funke",
+"rank": 16612,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"kleines, in der Luft verbrennendes glühendes Teilchen",
+"elektrische Funkenentladung"
+]
+},
+{
+"word": "Kante",
+"rank": 16663,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"scharfer Rand, daher auch der Besatz an Stoffen, Kleidern",
+"Wasserkante (niederdeutsch: Waterkant), also die Küste"
+]
+},
+{
+"word": "Charmante",
+"rank": 16723,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"junge Frau, der man den Hof macht"
+]
+},
+{
+"word": "Raste",
+"rank": 16747,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorrichtung aus beweglichen Teilen, die man arretieren/ausklappen/einrasten und wieder lösen/einklappen/ausrasten kann",
+"Teil im Inneren des Klaviers"
+]
+},
+{
+"word": "Verlaub",
+"rank": 16753,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Erlaubnis"
+]
+},
+{
+"word": "Fauler",
+"rank": 16829,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Person, die faul ist, also nichts tut"
+]
+},
+{
+"word": "Feuchte",
+"rank": 16903,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vorhandensein von Wasser (oder anderen Flüssigkeiten) meistens in der Luft"
+]
+},
+{
+"word": "Ochse",
+"rank": 16978,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"kastriertes männliches Hausrind",
+"dummer, einfältiger Mann"
+]
+},
+{
+"word": "Vertrieb",
+"rank": 17015,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Gesamtheit der Maßnahmen eines Unternehmens, die dem Absatz der hergestellten oder gehandelten Produkte auf dem Markt dienen",
+"Abteilung eines Unternehmens, die den Vertrieb [1] abwickelt"
+]
+},
+{
+"word": "Stiller",
+"rank": 17051,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"stille, schweigsame Person"
+]
+},
+{
+"word": "Maniküre",
+"rank": 17057,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ohne Plural: (kosmetische) Pflege der Hand, der Fingernägel",
+"weibliche Person mit einer entsprechenden Spezialausbildung für die Pflege der Hand"
+]
+},
+{
+"word": "Sechzehn",
+"rank": 17064,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Fünfzehn und der Siebzehn"
+]
+},
+{
+"word": "Geschworene",
+"rank": 17071,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Schöffin an einem Schwurgericht",
+"bei Strafgerichten ehrenamtlich eingesetzte Laiin, die nach Beratung mit sechs weiteren Laienrichtern zusammen mit drei Berufsrichtern über das Strafmaß bei schweren Verbrechen und politischen Straftaten entscheidet"
+]
+},
+{
+"word": "Beschrieb",
+"rank": 17075,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"(detaillierte schriftliche) Darstellung, Beschreibung"
+]
+},
+{
+"word": "Trübsal",
+"rank": 17184,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"niedergeschlagener, trauriger, sorgenvoller Gefühlszustand"
+]
+},
+{
+"word": "Haftstrafe",
+"rank": 17240,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"einfache Freiheitsentziehung mit einer Dauer von einem Tag bis zu sechs Wochen (§ 18)",
+"Freiheitsentzug mit einer Dauer von einer Woche bis zu sechs Wochen unter Ableistung gesellschaftlich nützlicher Arbeit zur unverzüglichen und nachdrücklichen Disziplinierung des Täters (§ 41)"
+]
+},
+{
+"word": "Salbe",
+"rank": 17525,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"eine halbfeste und homogen aussehende Arzneizubereitung, die zur Anwendung auf der Haut oder auf den Schleimhäuten bestimmt ist"
+]
+},
+{
+"word": "Leuchte",
+"rank": 17555,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gegenstand, der ein Leuchtmittel (wie eine Lampe) trägt",
+"Lampe"
+]
+},
+{
+"word": "Klaue",
+"rank": 17631,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Hornteil des Tierfußes, besonders Huf von Wiederkäuern, Kralle von Raubvögeln",
+"Hand"
+]
+},
+{
+"word": "Roth",
+"rank": 17632,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Ähnliche Wörter (Deutsch):\n:ähnlich geschrieben und/oder ausgesprochen: Ruth\n:Anagramme: hort, Hort, Thor"
+]
+},
+{
+"word": "Härte",
+"rank": 17697,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Qualität oder Grad der Eigenschaft, hart zu sein",
+"Strenge"
+]
+},
+{
+"word": "Bohne",
+"rank": 17720,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Pflanze (oder Teil) verschiedener Schmetterlingsblütler",
+"der Same verschiedener Schmetterlingsblütler"
+]
+},
+{
+"word": "Spalte",
+"rank": 17735,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"schmaler Einschnitt, länglicher Riss",
+"untereinander gesetzte Zeichen oder Freistellen"
+]
+},
+{
+"word": "Jumper",
+"rank": 17781,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Kleidungsstück für Frauen, das einem Pullover ähnelt",
+"Steckbrücke für Stiftleisten zur Verbindung der Pins"
+]
+},
+{
+"word": "Bürste",
+"rank": 17824,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"aus einem Stiel oder Griff und befestigten Borsten bestehender Gegenstand",
+"Gleitkontakt aus Graphit in Motoren und Generatoren"
+]
+},
+{
+"word": "Rippe",
+"rank": 17856,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"gebogener, länglicher Knochen im Oberkörper von Mensch oder Tier, der mit der Wirbelsäule verbunden ist"
+]
+},
+{
+"word": "Rutsche",
+"rank": 17897,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerüst mit einer schrägen Rinne, auf der jemand abwärtsrutschen kann",
+"abgeschrägte Ebene, die einer Rutschbahn ähnlich ist und auf der etwas in rutschender Weise befördert werden kann"
+]
+},
+{
+"word": "Mappe",
+"rank": 17900,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"zwei miteinander verbundene, aufklappbare Deckel zum Transport kleinerer Gegenstände",
+"einfache, flache Tasche"
+]
+},
+{
+"word": "Lümmel",
+"rank": 17951,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"für [1] bis [3]: nur für männliche Personen",
+"Bauer, Bauernjunge; großer, kräftiger, oft ungebildeter, unhöflicher Mann vom Lande"
+]
+},
+{
+"word": "Schminke",
+"rank": 18159,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Substanz oder Produkt zur farblichen Gestaltung von Haut, Augen oder Gesicht"
+]
+},
+{
+"word": "Siebzehn",
+"rank": 18313,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Sechzehn und der Achtzehn"
+]
+},
+{
+"word": "Zimt",
+"rank": 18317,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"aus der getrockneten Rinde verschiedener Zimtbäume (Cinnamomum) gewonnenes gelblich rotbraunes, süßlich schmeckendes Gewürz"
+]
+},
+{
+"word": "Pelle",
+"rank": 18409,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Schale von Obst, Gemüse, Eiern, die Hülle der Wurst und Ähnlichem; die Haut von gebratenem Fleisch und Fisch, menschliche oder tierische Haut, Oberbekleidung"
+]
+},
+{
+"word": "Erlegen",
+"rank": 18493,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"das Töten, Niederstrecken eines Tieres, zum Beispiel durch den Schuss aus einem Gewehr",
+"das Hergeben, Bezahlen eines Geldbetrages"
+]
+},
+{
+"word": "Umstand",
+"rank": 18592,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Situation und besondere Verhältnisse, die für ein Geschehen bemerkenswert sind",
+"ausführliche, zeitraubende Vorbereitungen"
+]
+},
+{
+"word": "Kost",
+"rank": 18604,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Nahrungsmittel, die man zu sich nimmt"
+]
+},
+{
+"word": "Schmiss",
+"rank": 18678,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"bei einer Mensur davongetragene Verletzung und die daraus entstandene Narbe",
+"lange Wunde, Wundverletzung (meist im Gesicht)"
+]
+},
+{
+"word": "Automobil",
+"rank": 18729,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"von einem Motor angetriebenes Fahrzeug, meist zur Beförderung von Personen vorgesehen"
+]
+},
+{
+"word": "Orgel",
+"rank": 18736,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein großes, häufig in Kirchen zu findendes, Musikinstrument mit Manualen und einer Klaviatur für die Füße",
+"Ziehharmonika"
+]
+},
+{
+"word": "Brühe",
+"rank": 18746,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Wasser, das durch darin gegarte Lebensmittel mit Aromen, Mineralstoffen und Fett angereichert ist",
+"abwertend für ein Getränk"
+]
+},
+{
+"word": "Klammer",
+"rank": 18936,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"kleines Gerät aus Metall, Holz oder Kunststoff zum vorübergehenden Zusammenhalten oder Befestigen von Gegenständen",
+"paarweise verwendete runde, eckige oder geschweifte Schriftzeichen zur Zusammenfassung von Berechnungselementen"
+]
+},
+{
+"word": "Achtzehn",
+"rank": 18952,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Siebzehn und der Neunzehn"
+]
+},
+{
+"word": "Genüge",
+"rank": 18999,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"hinreichende Menge, hinreichendes Maß",
+"Leistung als Ausgleich für ein zugefügtes Unrecht"
+]
+},
+{
+"word": "Dichte",
+"rank": 19052,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Verteilung einer Menge oder eines Merkmals in einem bestimmten Raum",
+"Verhältnis der Masse m eines Körpers zu seinem Volumen V"
+]
+},
+{
+"word": "Wichsen",
+"rank": 19165,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Selbstbefriedigung, Masturbation"
+]
+},
+{
+"word": "Hieb",
+"rank": 19188,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"heftiger Schlag mit einem scharfen Gegenstand",
+"Holzeinschlag"
+]
+},
+{
+"word": "Keule",
+"rank": 19240,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Werkzeug oder Schlagwaffe, bestehend aus einem Griff und einem schweren Ende",
+"ein Gerät für Jonglage oder Sport"
+]
+},
+{
+"word": "Zehntausend",
+"rank": 19285,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die Zahl zehntausend"
+]
+},
+{
+"word": "Gelber",
+"rank": 19356,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"Person asiatischer Herkunft/Abstammung",
+"gelblich gefärbter Schleim, der aus dem Mund ausgespuckt wird"
+]
+},
+{
+"word": "Maid",
+"rank": 19430,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"junge, unverheiratete Frau"
+]
+},
+{
+"word": "Bureau",
+"rank": 19575,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Dienststelle oder Geschäftsräumlichkeit, in der verschiedene schriftliche oder verwaltungstechnische Arbeiten erledigt werden"
+]
+},
+{
+"word": "Frauchen",
+"rank": 19584,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"(alte) Frau von kleiner Statur",
+"weibliche Person, die einen Hund zur Haustierhaltung besitzt, die sich einen Hund hält"
+]
+},
+{
+"word": "Kühle",
+"rank": 19630,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zustand, nur relativ niedrige Temperatur aufzuweisen/kühl zu sein",
+"kühle/distanzierte Art oder Haltung"
+]
+},
+{
+"word": "Zwiebel",
+"rank": 19682,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ausdauernde krautige Pflanze mit röhrigen Laubblättern und kugelförmigen Scheindolden",
+"Kulturpflanzenart der Gattung Lauch"
+]
+},
+{
+"word": "Raucher",
+"rank": 19820,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person, die regelmäßig Tabak in verbrannter Form inhaliert",
+"ein Ort, an dem das Tabakrauchen gestattet ist"
+]
+},
+{
+"word": "Prison",
+"rank": 19997,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Räumlichkeit für Personen zur Verbüßung einer Haftstrafe"
+]
+},
+{
+"word": "Lahme",
+"rank": 20050,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die ein Bein nicht richtig belasten kann, zum Beispiel einen Hinkefuss hat"
+]
+},
+{
+"word": "Ahne",
+"rank": 20163,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Vorfahr"
+]
+},
+{
+"word": "Säbel",
+"rank": 20210,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Hiebwaffe mit einseitig geschärfter gekrümmter Klinge",
+"Stoßwaffe mit gerader, abgestumpfter Klinge"
+]
+},
+{
+"word": "Glotze",
+"rank": 20416,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Gerät für den Empfang von Fernsehsendungen",
+"Auge"
+]
+},
+{
+"word": "Umkleide",
+"rank": 20421,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Raum oder Kabine zum Umkleiden"
+]
+},
+{
+"word": "Spital",
+"rank": 20529,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Gebäude oder Gebäudekomplex, in dem Kranke behandelt oder beherbergt werden"
+]
+},
+{
+"word": "Laufbursche",
+"rank": 20552,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Person, die eingesetzt wird, um Dinge oder Nachrichten persönlich zu einer bestimmten Adresse zu bringen",
+"Person, deren Verhältnis zu einem in Abhängigkeit stehenden Dritten durch Unterwürfigkeit und Gehorsam gekennzeichnet ist"
+]
+},
+{
+"word": "Gemach",
+"rank": 20766,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"stilvoll und exklusiv eingerichteter Wohnraum"
+]
+},
+{
+"word": "Petze",
+"rank": 20772,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"jemand, der mutmaßliches Fehlverhalten anderer Schüler, der Geschwister oder anderer Kinder gegenüber dem Lehrkörper, den Eltern oder anderen Erwachsenen meldet",
+"Bärin"
+]
+},
+{
+"word": "Ensemble",
+"rank": 20799,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Gruppe von Dingen, die eng zusammengehören",
+"Gruppe von Künstlern – wie Schauspieler oder Musiker, die gemeinsam etwas vortragen"
+]
+},
+{
+"word": "Bey",
+"rank": 20851,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"türkischer Herrschertitel"
+]
+},
+{
+"word": "Speichel",
+"rank": 20892,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Mundflüssigkeit: Sekret der Speicheldrüsen"
+]
+},
+{
+"word": "Tape",
+"rank": 20905,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Band, als Tonträger, Bildträger oder Datenträger",
+"Band, als starres/elastisches Verbands- oder Reparaturmaterial"
+]
+},
+{
+"word": "Pose",
+"rank": 20909,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"schwimmender Hohlkörper oder Körper aus Holz, Kork oder Kunststoff, der an der Angelschnur befestigt wird, um dem beköderten Haken in einer bestimmten Wassertiefe zu halten"
+]
+},
+{
+"word": "Buche",
+"rank": 20990,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Laubbaum der Gattung Fagus",
+"Holzart von [1]"
+]
+},
+{
+"word": "Heiler",
+"rank": 20992,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"jemand, der Heilung verschafft"
+]
+},
+{
+"word": "Schnalle",
+"rank": 20999,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Verschluss an einem Gürtel oder Riemen",
+"Schimpfwort für weibliche Personen"
+]
+},
+{
+"word": "Beauftragte",
+"rank": 21035,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die mit einem Auftrag oder einer Aufgabe betraut ist, sie erledigen soll und den Auftraggeber eventuell dazu vertritt"
+]
+},
+{
+"word": "Wonne",
+"rank": 21091,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"etwas, was einem gut tut; sehr großes Glücksgefühl"
+]
+},
+{
+"word": "Linse",
+"rank": 21562,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Vertreter der Gattung Lens aus der Familie der Schmetterlingsblütler, insbesondere Lens culinaris",
+"die essbaren Samen von Lens culinaris"
+]
+},
+{
+"word": "Harfe",
+"rank": 21638,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"sehr altes Saiten- und Zupfinstrument, bei dem die Saiten in einem großen dreieckigen Rahmen angebracht sind, der selbst als Resonanzkörper dient"
+]
+},
+{
+"word": "Faber",
+"rank": 21824,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Bearbeiter von Metallen, Schmied",
+"Bearbeiter von Holz oder Stein"
+]
+},
+{
+"word": "Klapse",
+"rank": 21895,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"psychiatrische Anstalt"
+]
+},
+{
+"word": "Schleuse",
+"rank": 21947,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"verschließbares Tor zur Regulierung verschieden hoher Wasserstände",
+"großes Wasserbecken, in das Schiffe hineinfahren, um unterschiedliche Wasserstände zu überwinden"
+]
+},
+{
+"word": "Schiene",
+"rank": 22006,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Stahlträger mit speziellem Profil, der als paarig und parallel zueinander, in Spurbreite angeordneter Strang den Teil des Gleises bildet, auf dem die Räder der Schienenfahrzeuge laufen",
+"eine lang gestreckte Vorrichtung, die zum Beispiel der Führung von beweglichen Elementen dient"
+]
+},
+{
+"word": "Vogue",
+"rank": 22007,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Wertschätzung der Öffentlichkeit"
+]
+},
+{
+"word": "Seilen",
+"rank": 22062,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"das mit dem Segelboot unterwegs sein",
+"das Binden mit Tauen oder Seilen"
+]
+},
+{
+"word": "Zehnte",
+"rank": 22083,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"eine etwa zehnprozentige traditionelle Steuer in Form von Geld oder Naturalien an eine Institution"
+]
+},
+{
+"word": "Krempel",
+"rank": 22089,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Ansammlung von Gegenständen aller Art; wenig nützliches, wenig wertvolles Zeug"
+]
+},
+{
+"word": "Hysterie",
+"rank": 22131,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"neurotische Störung, Neurose",
+"übertriebene Erregbarkeit"
+]
+},
+{
+"word": "Hecke",
+"rank": 22271,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Aufwuchs dicht beieinander stehender und stark verzweigter Sträucher oder Büsche",
+"angepflanzte und gepflegte Umzäunung aus lebenden Pflanzen"
+]
+},
+{
+"word": "Schmiede",
+"rank": 22329,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Ort oder Werkstatt, ausgestattet mit einer oder mehreren Schmiedefeuern, Essen, Blasebälgen und Werkzeugen zum Zwecke der Metallbearbeitung, wie zum Beispiel dem Amboss; hier gehen Schmiede ihrem Handwerk nach"
+]
+},
+{
+"word": "Doppel",
+"rank": 22457,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"eine Spielvariante, bei der jeweils zwei Spieler gemeinsam spielen",
+"aus zwei Spielern gebildete Mannschaft"
+]
+},
+{
+"word": "Sachs",
+"rank": 22500,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"im Bundesland Sachsen (Deutschland) geborener oder dort auf Dauer lebender Mensch",
+"eine Hiebwaffe"
+]
+},
+{
+"word": "Anbeginn",
+"rank": 22526,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Anfangszeit von etwas"
+]
+},
+{
+"word": "Strippen",
+"rank": 22543,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"Herstellen von Seilen oder sogenannten Strippen",
+"technisches Verfahren für flüssige und gasförmige Medien zur Vermischung, Vermengung und Separierung"
+]
+},
+{
+"word": "Hub",
+"rank": 22668,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Vorgang des Hebens",
+"Strecke, die beim Hub^([1]) überwunden wird"
+]
+},
+{
+"word": "Grille",
+"rank": 22713,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"durch zirpende Laute auffallendes Insekt (Familie Gryllidae)",
+"vom Sprecher als unvernünftig, „dumm“ angesehene Idee; sonderbare, trübe Gedanken"
+]
+},
+{
+"word": "Fake",
+"rank": 22722,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Fälschung, Kopie, Nachahmung, versuchter Betrug",
+"Nachahmung eines Kunstwerkes, jedoch nicht mit der Absicht, das Kunstwerk aufgrund seiner Optik zu kopieren, sondern offenkundig ein „Fake“ zu erstellen, um Kritik an der Institution der Kunst und an dessen Ideologie des originalen Kunstwerks auszuüben"
+]
+},
+{
+"word": "Allerlei",
+"rank": 22760,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"eine unbestimmte Menge verschiedener Dinge",
+"Gericht aus verschiedenen vermischten Zutaten"
+]
+},
+{
+"word": "Abscheu",
+"rank": 22768,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"eine starke Abneigung gegen jemanden oder etwas"
+]
+},
+{
+"word": "Spann",
+"rank": 22814,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"die Oberseite des Fußes, von dem Ansatz der Zehen bis zum Beginn des Beines"
+]
+},
+{
+"word": "Falte",
+"rank": 22914,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"längliche Unebenheit in ebenen, glatten Oberflächen insbesondere bei textilen Stoffen, Papier, Haut und Ähnlichem"
+]
+},
+{
+"word": "Schleppe",
+"rank": 22915,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"auf dem Boden nachschleifender Teil eines Kleides/Mantels",
+"Gerät zum Ebnen des Bodens"
+]
+},
+{
+"word": "Beuge",
+"rank": 22987,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Innenseite einer Extremität des Körpers im Bereich eines Gelenks",
+"gebeugte Stellung"
+]
+},
+{
+"word": "Versicherte",
+"rank": 23015,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"weibliche Person, die mit einer Versicherung einen Vertrag hat"
+]
+},
+{
+"word": "Phryne",
+"rank": 23061,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"käufliche Frau, besonders eine hochgebildete, sozial anerkannte"
+]
+},
+{
+"word": "Ebbe",
+"rank": 23074,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der (in den meist Teilen der Erde) zweimal tägliche Zeitraum des fallenden Wasser durch die Gezeiten und damit von den Watten ablaufenden Wassers an den Küsten der Weltmeere",
+"Geldmangel"
+]
+},
+{
+"word": "Sechzig",
+"rank": 23109,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"die natürliche Zahl zwischen der Neunundfünfzig und der Einundsechzig",
+"etwas/jemand mit der Zahl/Nummer 60"
+]
+},
+{
+"word": "Beschäftigte",
+"rank": 23371,
+"pos": "noun",
+"art": "",
+"wiktionary": [
+"eine weibliche Person, die einer nichtselbstständigen Tätigkeit nachgeht"
+]
+},
+{
+"word": "Dödel",
+"rank": 23388,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"wenig intelligenter, einfältiger Mensch",
+"männliches Geschlechtsteil"
+]
+},
+{
+"word": "Maurer",
+"rank": 23445,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Bauhandwerker, der mauert und verputzt"
+]
+},
+{
+"word": "Türke",
+"rank": 23670,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Staatsbürger der Türkei",
+"Angehöriger des türkischen Volkes"
+]
+},
+{
+"word": "Speise",
+"rank": 23678,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Mahlzeit, zubereitetes Gericht",
+"Kurzform für Glockenspeise, das Gussmaterial für eine Glocke"
+]
+},
+{
+"word": "Lauer",
+"rank": 23730,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Hinterhalt"
+]
+},
+{
+"word": "Sure",
+"rank": 23766,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Kapitel (Buchabschnitt) im Koran"
+]
+},
+{
+"word": "Gendarm",
+"rank": 23827,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Polizist auf dem Land"
+]
+},
+{
+"word": "Schleiche",
+"rank": 23972,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Tier aus der Klasse der Reptilien, das einen langgestreckten Körper und keine Gliedmaßen besitzt, aber keine Schlange ist",
+"Familie aus der Klasse der Reptilien mit über 70 Arten, die in Europa, Asien, dem amerikanischen Kontinent und auf den Antillen vorkommt"
+]
+},
+{
+"word": "Hands",
+"rank": 24007,
+"pos": "noun",
+"art": "das",
+"wiktionary": [
+"regelwidriges Spielen des Balles mit der Hand oder dem Arm"
+]
+},
+{
+"word": "Sense",
+"rank": 24014,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"scharfes Werkzeug mit langem Stiel zum Mähen von Gras, Getreide und Ähnlichem"
+]
+},
+{
+"word": "Quacksalber",
+"rank": 24181,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"jemand, der mit unzulänglichen Mitteln zu heilen versucht; Person, die von ihrem (Heil-)Beruf nichts oder zu wenig versteht"
+]
+},
+{
+"word": "Lei",
+"rank": 24219,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"der Schiefer",
+"der Fels, die Klippe"
+]
+},
+{
+"word": "Delle",
+"rank": 24298,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"durch mechanische Einwirkung entstandene Vertiefung"
+]
+},
+{
+"word": "Hort",
+"rank": 24316,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"(vor allem aus Gold beziehungsweise goldenen Gegenständen zusammengesetzter) Schatz",
+"etwas (Ort, Institution und so weiter) oder jemand, das/der einer bedürftigen, schwachen Person, einem geistigen Gut oder dergleichen einen besonderen Schutz zuteilwerden lässt"
+]
+},
+{
+"word": "Posaune",
+"rank": 24396,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"ein Blechblasinstrument mit einem Zug^([12]) zum Verändern des Tones"
+]
+},
+{
+"word": "Gouvernante",
+"rank": 24409,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Hauslehrerin, Erzieherin (als Angestellte einer Familie)",
+"altjüngferlich oder tantenhaft wirkende Frau; meist bevormundend und tugendhaft belehrend"
+]
+},
+{
+"word": "Schranken",
+"rank": 24476,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Vorrichtung zur Absperrung"
+]
+},
+{
+"word": "Bleiche",
+"rank": 24566,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Zustand des Bleichseins",
+"Ort (meist eine Wiese), an dem Wäsche gebleicht wird"
+]
+},
+{
+"word": "Spule",
+"rank": 24854,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Rolle, die mit einem Faden umwickelt ist",
+"aus einem Leiter (meist Kupferdraht) gewickeltes Bauteil, das vor allem wegen seiner Induktivität verwendet wird"
+]
+},
+{
+"word": "Schütte",
+"rank": 24868,
+"pos": "noun",
+"art": "die",
+"wiktionary": [
+"Behälter zur Aufbewahrung von Schüttgut"
+]
+},
+{
+"word": "Polier",
+"rank": 24967,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Stellvertreter des Hüttenleiters und der Sprecher der Bauleute an mittelalterlichen Bauhütten",
+"der für die Ausführung eines Bauwerkes verantwortliche und weisungsberechtigte Mitarbeiter am Bau"
+]
+},
+{
+"word": "Schauer",
+"rank": 24983,
+"pos": "noun",
+"art": "der",
+"wiktionary": [
+"Regenschauer: kurzer, heftiger Niederschlag analog: Schneeschauer",
+"Angstschauer: körperliche Reaktion (zum Beispiel Hautzucken) infolge starker Angstgefühle"
+]
+}
+]

@@ -1,0 +1,1600 @@
+[
+{
+"w": "Sang",
+"skip": true
+},
+{
+"w": "Weite",
+"m": [
+"ein großer, offener Raum",
+"wie groß ein Raum ist"
+],
+"x": "Vom Berg sieht man die ⟦Weite⟧ des Landes."
+},
+{
+"w": "Trieb",
+"m": [
+"ein starker Wunsch im Körper, den man kaum stoppen kann",
+"neuer, kleiner Teil einer Pflanze"
+],
+"x": "Der ⟦Trieb⟧ am Baum ist noch ganz grün."
+},
+{
+"w": "Cross",
+"skip": true
+},
+{
+"w": "Plane",
+"m": [
+"große, feste Decke gegen Regen und Wind"
+],
+"x": "Wir legen eine ⟦Plane⟧ über das Auto."
+},
+{
+"w": "Dienstmädchen",
+"m": [
+"Frau, die für Geld im Haus von anderen arbeitet"
+],
+"x": "Früher hatten reiche Familien ein ⟦Dienstmädchen⟧."
+},
+{
+"w": "Quere",
+"skip": true
+},
+{
+"w": "Herd",
+"m": [
+"Gerät in der Küche, auf dem man kocht"
+],
+"x": "Der Topf steht auf dem ⟦Herd⟧."
+},
+{
+"w": "Beichte",
+"m": [
+"Man sagt dem Pfarrer, was man falsch gemacht hat"
+],
+"x": "Er ging zur ⟦Beichte⟧ in die Kirche."
+},
+{
+"w": "Drang",
+"m": [
+"ein starker Wunsch, etwas zu tun"
+],
+"x": "Er hatte den ⟦Drang⟧, sofort nach Hause zu gehen."
+},
+{
+"w": "Segel",
+"m": [
+"großes Tuch am Boot, das den Wind fängt"
+],
+"x": "Das Boot hat ein weißes ⟦Segel⟧."
+},
+{
+"w": "Weiche",
+"m": [
+"Stelle bei der Bahn, an der der Zug einen anderen Weg nimmt"
+],
+"x": "Der Zug fährt über eine ⟦Weiche⟧ auf das andere Gleis."
+},
+{
+"w": "Locke",
+"m": [
+"Haar, das sich dreht und nicht gerade ist"
+],
+"x": "Das Mädchen hat lange blonde ⟦Locken⟧."
+},
+{
+"w": "Pflege",
+"m": [
+"Hilfe für Menschen oder Tiere, die krank oder alt sind",
+"Arbeit, damit etwas gut bleibt"
+],
+"x": "Meine Oma braucht jeden Tag ⟦Pflege⟧."
+},
+{
+"w": "Binde",
+"m": [
+"langer, dünner Streifen aus Stoff, zum Beispiel für eine Wunde"
+],
+"x": "Der Arzt legt eine ⟦Binde⟧ um den Arm."
+},
+{
+"w": "Kerker",
+"m": [
+"dunkler Raum, in dem früher Gefangene saßen"
+],
+"x": "Der König warf den Mann in den ⟦Kerker⟧."
+},
+{
+"w": "Hebe",
+"skip": true
+},
+{
+"w": "Geige",
+"m": [
+"Ding, mit dem man Musik macht; man spielt es mit einem Bogen"
+],
+"x": "Meine Tochter spielt seit drei Jahren ⟦Geige⟧."
+},
+{
+"w": "Schwamm",
+"m": [
+"weiches Ding mit vielen Löchern, mit dem man putzt oder wäscht"
+],
+"x": "Nimm den ⟦Schwamm⟧ und wisch den Tisch ab."
+},
+{
+"w": "Leichnam",
+"m": [
+"Körper eines toten Menschen"
+],
+"x": "Die Polizei fand den ⟦Leichnam⟧ im Wald."
+},
+{
+"w": "Fünfzehn",
+"m": [
+"die Zahl 15"
+],
+"x": "Das Kind ist ⟦fünfzehn⟧ Jahre alt."
+},
+{
+"w": "Ritt",
+"m": [
+"Reise oder Weg auf einem Pferd"
+],
+"x": "Wir machten einen langen ⟦Ritt⟧ durch den Wald."
+},
+{
+"w": "Butch",
+"skip": true
+},
+{
+"w": "Fetter",
+"skip": true
+},
+{
+"w": "Kapsel",
+"m": [
+"kleiner, runder Behälter, zum Beispiel für Medizin"
+],
+"x": "Ich nehme jeden Morgen eine ⟦Kapsel⟧."
+},
+{
+"w": "Neger",
+"skip": true
+},
+{
+"w": "Kehre",
+"m": [
+"scharfe Kurve auf einer Straße am Berg"
+],
+"x": "Die Straße hat viele enge ⟦Kehren⟧."
+},
+{
+"w": "Haue",
+"skip": true
+},
+{
+"w": "Mordkommission",
+"m": [
+"Gruppe bei der Polizei, die Fälle mit Mord untersucht"
+],
+"x": "Die ⟦Mordkommission⟧ kam sofort an den Tatort."
+},
+{
+"w": "Knabe",
+"m": [
+"Junge; so sagte man früher"
+],
+"x": "Ein kleiner ⟦Knabe⟧ stand allein auf der Straße."
+},
+{
+"w": "Net",
+"skip": true
+},
+{
+"w": "Bedacht",
+"skip": true
+},
+{
+"w": "Blauer",
+"skip": true
+},
+{
+"w": "Log",
+"skip": true
+},
+{
+"w": "Rast",
+"m": [
+"Pause bei einer langen Reise oder beim Wandern"
+],
+"x": "Nach drei Stunden machten wir ⟦Rast⟧ am See."
+},
+{
+"w": "Peitsche",
+"m": [
+"langer Stock mit einem Band, mit dem man schlagen kann"
+],
+"x": "Der Reiter hielt eine ⟦Peitsche⟧ in der Hand."
+},
+{
+"w": "Obhut",
+"m": [
+"Schutz und Hilfe für jemanden"
+],
+"x": "Das Kind ist in der ⟦Obhut⟧ seiner Großeltern."
+},
+{
+"w": "Fraß",
+"m": [
+"Essen, das sehr schlecht schmeckt",
+"Futter für Tiere"
+],
+"x": "Dieser ⟦Fraß⟧ schmeckt wirklich furchtbar."
+},
+{
+"w": "Pike",
+"m": [
+"lange Waffe mit einer Spitze, die Soldaten früher trugen"
+],
+"x": "Die Soldaten trugen früher lange ⟦Piken⟧."
+},
+{
+"w": "Dreißig",
+"m": [
+"die Zahl 30"
+],
+"x": "Der Kurs dauert ⟦dreißig⟧ Minuten."
+},
+{
+"w": "Forscher",
+"m": [
+"Mensch, der Neues herausfinden will und dafür Versuche macht"
+],
+"x": "Der ⟦Forscher⟧ arbeitet an einer neuen Medizin."
+},
+{
+"w": "Taufe",
+"m": [
+"Fest in der Kirche, bei dem ein Kind seinen Namen bekommt"
+],
+"x": "Zur ⟦Taufe⟧ kam die ganze Familie."
+},
+{
+"w": "Fünfzig",
+"m": [
+"die Zahl 50"
+],
+"x": "Das Buch kostet ⟦fünfzig⟧ Euro."
+},
+{
+"w": "Gucke",
+"skip": true
+},
+{
+"w": "Bengel",
+"m": [
+"frecher Junge"
+],
+"x": "Dieser kleine ⟦Bengel⟧ hat schon wieder Unsinn gemacht."
+},
+{
+"w": "Weiser",
+"skip": true
+},
+{
+"w": "Winde",
+"m": [
+"Maschine, mit der man schwere Dinge nach oben zieht"
+],
+"x": "Mit einer ⟦Winde⟧ zogen sie das Auto aus dem Graben."
+},
+{
+"w": "Pisse",
+"m": [
+"gelbe Flüssigkeit, die aus dem Körper kommt (unhöflich)"
+],
+"x": "Der Hund hat auf den Weg gemacht, überall ist ⟦Pisse⟧."
+},
+{
+"w": "Gemeine",
+"skip": true
+},
+{
+"w": "Wiege",
+"m": [
+"kleines Bett für ein Baby, das sich hin und her bewegt"
+],
+"x": "Das Baby schläft in der ⟦Wiege⟧."
+},
+{
+"w": "Roch",
+"skip": true
+},
+{
+"w": "Bremse",
+"m": [
+"Teil am Auto oder Fahrrad, mit dem man langsamer wird",
+"große Fliege, die Tiere und Menschen sticht"
+],
+"x": "Tritt die ⟦Bremse⟧, da vorne ist rot!"
+},
+{
+"w": "Rande",
+"m": [
+"rotes Gemüse, das unter der Erde wächst"
+],
+"x": "Zum Essen gab es ⟦Randen⟧ mit Kartoffeln."
+},
+{
+"w": "Wanze",
+"m": [
+"kleines Tier, das stinkt",
+"kleines Gerät, mit dem man heimlich Gespräche hört"
+],
+"x": "Im Zimmer war eine ⟦Wanze⟧ versteckt."
+},
+{
+"w": "Plage",
+"m": [
+"etwas, das sehr viele Menschen stört und quält",
+"harte, anstrengende Arbeit"
+],
+"x": "Die Mücken sind im Sommer eine richtige ⟦Plage⟧."
+},
+{
+"w": "Streife",
+"m": [
+"Polizisten, die zu Fuß oder im Auto die Straßen kontrollieren"
+],
+"x": "Eine ⟦Streife⟧ der Polizei hielt das Auto an."
+},
+{
+"w": "Kappe",
+"m": [
+"Mütze mit einem kleinen Schild vorne"
+],
+"x": "Er trägt immer eine rote ⟦Kappe⟧."
+},
+{
+"w": "Flint",
+"skip": true
+},
+{
+"w": "Backe",
+"m": [
+"weicher Teil des Gesichts neben dem Mund"
+],
+"x": "Das Kind hat rote ⟦Backen⟧ vor Kälte."
+},
+{
+"w": "Schwur",
+"m": [
+"großes Versprechen, dass man die Wahrheit sagt oder etwas tut"
+],
+"x": "Er hielt seinen ⟦Schwur⟧ bis zum Ende."
+},
+{
+"w": "Wärmer",
+"skip": true
+},
+{
+"w": "Perle",
+"m": [
+"kleine, runde, weiße Kugel, die man als Schmuck trägt"
+],
+"x": "Sie trägt eine Kette aus echten ⟦Perlen⟧."
+},
+{
+"w": "Zwecke",
+"m": [
+"kleiner Nagel mit flachem, breitem Kopf"
+],
+"x": "Ich befestige das Plakat mit ⟦Zwecken⟧ an der Wand."
+},
+{
+"w": "Irrenhaus",
+"skip": true
+},
+{
+"w": "Puste",
+"m": [
+"Luft zum Atmen, Kraft beim Laufen"
+],
+"x": "Nach dem Berg war ich völlig außer ⟦Puste⟧."
+},
+{
+"w": "Schliefen",
+"skip": true
+},
+{
+"w": "Razzia",
+"m": [
+"Aktion, bei der die Polizei plötzlich Orte kontrolliert und Leute sucht"
+],
+"x": "Die Polizei machte eine ⟦Razzia⟧ in der Bar."
+},
+{
+"w": "Grüner",
+"skip": true
+},
+{
+"w": "Sol",
+"skip": true
+},
+{
+"w": "Träger",
+"m": [
+"Band an einem Kleid, das über der Schulter liegt",
+"Mensch, der schwere Sachen bringt"
+],
+"x": "Das Kleid hat dünne ⟦Träger⟧."
+},
+{
+"w": "Hupe",
+"m": [
+"Gerät am Auto, das einen lauten Ton macht"
+],
+"x": "Der Fahrer drückte auf die ⟦Hupe⟧."
+},
+{
+"w": "Russe",
+"m": [
+"Mensch aus dem größten Land der Welt"
+],
+"x": "Mein Nachbar ist ⟦Russe⟧ und spricht gut Deutsch."
+},
+{
+"w": "Dreizehn",
+"m": [
+"die Zahl 13"
+],
+"x": "Mein Sohn wird nächstes Jahr ⟦dreizehn⟧."
+},
+{
+"w": "Schleife",
+"m": [
+"Band, das man locker zu einem Knoten bindet",
+"Kurve, bei der man im Kreis fährt"
+],
+"x": "Sie band eine rote ⟦Schleife⟧ um das Geschenk."
+},
+{
+"w": "Schlinge",
+"m": [
+"Seil oder Draht, den man zu einem Kreis legt",
+"Falle für Tiere"
+],
+"x": "Er machte eine ⟦Schlinge⟧ in das Seil."
+},
+{
+"w": "Lehne",
+"m": [
+"Teil vom Stuhl, an den man den Rücken legt"
+],
+"x": "Der Stuhl hat eine hohe ⟦Lehne⟧."
+},
+{
+"w": "Leiste",
+"m": [
+"dünnes, langes Stück Holz"
+],
+"x": "Eine ⟦Leiste⟧ geht unten an der Wand entlang."
+},
+{
+"w": "Haupt",
+"m": [
+"Kopf; so sagte man früher",
+"wichtigster Mensch in einer Gruppe"
+],
+"x": "Der König neigte sein ⟦Haupt⟧."
+},
+{
+"w": "Pumpe",
+"m": [
+"Gerät, das Wasser oder Luft von einem Ort zum anderen bringt"
+],
+"x": "Die ⟦Pumpe⟧ bringt Wasser aus dem Keller."
+},
+{
+"w": "Kotze",
+"m": [
+"Essen, das man aus dem Magen wieder durch den Mund bringt (unhöflich)"
+],
+"x": "Im Auto roch es nach ⟦Kotze⟧."
+},
+{
+"w": "Schwelle",
+"m": [
+"kleine Stufe am Boden einer Tür"
+],
+"x": "Er blieb auf der ⟦Schwelle⟧ stehen."
+},
+{
+"w": "Reife",
+"m": [
+"Zustand, wenn Obst fertig gewachsen ist",
+"kluges, erwachsenes Verhalten"
+],
+"x": "Für ihr Alter hat sie schon viel ⟦Reife⟧."
+},
+{
+"w": "Zicke",
+"m": [
+"Ziege, ein weibliches Tier",
+"Frau, die schlechte Laune hat und schwierig ist (unhöflich)"
+],
+"x": "Sei nicht so eine ⟦Zicke⟧!"
+},
+{
+"w": "Niete",
+"m": [
+"Los, bei dem man nichts gewinnt",
+"Mensch, der etwas gar nicht gut kann"
+],
+"x": "Ich habe wieder nur eine ⟦Niete⟧ gezogen."
+},
+{
+"w": "Durchschnitt",
+"m": [
+"Zahl in der Mitte, wenn man alle Zahlen zusammen teilt",
+"nicht besonders gut und nicht besonders schlecht"
+],
+"x": "Im ⟦Durchschnitt⟧ schlafe ich sieben Stunden."
+},
+{
+"w": "Double",
+"m": [
+"Person, die für einen Schauspieler gefährliche Szenen spielt"
+],
+"x": "Das ⟦Double⟧ sprang für den Star aus dem Auto."
+},
+{
+"w": "Sehne",
+"m": [
+"Teil im Körper, der Muskeln und Knochen verbindet"
+],
+"x": "Er hat sich die ⟦Sehne⟧ im Fuß gerissen."
+},
+{
+"w": "Säge",
+"m": [
+"Werkzeug mit Zähnen, mit dem man Holz schneidet"
+],
+"x": "Mit der ⟦Säge⟧ schneidet er das Brett durch."
+},
+{
+"w": "Breite",
+"m": [
+"wie weit etwas von einer Seite zur anderen ist"
+],
+"x": "Der Tisch hat eine ⟦Breite⟧ von einem Meter."
+},
+{
+"w": "Fülle",
+"m": [
+"sehr große Menge"
+],
+"x": "Im Garten wachsen Blumen in großer ⟦Fülle⟧."
+},
+{
+"w": "Türglocke",
+"m": [
+"Gerät an der Tür, das klingelt, wenn man draußen drückt"
+],
+"x": "Die ⟦Türglocke⟧ klingelt, jemand steht vor der Tür."
+},
+{
+"w": "Express",
+"m": [
+"schneller Zug, der nicht überall hält",
+"sehr schnelle Lieferung"
+],
+"x": "Wir nehmen den ⟦Express⟧ nach München."
+},
+{
+"w": "Sperre",
+"m": [
+"etwas, das den Weg versperrt"
+],
+"x": "Wegen der ⟦Sperre⟧ konnten wir nicht weiterfahren."
+},
+{
+"w": "Pfiff",
+"m": [
+"kurzer, hoher Ton, den man mit dem Mund oder einer Pfeife macht"
+],
+"x": "Der Schiedsrichter gab den ⟦Pfiff⟧ zum Spielende."
+},
+{
+"w": "Kippe",
+"m": [
+"Rest einer Zigarette"
+],
+"x": "Auf dem Boden lagen viele ⟦Kippen⟧."
+},
+{
+"w": "Knete",
+"m": [
+"weiches Zeug, aus dem Kinder Figuren machen"
+],
+"x": "Die Kinder bauen aus ⟦Knete⟧ kleine Tiere."
+},
+{
+"w": "Gemahl",
+"m": [
+"Ehemann; so sagte man früher sehr höflich"
+],
+"x": "Die Königin kam mit ihrem ⟦Gemahl⟧."
+},
+{
+"w": "Gatte",
+"m": [
+"Ehemann; so sagte man früher sehr höflich"
+],
+"x": "Grüßen Sie bitte Ihren ⟦Gatten⟧ von mir."
+},
+{
+"w": "Milde",
+"m": [
+"freundliche, ruhige Art",
+"so, dass etwas nicht zu scharf und nicht zu kalt ist"
+],
+"x": "Das Wetter im Frühling ist von sanfter ⟦Milde⟧."
+},
+{
+"w": "Rechter",
+"skip": true
+},
+{
+"w": "Potential",
+"m": [
+"Möglichkeit, die noch nicht genutzt ist"
+],
+"x": "Der junge Spieler hat viel ⟦Potential⟧."
+},
+{
+"w": "Dope",
+"skip": true
+},
+{
+"w": "Weide",
+"m": [
+"Platz mit Gras, auf dem Kühe und Pferde fressen",
+"Baum, der oft am Wasser steht"
+],
+"x": "Die Kühe stehen auf der ⟦Weide⟧."
+},
+{
+"w": "League",
+"skip": true
+},
+{
+"w": "Spucke",
+"m": [
+"Wasser im Mund"
+],
+"x": "Das Baby hat viel ⟦Spucke⟧ im Mund."
+},
+{
+"w": "Vierzig",
+"m": [
+"die Zahl 40"
+],
+"x": "Mein Vater ist ⟦vierzig⟧ Jahre alt."
+},
+{
+"w": "Haube",
+"m": [
+"Mütze, die den ganzen Kopf bedeckt",
+"Teil vorne am Auto über dem Motor"
+],
+"x": "Die Köchin trägt eine weiße ⟦Haube⟧."
+},
+{
+"w": "Flöte",
+"m": [
+"Ding, in das man bläst, um Musik zu machen"
+],
+"x": "Meine Schwester spielt ⟦Flöte⟧ im Orchester."
+},
+{
+"w": "Nippel",
+"m": [
+"kleines Stück Metall, das zwei Rohre verbindet"
+],
+"x": "Der Techniker tauscht den ⟦Nippel⟧ am Rohr aus."
+},
+{
+"w": "Item",
+"skip": true
+},
+{
+"w": "Flanke",
+"m": [
+"Seite vom Körper eines Tieres",
+"hoher Ball zur Mitte beim Fußball"
+],
+"x": "Der Spieler schoss eine ⟦Flanke⟧ in den Strafraum."
+},
+{
+"w": "Widerrede",
+"m": [
+"Antwort, mit der man nicht einverstanden ist"
+],
+"x": "Bei uns gibt es keine ⟦Widerrede⟧!"
+},
+{
+"w": "Spüle",
+"m": [
+"Teil der Küche, in dem man Teller und Gläser wäscht"
+],
+"x": "Das schmutzige Geschirr liegt in der ⟦Spüle⟧."
+},
+{
+"w": "Durchreise",
+"m": [
+"Reise durch einen Ort, in dem man nicht bleibt"
+],
+"x": "Ich bin nur auf der ⟦Durchreise⟧ in Berlin."
+},
+{
+"w": "Ficke",
+"skip": true
+},
+{
+"w": "Kühler",
+"m": [
+"Teil im Auto, der den Motor kalt hält",
+"Behälter, der Getränke kalt hält"
+],
+"x": "Der ⟦Kühler⟧ vom Auto ist kaputt."
+},
+{
+"w": "Spare",
+"skip": true
+},
+{
+"w": "Linker",
+"skip": true
+},
+{
+"w": "Eiche",
+"m": [
+"großer, starker Baum mit hartem Holz"
+],
+"x": "Vor dem Haus steht eine alte ⟦Eiche⟧."
+},
+{
+"w": "Jungfer",
+"skip": true
+},
+{
+"w": "Leihe",
+"skip": true
+},
+{
+"w": "Exempel",
+"m": [
+"Beispiel, das zeigt, wie etwas geht oder was passiert"
+],
+"x": "Der Lehrer wollte ein ⟦Exempel⟧ statuieren."
+},
+{
+"w": "Trompete",
+"m": [
+"Ding aus Metall, in das man laut bläst, um Musik zu machen"
+],
+"x": "Mein Bruder lernt ⟦Trompete⟧ in der Musikschule."
+},
+{
+"w": "Putze",
+"skip": true
+},
+{
+"w": "Imperator",
+"skip": true
+},
+{
+"w": "Degen",
+"m": [
+"dünnes Schwert mit einer langen Spitze"
+],
+"x": "Der Mann zog seinen ⟦Degen⟧ aus der Scheide."
+},
+{
+"w": "Verbot",
+"m": [
+"Regel, die sagt, was man nicht tun darf"
+],
+"x": "Hier gilt ein ⟦Verbot⟧ für Autos."
+},
+{
+"w": "Gemahlin",
+"m": [
+"Ehefrau; so sagte man früher sehr höflich"
+],
+"x": "Der König kam mit seiner ⟦Gemahlin⟧."
+},
+{
+"w": "Vierzehn",
+"m": [
+"die Zahl 14"
+],
+"x": "Die Reise dauert ⟦vierzehn⟧ Tage."
+},
+{
+"w": "Schraube",
+"m": [
+"kleiner Stift aus Metall, den man in Holz oder Wand dreht"
+],
+"x": "Ich drehe die ⟦Schraube⟧ mit dem Schraubenzieher fest."
+},
+{
+"w": "Grundgütiger",
+"skip": true
+},
+{
+"w": "Muse",
+"m": [
+"Frau, die einem Künstler gute Ideen gibt"
+],
+"x": "Für den Maler war sie die ⟦Muse⟧."
+},
+{
+"w": "Schürze",
+"m": [
+"Kleidung, die man beim Kochen vorne trägt, damit man nicht schmutzig wird"
+],
+"x": "Beim Kochen trage ich eine ⟦Schürze⟧."
+},
+{
+"w": "Poet",
+"m": [
+"Mensch, der Gedichte schreibt"
+],
+"x": "Der ⟦Poet⟧ las ein Gedicht vor."
+},
+{
+"w": "Pole",
+"m": [
+"Mensch aus dem Land neben Deutschland, mit der Stadt Warschau"
+],
+"x": "Mein Kollege ist ⟦Pole⟧ und lebt seit Jahren hier."
+},
+{
+"w": "Schlich",
+"skip": true
+},
+{
+"w": "Knecht",
+"m": [
+"Mann, der früher auf dem Hof für Geld hart arbeitete"
+],
+"x": "Der ⟦Knecht⟧ fütterte morgens die Kühe."
+},
+{
+"w": "Patsche",
+"m": [
+"schwierige Lage, aus der man nicht leicht wieder rauskommt"
+],
+"x": "Ich sitze in der ⟦Patsche⟧, ich habe kein Geld mehr."
+},
+{
+"w": "Durchlaucht",
+"skip": true
+},
+{
+"w": "Wecke",
+"skip": true
+},
+{
+"w": "Träne",
+"m": [
+"Tropfen, der aus dem Auge kommt, wenn man weint"
+],
+"x": "Ihr liefen ⟦Tränen⟧ über das Gesicht."
+},
+{
+"w": "Zwinge",
+"m": [
+"Werkzeug, mit dem man zwei Dinge fest zusammen hält"
+],
+"x": "Er hält das Holz mit einer ⟦Zwinge⟧ fest."
+},
+{
+"w": "Röhre",
+"m": [
+"langes Rohr, in dem etwas fließt"
+],
+"x": "Das Wasser fließt durch eine dicke ⟦Röhre⟧."
+},
+{
+"w": "Urkunde",
+"m": [
+"offizielles Papier, das etwas bestätigt"
+],
+"x": "Er bekam eine ⟦Urkunde⟧ für den ersten Platz."
+},
+{
+"w": "Neige",
+"m": [
+"der letzte Rest in einem Glas oder einer Flasche"
+],
+"x": "Er trank das Glas bis zur ⟦Neige⟧ aus."
+},
+{
+"w": "Zelte",
+"skip": true
+},
+{
+"w": "Miau",
+"m": [
+"Laut, den eine Katze macht"
+],
+"x": "Die Katze machte laut ⟦Miau⟧ vor der Tür."
+},
+{
+"w": "Krähe",
+"m": [
+"großer, schwarzer Vogel"
+],
+"x": "Eine ⟦Krähe⟧ saß auf dem Dach."
+},
+{
+"w": "Ohrfeige",
+"m": [
+"Schlag mit der flachen Hand ins Gesicht"
+],
+"x": "Er bekam eine ⟦Ohrfeige⟧ und weinte."
+},
+{
+"w": "Antlitz",
+"m": [
+"Gesicht; so sagte man früher"
+],
+"x": "Ihr ⟦Antlitz⟧ war blass und traurig."
+},
+{
+"w": "Abi",
+"m": [
+"Prüfung am Ende der Schule, die man für die Uni braucht"
+],
+"x": "Nach dem ⟦Abi⟧ will ich studieren."
+},
+{
+"w": "Bürgersteig",
+"m": [
+"Weg neben der Straße, auf dem man zu Fuß geht"
+],
+"x": "Kinder dürfen nicht auf dem ⟦Bürgersteig⟧ Fahrrad fahren."
+},
+{
+"w": "Stütze",
+"m": [
+"Ding oder Mensch, das oder der etwas hält",
+"Hilfe für jemanden"
+],
+"x": "Der Balken ist eine ⟦Stütze⟧ für das Dach."
+},
+{
+"w": "Rubel",
+"m": [
+"Geld in Russland"
+],
+"x": "In Russland bezahlt man mit ⟦Rubel⟧."
+},
+{
+"w": "Gurke",
+"m": [
+"grünes, langes Gemüse für den Salat"
+],
+"x": "Ich schneide eine ⟦Gurke⟧ für den Salat."
+},
+{
+"w": "Hinterwäldler",
+"m": [
+"Mensch, der weit weg von der Stadt lebt und noch alt denkt"
+],
+"x": "Man nannte ihn spöttisch einen ⟦Hinterwäldler⟧."
+},
+{
+"w": "Schmiere",
+"m": [
+"weiches Fett, damit sich etwas leicht bewegt",
+"Person, die bei einem Verbrechen aufpasst"
+],
+"x": "Die Tür quietscht, sie braucht ⟦Schmiere⟧."
+},
+{
+"w": "Starre",
+"m": [
+"Zustand, in dem man sich nicht bewegen kann"
+],
+"x": "Vor Schreck fiel sie in eine ⟦Starre⟧."
+},
+{
+"w": "Taste",
+"m": [
+"Knopf, den man mit dem Finger drückt, zum Beispiel am Computer"
+],
+"x": "Drück bitte die rote ⟦Taste⟧."
+},
+{
+"w": "Olympia",
+"m": [
+"die großen Spiele für Menschen, die Sport machen, aus der ganzen Welt"
+],
+"x": "Sie fährt zu ⟦Olympia⟧ nach Paris."
+},
+{
+"w": "Festmahl",
+"m": [
+"großes, besonderes Essen für viele Leute"
+],
+"x": "Zur Hochzeit gab es ein großes ⟦Festmahl⟧."
+},
+{
+"w": "Funke",
+"m": [
+"winziges, heißes Stück Feuer, das durch die Luft fliegt"
+],
+"x": "Ein ⟦Funke⟧ sprang aus dem Kamin."
+},
+{
+"w": "Kante",
+"m": [
+"Linie, an der etwas aufhört",
+"scharfer Rand"
+],
+"x": "Pass auf die scharfe ⟦Kante⟧ am Tisch auf!"
+},
+{
+"w": "Charmante",
+"skip": true
+},
+{
+"w": "Raste",
+"skip": true
+},
+{
+"w": "Verlaub",
+"skip": true
+},
+{
+"w": "Fauler",
+"skip": true
+},
+{
+"w": "Feuchte",
+"m": [
+"Wasser in der Luft oder in einer Sache"
+],
+"x": "In dem alten Keller herrscht viel ⟦Feuchte⟧."
+},
+{
+"w": "Ochse",
+"m": [
+"männliche Kuh, die Arbeit macht oder gegessen wird",
+"dummer Mensch (unhöflich)"
+],
+"x": "Der ⟦Ochse⟧ zieht den Wagen über das Feld."
+},
+{
+"w": "Vertrieb",
+"m": [
+"Arbeit, bei der man Waren an Kunden verkauft"
+],
+"x": "Er arbeitet im ⟦Vertrieb⟧ einer großen Firma."
+},
+{
+"w": "Stiller",
+"skip": true
+},
+{
+"w": "Maniküre",
+"m": [
+"Arbeit an den Nägeln von der Hand, damit sie schön sind"
+],
+"x": "Sie geht jeden Monat zur ⟦Maniküre⟧."
+},
+{
+"w": "Sechzehn",
+"m": [
+"die Zahl 16"
+],
+"x": "Meine Nichte ist ⟦sechzehn⟧ Jahre alt."
+},
+{
+"w": "Geschworene",
+"skip": true
+},
+{
+"w": "Beschrieb",
+"skip": true
+},
+{
+"w": "Trübsal",
+"m": [
+"traurige Stimmung, wenn man sich nicht freut"
+],
+"x": "Er sitzt zu Hause und bläst ⟦Trübsal⟧."
+},
+{
+"w": "Haftstrafe",
+"m": [
+"Zeit, die jemand im Gefängnis verbringen muss"
+],
+"x": "Der Mann bekam eine ⟦Haftstrafe⟧ von zwei Jahren."
+},
+{
+"w": "Salbe",
+"m": [
+"weiche Medizin, die man auf die Haut streicht"
+],
+"x": "Der Arzt gab mir eine ⟦Salbe⟧ für den Arm."
+},
+{
+"w": "Leuchte",
+"m": [
+"Lampe, die ein Zimmer hell macht"
+],
+"x": "Die ⟦Leuchte⟧ im Flur ist kaputt."
+},
+{
+"w": "Klaue",
+"m": [
+"harter Fuß von Tieren wie Kühen und Schafen",
+"Hand (unhöflich)"
+],
+"x": "Die Kuh hat sich an der ⟦Klaue⟧ verletzt."
+},
+{
+"w": "Roth",
+"skip": true
+},
+{
+"w": "Härte",
+"m": [
+"wie fest und schwer etwas ist",
+"strenges, nicht freundliches Verhalten"
+],
+"x": "Der Stein hat eine große ⟦Härte⟧."
+},
+{
+"w": "Bohne",
+"m": [
+"grünes Gemüse, das in langen Stücken wächst",
+"Samen, aus dem man Kaffee macht"
+],
+"x": "Zum Mittagessen gibt es grüne ⟦Bohnen⟧."
+},
+{
+"w": "Spalte",
+"m": [
+"dünner, langer Riss",
+"Reihe von oben nach unten in der Zeitung"
+],
+"x": "In der Wand ist eine kleine ⟦Spalte⟧."
+},
+{
+"w": "Jumper",
+"m": [
+"warmes Teil zum Anziehen, wie ein dicker Pullover"
+],
+"x": "Sie trägt einen warmen ⟦Jumper⟧."
+},
+{
+"w": "Bürste",
+"m": [
+"Ding mit vielen kleinen Haaren zum Putzen"
+],
+"x": "Ich putze die Schuhe mit einer ⟦Bürste⟧."
+},
+{
+"w": "Rippe",
+"m": [
+"langer Knochen in der Brust"
+],
+"x": "Er hat sich eine ⟦Rippe⟧ gebrochen."
+},
+{
+"w": "Rutsche",
+"m": [
+"schräge Bahn, auf der Kinder nach unten fahren"
+],
+"x": "Die Kinder spielen an der ⟦Rutsche⟧."
+},
+{
+"w": "Mappe",
+"m": [
+"flache Hülle für Papiere",
+"Tasche für die Schule"
+],
+"x": "Die Papiere liegen in einer blauen ⟦Mappe⟧."
+},
+{
+"w": "Lümmel",
+"m": [
+"freches, unhöfliches Kind oder Mann"
+],
+"x": "Dieser kleine ⟦Lümmel⟧ hört nie zu."
+},
+{
+"w": "Schminke",
+"m": [
+"Farbe für das Gesicht, zum Beispiel für Augen und Lippen"
+],
+"x": "Sie trägt jeden Tag ⟦Schminke⟧ im Gesicht."
+},
+{
+"w": "Siebzehn",
+"m": [
+"die Zahl 17"
+],
+"x": "Mein Bruder ist ⟦siebzehn⟧ Jahre alt."
+},
+{
+"w": "Zimt",
+"m": [
+"braunes, süßes Zeug, das man für Kuchen nimmt"
+],
+"x": "Auf den Kaffee streue ich etwas ⟦Zimt⟧."
+},
+{
+"w": "Pelle",
+"m": [
+"dünne Haut von Obst oder Kartoffeln"
+],
+"x": "Die Kartoffeln koche ich mit der ⟦Pelle⟧."
+},
+{
+"w": "Erlegen",
+"skip": true
+},
+{
+"w": "Umstand",
+"m": [
+"Lage, in der etwas passiert",
+"große Mühe und viel Arbeit"
+],
+"x": "Unter diesen ⟦Umständen⟧ bleiben wir zu Hause."
+},
+{
+"w": "Kost",
+"m": [
+"Essen und Trinken",
+"Essen, das man regelmäßig bekommt"
+],
+"x": "In der Pension gibt es gute ⟦Kost⟧."
+},
+{
+"w": "Schmiss",
+"skip": true
+},
+{
+"w": "Automobil",
+"m": [
+"Fahrzeug mit Motor; so sagte man früher für Auto"
+],
+"x": "Das erste ⟦Automobil⟧ hatte keine Türen."
+},
+{
+"w": "Orgel",
+"m": [
+"sehr großes Ding in der Kirche mit vielen Pfeifen, mit dem man Musik macht"
+],
+"x": "In der Kirche spielt jemand auf der ⟦Orgel⟧."
+},
+{
+"w": "Brühe",
+"m": [
+"warme, klare Suppe aus Fleisch oder Gemüse",
+"schmutziges Wasser"
+],
+"x": "Bei Erkältung hilft eine heiße ⟦Brühe⟧."
+},
+{
+"w": "Klammer",
+"m": [
+"kleines Ding, das zwei Sachen zusammen hält",
+"Zeichen ( ) im Text"
+],
+"x": "Die Wäsche hängt mit ⟦Klammern⟧ an der Leine."
+},
+{
+"w": "Achtzehn",
+"m": [
+"die Zahl 18"
+],
+"x": "Mit ⟦achtzehn⟧ darf man in Deutschland wählen."
+},
+{
+"w": "Genüge",
+"m": [
+"so viel, dass es reicht"
+],
+"x": "Ich habe nun schon zur ⟦Genüge⟧ gewartet."
+},
+{
+"w": "Dichte",
+"m": [
+"wie viele Dinge auf einem Platz sind",
+"wie schwer etwas im Verhältnis zur Größe ist"
+],
+"x": "In der Stadt ist die ⟦Dichte⟧ der Häuser hoch."
+},
+{
+"w": "Wichsen",
+"skip": true
+},
+{
+"w": "Hieb",
+"m": [
+"heftiger Schlag"
+],
+"x": "Er bekam einen ⟦Hieb⟧ auf den Kopf."
+},
+{
+"w": "Keule",
+"m": [
+"dicker Stock, mit dem man schlagen kann",
+"Bein vom Huhn"
+],
+"x": "Ich esse gern die ⟦Keule⟧ vom Huhn."
+},
+{
+"w": "Zehntausend",
+"m": [
+"die Zahl 10 000"
+],
+"x": "Im Stadion waren ⟦zehntausend⟧ Menschen."
+},
+{
+"w": "Gelber",
+"skip": true
+},
+{
+"w": "Maid",
+"skip": true
+},
+{
+"w": "Bureau",
+"skip": true
+},
+{
+"w": "Frauchen",
+"m": [
+"Frau, der ein Hund gehört"
+],
+"x": "Der Hund wartet auf sein ⟦Frauchen⟧."
+},
+{
+"w": "Kühle",
+"m": [
+"leichte Kälte",
+"nicht freundliche Art"
+],
+"x": "Abends spürt man die ⟦Kühle⟧ im Garten."
+},
+{
+"w": "Zwiebel",
+"m": [
+"rundes Gemüse mit vielen Schichten, bei dem man weinen muss"
+],
+"x": "Beim Schneiden einer ⟦Zwiebel⟧ muss ich weinen."
+},
+{
+"w": "Raucher",
+"m": [
+"Mensch, der oft Zigaretten nimmt und den Rauch einatmet"
+],
+"x": "Mein Onkel ist ein starker ⟦Raucher⟧."
+},
+{
+"w": "Prison",
+"skip": true
+},
+{
+"w": "Lahme",
+"skip": true
+},
+{
+"w": "Ahne",
+"skip": true
+},
+{
+"w": "Säbel",
+"m": [
+"lange Waffe mit krummer Klinge"
+],
+"x": "Der Soldat zog seinen ⟦Säbel⟧."
+},
+{
+"w": "Glotze",
+"m": [
+"Fernseher; so sagt man oft"
+],
+"x": "Schalt bitte die ⟦Glotze⟧ aus!"
+},
+{
+"w": "Umkleide",
+"m": [
+"Raum, in dem man sich umzieht"
+],
+"x": "Nach dem Sport gehen wir in die ⟦Umkleide⟧."
+},
+{
+"w": "Spital",
+"m": [
+"Haus, in dem kranke Menschen behandelt werden"
+],
+"x": "Er musste eine Woche im ⟦Spital⟧ bleiben."
+},
+{
+"w": "Laufbursche",
+"skip": true
+},
+{
+"w": "Gemach",
+"skip": true
+},
+{
+"w": "Petze",
+"m": [
+"Kind, das den Lehrern erzählt, was andere Kinder falsch machen"
+],
+"x": "Niemand mag eine ⟦Petze⟧ in der Klasse."
+},
+{
+"w": "Ensemble",
+"m": [
+"Gruppe von Künstlern, die zusammen auftreten"
+],
+"x": "Das ⟦Ensemble⟧ spielt heute im Theater."
+},
+{
+"w": "Bey",
+"skip": true
+},
+{
+"w": "Speichel",
+"m": [
+"Flüssigkeit im Mund"
+],
+"x": "Beim Essen bildet sich viel ⟦Speichel⟧ im Mund."
+},
+{
+"w": "Tape",
+"m": [
+"Band, auf dem Musik oder Filme sind",
+"Band, das an der Sache klebt"
+],
+"x": "Er klebt das Kabel mit ⟦Tape⟧ fest."
+},
+{
+"w": "Pose",
+"m": [
+"Haltung, die man für ein Foto macht"
+],
+"x": "Sie stand in einer lustigen ⟦Pose⟧ vor der Kamera."
+},
+{
+"w": "Buche",
+"m": [
+"großer Baum mit glatter, grauer Haut",
+"Holz von diesem Baum"
+],
+"x": "Im Wald steht eine alte ⟦Buche⟧."
+},
+{
+"w": "Heiler",
+"m": [
+"Mensch, der andere gesund machen will, oft ohne Arzt"
+],
+"x": "Sie ging zu einem ⟦Heiler⟧ im Dorf."
+},
+{
+"w": "Schnalle",
+"m": [
+"Teil am Gürtel, mit dem man ihn schließt"
+],
+"x": "Die ⟦Schnalle⟧ am Gürtel ist aus Silber."
+},
+{
+"w": "Beauftragte",
+"skip": true
+},
+{
+"w": "Wonne",
+"m": [
+"großes Glück und Freude"
+],
+"x": "Es war eine ⟦Wonne⟧, im Garten zu sitzen."
+},
+{
+"w": "Linse",
+"m": [
+"kleine, runde Samen, die man kocht",
+"Glas in einer Brille oder Kamera"
+],
+"x": "Zum Essen gibt es eine Suppe mit ⟦Linsen⟧."
+},
+{
+"w": "Harfe",
+"m": [
+"großes Ding mit vielen Saiten in einem Rahmen, mit dem man Musik macht"
+],
+"x": "Sie spielt ⟦Harfe⟧ im Orchester."
+},
+{
+"w": "Faber",
+"skip": true
+},
+{
+"w": "Klapse",
+"skip": true
+},
+{
+"w": "Schleuse",
+"m": [
+"Tor im Kanal, das Wasser hoch oder tief macht, damit Schiffe fahren können"
+],
+"x": "Das Schiff fährt durch die ⟦Schleuse⟧."
+},
+{
+"w": "Schiene",
+"m": [
+"langer Weg aus Eisen, auf dem der Zug fährt"
+],
+"x": "Der Zug fährt auf den ⟦Schienen⟧."
+},
+{
+"w": "Vogue",
+"skip": true
+},
+{
+"w": "Seilen",
+"skip": true
+},
+{
+"w": "Zehnte",
+"skip": true
+},
+{
+"w": "Krempel",
+"m": [
+"alte, wertlose Sachen"
+],
+"x": "Der Keller ist voll mit altem ⟦Krempel⟧."
+},
+{
+"w": "Hysterie",
+"m": [
+"übertriebene, wilde Aufregung"
+],
+"x": "Bei der Nachricht brach ⟦Hysterie⟧ aus."
+},
+{
+"w": "Hecke",
+"m": [
+"viele Büsche, die dicht in einer Reihe wachsen"
+],
+"x": "Eine grüne ⟦Hecke⟧ steht um den Garten."
+},
+{
+"w": "Schmiede",
+"m": [
+"Werkstatt, in der man Metall heiß macht und formt"
+],
+"x": "Der Mann arbeitet in einer ⟦Schmiede⟧."
+},
+{
+"w": "Doppel",
+"m": [
+"Spiel, bei dem zwei gegen zwei spielen"
+],
+"x": "Im ⟦Doppel⟧ haben sie das Tennisspiel gewonnen."
+}
+]

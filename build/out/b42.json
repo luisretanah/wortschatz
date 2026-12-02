@@ -9,7 +9,7 @@
  {
   "w": "verbiegen",
   "m": [
-   "etwas so drücken, dass es nicht mehr gerade ist"
+   "etwas krumm machen, sodass es nicht mehr gerade ist"
   ],
   "x": "Das Kind hat den Löffel ⟦verbogen⟧."
  },
@@ -44,7 +44,7 @@
  {
   "w": "Veilchen",
   "m": [
-   "eine kleine blaue Blume mit gutem Duft",
+   "eine kleine, violette Blume mit gutem Duft",
    "ein blaues Auge nach einem Schlag"
   ],
   "x": "Im Frühling blühen im Garten die ersten ⟦Veilchen⟧."
@@ -73,8 +73,8 @@
  {
   "w": "Karo",
   "m": [
-   "ein rotes Zeichen bei Spielkarten",
-   "ein Muster aus vielen kleinen Vierecken"
+   "eine Farbe beim Kartenspiel, ein rotes Zeichen wie ein Viereck auf der Spitze",
+   "ein Muster aus Vierecken"
   ],
   "x": "Ich habe das Ass von ⟦Karo⟧ in der Hand."
  },
@@ -88,7 +88,7 @@
  {
   "w": "Umfang",
   "m": [
-   "wie lang die Linie rund um etwas ist",
+   "die Länge der Linie rund um etwas",
    "wie groß oder wie viel etwas ist"
   ],
   "x": "Der ⟦Umfang⟧ des Baumes ist drei Meter."
@@ -96,7 +96,8 @@
  {
   "w": "Sportsfreund",
   "m": [
-   "ein Freund, mit dem man Sport macht"
+   "ein Freund, der gern Sport macht oder anschaut",
+   "ein Mensch aus demselben Sportverein"
   ],
   "x": "Mein ⟦Sportsfreund⟧ und ich laufen jeden Samstag zusammen."
  },
@@ -160,7 +161,7 @@
  {
   "w": "Aufkleber",
   "m": [
-   "ein Bild aus Papier, das man auf etwas drückt und das dann hält"
+   "ein Bild oder Zettel, den man auf etwas klebt"
   ],
   "x": "Auf dem Auto klebt ein lustiger ⟦Aufkleber⟧."
  },
@@ -209,7 +210,7 @@
  {
   "w": "Jockey",
   "m": [
-   "ein Mensch, der bei einem Rennen auf dem Pferd sitzt"
+   "ein Mensch, der bei Pferderennen auf dem Pferd sitzt"
   ],
   "x": "Der ⟦Jockey⟧ hat das Rennen gewonnen."
  },
@@ -258,7 +259,7 @@
  {
   "w": "Punsch",
   "m": [
-   "ein heißes, süßes Getränk mit Saft und oft mit Alkohol"
+   "ein heißes, süßes Getränk, oft mit Alkohol"
   ],
   "x": "Auf dem Weihnachtsmarkt trinken wir heißen ⟦Punsch⟧."
  },
@@ -266,14 +267,14 @@
   "w": "Lebenszeit",
   "m": [
    "die Zeit, die man lebt",
-   "die Zeit, in der ein Ding funktioniert"
+   "die Zeit, in der ein Ding benutzbar ist"
   ],
   "x": "Wir haben nur eine begrenzte ⟦Lebenszeit⟧."
  },
  {
   "w": "Lutscher",
   "m": [
-   "ein süßes Ding auf einem Stab, das man in den Mund nimmt"
+   "ein süßes Bonbon an einem Stiel"
   ],
   "x": "Das Kind bekommt einen ⟦Lutscher⟧ vom Arzt."
  },
@@ -287,7 +288,7 @@
  {
   "w": "Freizeichen",
   "m": [
-   "der Ton im Telefon, bevor jemand antwortet"
+   "der Ton im Telefon, bevor jemand abnimmt"
   ],
   "x": "Ich höre das ⟦Freizeichen⟧, aber niemand geht ran."
  },
@@ -301,7 +302,7 @@
  {
   "w": "Schwimmer",
   "m": [
-   "ein Mensch, der im Wasser vorwärts kommt",
+   "ein Mensch, der schwimmt",
    "ein Ding, das auf dem Wasser bleibt"
   ],
   "x": "Der ⟦Schwimmer⟧ ist schon am anderen Ufer."
@@ -316,7 +317,7 @@
  {
   "w": "Robe",
   "m": [
-   "ein langes, schönes Kleid für ein Fest",
+   "ein langes, festliches Kleid",
    "ein langes Kleid, das Richter bei Gericht tragen"
   ],
   "x": "Sie trug eine schöne ⟦Robe⟧ zum Ball."
@@ -324,7 +325,7 @@
  {
   "w": "Ministerpräsident",
   "m": [
-   "der Chef der Regierung in einem Teil von Deutschland oder in einem Land"
+   "der Chef der Regierung in einem Bundesland oder Staat"
   ],
   "x": "Der ⟦Ministerpräsident⟧ hielt eine Rede im Parlament."
  },
@@ -345,14 +346,14 @@
  {
   "w": "Pariser",
   "m": [
-   "ein Mann, der in der Hauptstadt von Frankreich wohnt"
+   "ein Mensch aus Paris"
   ],
   "x": "Der ⟦Pariser⟧ zeigt uns seine Stadt."
  },
  {
   "w": "Dynastie",
   "m": [
-   "eine Familie, aus der viele Könige oder Herrscher kommen"
+   "eine Familie, in der viele Könige oder Herrscher nacheinander kommen"
   ],
   "x": "Diese ⟦Dynastie⟧ hat hundert Jahre das Land regiert."
  },
@@ -374,7 +375,7 @@
  {
   "w": "Zurückhaltung",
   "m": [
-   "wenn man ruhig und vorsichtig ist und nicht viel zeigt"
+   "wenn man ruhig und vorsichtig ist und sich nicht in den Vordergrund stellt"
   ],
   "x": "Er ist bekannt für seine ⟦Zurückhaltung⟧."
  },
@@ -392,7 +393,7 @@
  {
   "w": "Lava",
   "m": [
-   "heiße, flüssige Masse aus einem Berg, der Feuer spuckt"
+   "heißes, flüssiges Gestein aus einem Vulkan"
   ],
   "x": "Die ⟦Lava⟧ fließt den Berg hinunter."
  },
@@ -406,7 +407,7 @@
  {
   "w": "Wilderer",
   "m": [
-   "ein Mann, der im Wald Tiere jagt, obwohl er es nicht darf"
+   "ein Mann, der verbotenerweise Tiere im Wald jagt"
   ],
   "x": "Der Förster hat einen ⟦Wilderer⟧ gefangen."
  },
@@ -438,7 +439,7 @@
  {
   "w": "verstauchen",
   "m": [
-   "sich am Fuß oder an der Hand wehtun, weil man falsch gelaufen ist"
+   "sich am Fuß oder an der Hand wehtun, weil man falsch aufgetreten ist"
   ],
   "x": "Ich habe mir den Fuß ⟦verstaucht⟧."
  },
@@ -474,21 +475,21 @@
  {
   "w": "Koreanisch",
   "m": [
-   "die Sprache, die man in Seoul spricht"
+   "die Sprache, die man in Korea spricht"
   ],
   "x": "Sie lernt ⟦Koreanisch⟧ an der Uni."
  },
  {
   "w": "verwahren",
   "m": [
-   "etwas für eine Zeit sicher haben, das einem nicht gehört"
+   "etwas für eine Zeit sicher aufbewahren, das einem nicht gehört"
   ],
   "x": "Kannst du meinen Schlüssel kurz ⟦verwahren⟧?"
  },
  {
   "w": "einfügen",
   "m": [
-   "etwas an eine Stelle dazu tun",
+   "etwas an eine Stelle dazustecken oder dazuschreiben",
    "sich an eine neue Umgebung gewöhnen"
   ],
   "x": "Du kannst hier noch ein Wort ⟦einfügen⟧."
@@ -504,7 +505,7 @@
  {
   "w": "Port",
   "m": [
-   "ein süßer, starker Wein"
+   "ein süßer, starker Wein aus Portugal"
   ],
   "x": "Nach dem Essen trinken wir ein Glas ⟦Port⟧."
  },
@@ -543,7 +544,7 @@
  {
   "w": "biologisch",
   "m": [
-   "zum Leben und zur Natur",
+   "zum Leben und zur Natur gehörig",
    "ohne Chemie gemacht, aus der Natur"
   ],
   "x": "Wir kaufen nur ⟦biologisch⟧ angebautes Gemüse."
@@ -559,7 +560,8 @@
  {
   "w": "ausspannen",
   "m": [
-   "sich ausruhen und nichts tun"
+   "sich ausruhen und nichts tun",
+   "das Pferd vom Wagen losmachen"
   ],
   "x": "Im Urlaub möchte ich richtig ⟦ausspannen⟧."
  },
@@ -588,14 +590,14 @@
  {
   "w": "Bakterie",
   "m": [
-   "ein sehr kleines Lebewesen, das man ohne Gerät nicht sieht"
+   "ein sehr kleines Lebewesen, das man nur mit dem Mikroskop sieht"
   ],
   "x": "Manche ⟦Bakterien⟧ machen uns krank."
  },
  {
   "w": "Bakterium",
   "m": [
-   "ein sehr kleines Lebewesen, das man ohne Gerät nicht sieht"
+   "ein sehr kleines Lebewesen, das man nur mit dem Mikroskop sieht"
   ],
   "x": "Ein ⟦Bakterium⟧ hat die Krankheit ausgelöst."
  },
@@ -661,7 +663,7 @@
  {
   "w": "durchsickern",
   "m": [
-   "langsam durch etwas laufen",
+   "langsam durch etwas durchlaufen",
    "langsam bekannt werden, obwohl es geheim ist"
   ],
   "x": "Das Wasser ⟦sickert⟧ durch die Decke ⟦durch⟧."
@@ -676,15 +678,15 @@
  {
   "w": "stimulieren",
   "m": [
-   "etwas wecken oder stärker machen"
+   "etwas anregen, damit es stärker wird"
   ],
   "x": "Kaffee ⟦stimuliert⟧ den Kreislauf."
  },
  {
   "w": "Kondition",
   "m": [
-   "wie lange und gut man körperlich kann",
-   "die Regeln für Preis und Bezahlen beim Kaufen"
+   "wie lange und gut man körperlich durchhält",
+   "die Regeln für Preis und Zahlung beim Kauf"
   ],
   "x": "Nach dem Training habe ich eine bessere ⟦Kondition⟧."
  },
@@ -698,7 +700,7 @@
  {
   "w": "Meisterin",
   "m": [
-   "eine Frau, die ihre Arbeit besonders gut kann und anderen etwas beibringt"
+   "eine Frau, die ihr Fach besonders gut kann und andere ausbilden darf"
   ],
   "x": "Die ⟦Meisterin⟧ zeigt dem Lehrling die Arbeit."
  },
@@ -706,7 +708,7 @@
   "w": "Kult",
   "m": [
    "eine feste Art, einen Gott zu ehren",
-   "wenn man jemanden oder etwas zu sehr mag"
+   "wenn man jemanden oder etwas zu sehr verehrt"
   ],
   "x": "Um den Sänger gibt es einen richtigen ⟦Kult⟧."
  },
@@ -753,7 +755,7 @@
  {
   "w": "Brosche",
   "m": [
-   "ein kleiner Schmuck mit einer Nadel, den man an den Mantel steckt"
+   "ein Schmuckstück mit einer Nadel, das man an die Kleidung steckt"
   ],
   "x": "Sie trägt eine silberne ⟦Brosche⟧ am Mantel."
  },
@@ -795,15 +797,15 @@
  {
   "w": "Tulpe",
   "m": [
-   "eine Blume mit großen Blättern in schönen Farben im Frühling",
-   "ein Glas in der Form dieser Blume"
+   "eine Blume mit großer, bunter Blüte im Frühling",
+   "ein Glas in der Form einer Blüte"
   ],
   "x": "Im Garten blühen rote ⟦Tulpen⟧."
  },
  {
   "w": "Crewmitglied",
   "m": [
-   "eine Person, die mit anderen zusammen auf einem Schiff oder Flugzeug arbeitet"
+   "eine Person, die zu einer Gruppe von Arbeitenden auf Schiff oder Flugzeug gehört"
   ],
   "x": "Jedes ⟦Crewmitglied⟧ hat seine Aufgabe auf dem Schiff."
  },
@@ -868,7 +870,7 @@
  {
   "w": "Transplantation",
   "m": [
-   "eine Operation, bei der ein Teil von einem Menschen in einen anderen kommt"
+   "eine Operation, bei der man ein Organ von einem Menschen in einen anderen setzt"
   ],
   "x": "Er braucht eine ⟦Transplantation⟧ der Niere."
  },
@@ -893,14 +895,14 @@
  {
   "w": "Mobiltelefon",
   "m": [
-   "ein Telefon, das man mitnehmen kann"
+   "ein Telefon, das man überallhin mitnehmen kann"
   ],
   "x": "Mein ⟦Mobiltelefon⟧ liegt auf dem Tisch."
  },
  {
   "w": "Sternschnuppe",
   "m": [
-   "ein heller Strich am Himmel in der Nacht, der schnell wieder weg ist"
+   "ein heller Strich am Nachthimmel, der schnell vorbeigeht"
   ],
   "x": "Ich habe eine ⟦Sternschnuppe⟧ gesehen und mir etwas gewünscht."
  },
@@ -914,7 +916,7 @@
  {
   "w": "nagen",
   "m": [
-   "mit den Zähnen immer wieder an etwas beißen",
+   "mit den Zähnen kleine Stücke abbeißen",
    "jemanden lange traurig oder nervös machen"
   ],
   "x": "Der Hund ⟦nagt⟧ an einem Knochen."
@@ -923,7 +925,7 @@
   "w": "transferieren",
   "m": [
    "Geld von einem Konto auf ein anderes schicken",
-   "einen Spieler zu einer anderen Mannschaft holen"
+   "einen Spieler zu einem anderen Verein holen"
   ],
   "x": "Ich ⟦transferiere⟧ das Geld heute auf dein Konto."
  },
@@ -931,14 +933,14 @@
   "w": "blinken",
   "m": [
    "mit Licht kurz an und aus gehen",
-   "beim Auto zeigen, dass man nach links oder rechts fährt"
+   "beim Auto zeigen, dass man abbiegen will"
   ],
   "x": "Vor der Kurve musst du ⟦blinken⟧."
  },
  {
   "w": "Bambi",
   "m": [
-   "ein ganz junges Tier im Wald, das wie ein kleiner Hirsch aussieht"
+   "ein junges Reh"
   ],
   "x": "Das ⟦Bambi⟧ stand mitten im Wald."
  },
@@ -953,7 +955,7 @@
  {
   "w": "Malaria",
   "m": [
-   "eine Krankheit mit hohem Fieber, die man in warmen Ländern bekommen kann"
+   "eine Krankheit mit Fieber, die Mücken in warmen Ländern bringen"
   ],
   "x": "In manchen Ländern bekommt man Tabletten gegen ⟦Malaria⟧."
  },
@@ -967,7 +969,7 @@
  {
   "w": "Ader",
   "m": [
-   "ein dünnes Rohr im Körper, in dem Blut fließt"
+   "ein dünner Schlauch im Körper, in dem Blut fließt"
   ],
   "x": "Die Ärztin fand die ⟦Ader⟧ im Arm sofort."
  },
@@ -989,7 +991,7 @@
  {
   "w": "Hocker",
   "m": [
-   "ein einfacher Stuhl ohne Rücken"
+   "ein einfacher Stuhl ohne Lehne"
   ],
   "x": "Setz dich auf den ⟦Hocker⟧ in der Küche."
  },
@@ -1010,7 +1012,7 @@
  {
   "w": "Videokamera",
   "m": [
-   "ein Gerät, mit dem man Filme macht"
+   "ein Gerät, mit dem man bewegte Bilder aufnimmt"
   ],
   "x": "Wir haben die Hochzeit mit einer ⟦Videokamera⟧ gefilmt."
  },
@@ -1024,15 +1026,15 @@
  {
   "w": "baumeln",
   "m": [
-   "frei von oben hängen und sich hin und her bewegen"
+   "frei von oben herunterhängen und sich hin und her bewegen"
   ],
   "x": "Die Schlüssel ⟦baumeln⟧ an einem Band."
  },
  {
   "w": "zusetzen",
   "m": [
-   "jemandem sehr viel Mühe machen oder ihn nicht in Ruhe lassen",
-   "ein Loch voll machen, sodass nichts mehr durchgeht"
+   "jemanden stark belasten oder immer wieder bedrängen",
+   "ein Loch zumachen, sodass nichts mehr durchgeht"
   ],
   "x": "Die Hitze hat uns stark ⟦zugesetzt⟧."
  },
@@ -1053,7 +1055,7 @@
  {
   "w": "derweil",
   "m": [
-   "in dieser Zeit, gleichzeitig"
+   "in dieser Zeit, währenddessen"
   ],
   "x": "Ich koche, du kannst ⟦derweil⟧ den Tisch decken."
  },
@@ -1074,7 +1076,7 @@
  {
   "w": "Heuhaufen",
   "m": [
-   "ein großer Haufen aus trockenem Gras"
+   "ein großer Haufen von getrocknetem Gras"
   ],
   "x": "Die Katze schläft im ⟦Heuhaufen⟧."
  },
@@ -1088,15 +1090,15 @@
  {
   "w": "Cracker",
   "m": [
-   "ein kleiner, trockener Keks, der nach Salz schmeckt",
-   "eine Person, die in fremde Computer geht, obwohl sie es nicht darf"
+   "ein kleines, trockenes Gebäck, das salzig schmeckt",
+   "eine Person, die verbotenerweise in fremde Computer geht"
   ],
   "x": "Zum Käse esse ich gern ein paar ⟦Cracker⟧."
  },
  {
   "w": "Bürokratie",
   "m": [
-   "viele Regeln und Papiere, die man bei einem Amt braucht"
+   "viele Regeln und Papiere, die man bei Ämtern braucht"
   ],
   "x": "Die ⟦Bürokratie⟧ in Deutschland nervt mich manchmal."
  },
@@ -1118,7 +1120,7 @@
  {
   "w": "Variable",
   "m": [
-   "etwas, das sich ändern kann, zum Beispiel ein Buchstabe in einer Formel"
+   "etwas, das sich ändern kann, in der Mathematik oft ein Buchstabe"
   ],
   "x": "In der Formel steht x als ⟦Variable⟧."
  },
@@ -1132,7 +1134,7 @@
  {
   "w": "wegpusten",
   "m": [
-   "mit Luft aus dem Mund etwas weg machen"
+   "mit Luft etwas wegblasen"
   ],
   "x": "Der Wind ⟦pustet⟧ die Blätter ⟦weg⟧."
  },
@@ -1156,12 +1158,12 @@
   "m": [
    "ein starkes Gefühl, wenn man sehr aufgeregt ist"
   ],
-  "x": "Vor ⟦Erregung⟧ konnte er nicht schlafen."
+  "x": "Vor Erregung konnte er nicht schlafen. ⟦Erregung⟧"
  },
  {
   "w": "Holländer",
   "m": [
-   "ein Mann aus den Niederlanden"
+   "ein Mensch aus den Niederlanden"
   ],
   "x": "Der ⟦Holländer⟧ fährt jeden Tag mit dem Fahrrad."
  },
@@ -1179,29 +1181,29 @@
  {
   "w": "portugiesisch",
   "m": [
-   "aus dem Land im Westen von Spanien"
+   "aus Portugal"
   ],
   "x": "Wir essen heute ⟦portugiesisch⟧."
  },
  {
   "w": "ankämpfen",
   "m": [
-   "sich sehr bemühen gegen etwas Schwieriges"
+   "sich sehr anstrengen gegen etwas Schwieriges"
   ],
   "x": "Er muss gegen die Müdigkeit ⟦ankämpfen⟧."
  },
  {
   "w": "Anstellung",
   "m": [
-   "eine Stelle, bei der man für seine Arbeit Geld bekommt"
+   "eine Arbeitsstelle, bei der man Geld bekommt"
   ],
   "x": "Sie hat endlich eine feste ⟦Anstellung⟧ gefunden."
  },
  {
   "w": "Plasma",
   "m": [
-   "der Teil vom Blut, der wie Wasser ist",
-   "ein Stoff im Inneren von jeder Zelle"
+   "der flüssige Teil vom Blut",
+   "ein Stoff im Inneren von Zellen"
   ],
   "x": "Das ⟦Plasma⟧ transportiert Stoffe durch den Körper."
  },
@@ -1222,7 +1224,7 @@
  {
   "w": "Crash",
   "m": [
-   "ein Unfall, bei dem Autos zusammen fahren und kaputt gehen",
+   "ein Unfall, bei dem Autos zusammenstoßen",
    "wenn plötzlich viel Geld verloren geht"
   ],
   "x": "Beim ⟦Crash⟧ wurde zum Glück niemand verletzt."
@@ -1230,7 +1232,7 @@
  {
   "w": "Gymnasium",
   "m": [
-   "eine Schule, nach der man studieren darf"
+   "eine Schule, die zum Abitur führt"
   ],
   "x": "Mein Sohn geht aufs ⟦Gymnasium⟧."
  },
@@ -1266,7 +1268,7 @@
  {
   "w": "vernaschen",
   "m": [
-   "etwas Süßes mit Freude essen"
+   "etwas Süßes mit Genuss aufessen"
   ],
   "x": "Die Kinder haben alle Kekse ⟦vernascht⟧."
  },
@@ -1338,7 +1340,7 @@
  {
   "w": "Wenn",
   "m": [
-   "eine Bedingung, die etwas kleiner macht"
+   "eine Bedingung, die etwas einschränkt"
   ],
   "x": "Ich will kein ⟦Wenn⟧ und kein Aber hören."
  },
@@ -1359,14 +1361,14 @@
  {
   "w": "Frack",
   "m": [
-   "eine schwarze Jacke für Männer bei einem sehr festen Fest"
+   "eine schwarze, festliche Jacke für Männer"
   ],
   "x": "Der Pianist trug einen ⟦Frack⟧."
  },
  {
   "w": "Aufpasser",
   "m": [
-   "eine Person, die schaut, dass nichts passiert"
+   "eine Person, die auf jemanden oder etwas aufpasst"
   ],
   "x": "Der ⟦Aufpasser⟧ steht vor der Tür."
  },
@@ -1395,7 +1397,7 @@
  {
   "w": "hinzuziehen",
   "m": [
-   "noch jemanden um Rat bitten"
+   "noch jemanden um Rat fragen oder dazuholen"
   ],
   "x": "Wir müssen einen Arzt ⟦hinzuziehen⟧."
  },
@@ -1416,21 +1418,22 @@
  {
   "w": "anlangen",
   "m": [
-   "an einem Ort ankommen"
+   "an einem Ort ankommen",
+   "etwas betreffen"
   ],
   "x": "Wir sind spät am Bahnhof ⟦angelangt⟧."
  },
  {
   "w": "Schlips",
   "m": [
-   "ein Band aus Stoff, das Männer um den Hals binden, zum Anzug"
+   "ein Stoffband, das man um den Hals bindet, zum Anzug"
   ],
   "x": "Er trägt zum Hemd einen blauen ⟦Schlips⟧."
  },
  {
   "w": "Bernstein",
   "m": [
-   "ein gelber Stein, aus dem man Schmuck macht"
+   "ein gelber Stein aus altem Harz, für Schmuck"
   ],
   "x": "Sie trägt eine Kette aus ⟦Bernstein⟧."
  },
@@ -1459,14 +1462,14 @@
  {
   "w": "Cornflakes",
   "m": [
-   "süße, trockene Stücke aus Mais, die man mit Milch isst"
+   "süße, knusprige Flocken aus Mais, die man mit Milch isst"
   ],
   "x": "Zum Frühstück esse ich ⟦Cornflakes⟧ mit Milch."
  },
  {
   "w": "Lounge",
   "m": [
-   "ein Raum mit bequemen Stühlen zum Warten oder Ausruhen"
+   "ein Raum mit bequemen Sesseln zum Warten oder Ausruhen"
   ],
   "x": "Im Flughafen warten wir in der ⟦Lounge⟧."
  },
@@ -1494,15 +1497,15 @@
  {
   "w": "vorankommen",
   "m": [
-   "auf dem Weg weiter nach vorn gehen",
-   "bei der Arbeit Fortschritte machen"
+   "auf dem Weg weiterkommen",
+   "bei einer Arbeit Fortschritte machen"
   ],
   "x": "Wir ⟦kommen⟧ mit dem Projekt gut ⟦voran⟧."
  },
  {
   "w": "knirschen",
   "m": [
-   "ein hartes Geräusch machen, wie Schnee oder Sand unter den Schuhen"
+   "ein hartes, kratzendes Geräusch machen"
   ],
   "x": "Der Schnee ⟦knirscht⟧ unter meinen Schuhen."
  },
@@ -1516,7 +1519,7 @@
  {
   "w": "Kunststück",
   "m": [
-   "etwas, das nur wenige können und das schwer ist"
+   "etwas, das man nur mit viel Geschick schafft"
   ],
   "x": "Der Zauberer zeigt ein tolles ⟦Kunststück⟧."
  },
@@ -1530,8 +1533,8 @@
  {
   "w": "Hülse",
   "m": [
-   "eine feste Hülle, in der etwas steckt",
-   "die Schale um Erbsen und Bohnen"
+   "eine feste, längliche Hülle, in der etwas steckt",
+   "eine Frucht, in der kleine Samen liegen, zum Beispiel Erbsen"
   ],
   "x": "Die Erbsen liegen in einer grünen ⟦Hülse⟧."
  },
@@ -1545,7 +1548,7 @@
  {
   "w": "Glaube",
   "m": [
-   "das, was man in der Religion für wahr hält",
+   "das, woran man in der Religion glaubt",
    "wenn man etwas sicher meint, ohne es zu wissen"
   ],
   "x": "Ihr ⟦Glaube⟧ gibt ihr Kraft."
@@ -1553,7 +1556,7 @@
  {
   "w": "Glauben",
   "m": [
-   "das, was man in der Religion für wahr hält",
+   "das, woran man in der Religion glaubt",
    "wenn man etwas sicher meint, ohne es zu wissen"
   ],
   "x": "Er hat seinen ⟦Glauben⟧ nie verloren."
@@ -1561,14 +1564,14 @@
  {
   "w": "Watt",
   "m": [
-   "der Boden am Meer, der manchmal trocken und manchmal unter Wasser ist"
+   "der Meeresboden an der Küste, der bei Ebbe trocken ist"
   ],
   "x": "Bei Ebbe kann man im ⟦Watt⟧ spazieren gehen."
  },
  {
   "w": "Geiger",
   "m": [
-   "ein Mann, der ein Musikinstrument mit Saiten spielt"
+   "ein Mann, der Geige spielt"
   ],
   "x": "Der ⟦Geiger⟧ spielt ein schönes Lied."
  },
@@ -1589,7 +1592,7 @@
  {
   "w": "überfüllen",
   "m": [
-   "zu viel in etwas tun"
+   "zu viel in etwas hineintun"
   ],
   "x": "Bitte nicht den Koffer ⟦überfüllen⟧."
  },
@@ -1603,7 +1606,7 @@
  {
   "w": "litauisch",
   "m": [
-   "aus einem Land im Norden von Europa"
+   "aus Litauen"
   ],
   "x": "Ich habe ein ⟦litauisches⟧ Buch gelesen."
  },
@@ -1667,7 +1670,8 @@
  {
   "w": "Elektronik",
   "m": [
-   "die Teile in einem Gerät, die mit Strom arbeiten"
+   "die Technik mit kleinen Teilen, die mit Strom arbeiten",
+   "die elektrischen Teile in einem Gerät"
   ],
   "x": "Die ⟦Elektronik⟧ im Auto ist kaputt."
  },
@@ -1688,7 +1692,7 @@
  {
   "w": "Popo",
   "m": [
-   "die Stelle am Körper, auf der man sitzt"
+   "der Körperteil, auf dem man sitzt"
   ],
   "x": "Das Baby hat einen kleinen runden ⟦Popo⟧."
  },
@@ -1710,14 +1714,14 @@
   "w": "Haarfarbe",
   "m": [
    "die Farbe der Haare",
-   "ein Mittel, mit dem man den Haaren eine neue Farbe gibt"
+   "ein Mittel, mit dem man die Haare färbt"
   ],
   "x": "Meine ⟦Haarfarbe⟧ ist braun."
  },
  {
   "w": "Kidnapper",
   "m": [
-   "ein Mensch, der eine Person mit Gewalt mitnimmt und nicht frei lässt"
+   "ein Mensch, der eine Person mit Gewalt wegbringt und nicht freilässt"
   ],
   "x": "Die Polizei sucht den ⟦Kidnapper⟧."
  },
@@ -1740,8 +1744,8 @@
  {
   "w": "Anmeldung",
   "m": [
-   "wenn man seinen Namen für etwas aufschreibt",
-   "das Papier, mit dem man sich meldet"
+   "wenn man sich für etwas einträgt",
+   "das Papier oder Formular, mit dem man sich einträgt"
   ],
   "x": "Für den Kurs brauchst du eine ⟦Anmeldung⟧."
  },

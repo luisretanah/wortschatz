@@ -1,0 +1,1565 @@
+[
+{
+"w": "Ich",
+"m": [
+"die eigene Person, das, was man selbst ist"
+],
+"x": "Mein ⟦Ich⟧ braucht manchmal Ruhe."
+},
+{
+"w": "Sie",
+"m": [
+"höfliches Wort für eine Person, die man nicht gut kennt"
+],
+"x": "Können ⟦Sie⟧ mir bitte helfen?"
+},
+{
+"w": "Die",
+"skip": true
+},
+{
+"w": "Mir",
+"skip": true
+},
+{
+"w": "Nein",
+"m": [
+"eine Antwort, die etwas ablehnt"
+],
+"x": "Auf meine Frage kam ein klares ⟦Nein⟧."
+},
+{
+"w": "Habe",
+"m": [
+"alles, was einer Person gehört"
+],
+"x": "Sie verlor ihre ganze ⟦Habe⟧ bei dem Brand."
+},
+{
+"w": "Hast",
+"m": [
+"große Eile, bei der man nervös ist"
+],
+"x": "Er aß in großer ⟦Hast⟧ sein Frühstück."
+},
+{
+"w": "Sein",
+"m": [
+"das Leben, das Existieren"
+],
+"x": "Das ⟦Sein⟧ ist für viele Menschen eine große Frage."
+},
+{
+"w": "Nichts",
+"m": [
+"ein Ort oder Zustand ohne irgendetwas darin"
+],
+"x": "Er starrte ins ⟦Nichts⟧."
+},
+{
+"w": "Man",
+"skip": true
+},
+{
+"w": "Muss",
+"m": [
+"etwas, das man unbedingt tun oder haben will"
+],
+"x": "Ein Handy ist für ihn ein ⟦Muss⟧."
+},
+{
+"w": "Etwas",
+"m": [
+"eine Sache, die man nicht genau nennt"
+],
+"x": "Ich möchte dir ⟦etwas⟧ zeigen."
+},
+{
+"w": "Mehr",
+"m": [
+"eine größere Menge als vorher"
+],
+"x": "Das ist ein ⟦Mehr⟧ an Arbeit."
+},
+{
+"w": "Einer",
+"skip": true
+},
+{
+"w": "Okay",
+"skip": true
+},
+{
+"w": "Frau",
+"m": [
+"erwachsener weiblicher Mensch"
+],
+"x": "Die ⟦Frau⟧ dort kennt meine Mutter."
+},
+{
+"w": "Zwei",
+"m": [
+"die Zahl nach eins"
+],
+"x": "Ich habe ⟦zwei⟧ Katzen."
+},
+{
+"w": "Liebe",
+"m": [
+"starkes Gefühl für einen Menschen, den man sehr gern hat"
+],
+"x": "Er schreibt ihr einen Brief voller ⟦Liebe⟧."
+},
+{
+"w": "Jemand",
+"m": [
+"eine Person, die man nicht kennt oder nicht nennt"
+],
+"x": "Da ist ⟦jemand⟧ an der Tür."
+},
+{
+"w": "Paar",
+"m": [
+"zwei Menschen, die zusammen sind"
+],
+"x": "Das ⟦Paar⟧ geht Hand in Hand spazieren."
+},
+{
+"w": "Selbst",
+"m": [
+"die eigene Person, wie man wirklich ist"
+],
+"x": "Er hat sein wahres ⟦Selbst⟧ gefunden."
+},
+{
+"w": "Denke",
+"skip": true
+},
+{
+"w": "Drei",
+"m": [
+"die Zahl nach zwei"
+],
+"x": "Wir haben ⟦drei⟧ Zimmer."
+},
+{
+"w": "Warte",
+"skip": true
+},
+{
+"w": "Niemand",
+"m": [
+"keine Person"
+],
+"x": "Es ist ⟦niemand⟧ zu Hause."
+},
+{
+"w": "Mache",
+"skip": true
+},
+{
+"w": "Sage",
+"m": [
+"eine sehr alte Geschichte, die oft nicht wahr ist"
+],
+"x": "Ich lese gern die ⟦Sage⟧ vom Rattenfänger."
+},
+{
+"w": "All",
+"m": [
+"der Raum mit den Sternen und Planeten"
+],
+"x": "Ein Satellit fliegt durch das ⟦All⟧."
+},
+{
+"w": "Eins",
+"m": [
+"die Zahl nach null"
+],
+"x": "Ich habe in Mathe eine ⟦Eins⟧ geschrieben."
+},
+{
+"w": "Bisschen",
+"m": [
+"eine kleine Menge"
+],
+"x": "Ich hätte gern ein ⟦bisschen⟧ Zucker."
+},
+{
+"w": "Ruhe",
+"m": [
+"Zustand ohne Lärm und ohne Stress"
+],
+"x": "In der Bibliothek ist es still, dort hat man ⟦Ruhe⟧."
+},
+{
+"w": "Fünf",
+"m": [
+"die Zahl nach vier"
+],
+"x": "Ich bin um ⟦fünf⟧ Uhr zu Hause."
+},
+{
+"w": "Erste",
+"skip": true
+},
+{
+"w": "Schau",
+"m": [
+"etwas, das man anderen zeigt"
+],
+"x": "Die ⟦Schau⟧ im Museum ist sehr schön."
+},
+{
+"w": "Vier",
+"m": [
+"die Zahl nach drei"
+],
+"x": "Der Tisch hat ⟦vier⟧ Beine."
+},
+{
+"w": "Schule",
+"m": [
+"ein Ort, an dem Kinder lernen"
+],
+"x": "Meine Tochter geht gern zur ⟦Schule⟧."
+},
+{
+"w": "Teil",
+"m": [
+"ein Stück von einem Ganzen",
+"ein Stück Kleidung"
+],
+"x": "Ich gebe dir einen ⟦Teil⟧ vom Kuchen."
+},
+{
+"w": "Mensch",
+"m": [
+"ein Lebewesen, das sprechen und denken kann"
+],
+"x": "Jeder ⟦Mensch⟧ braucht Freunde."
+},
+{
+"w": "Rede",
+"m": [
+"das, was man vor vielen Leuten spricht"
+],
+"x": "Der Chef hält eine kurze ⟦Rede⟧."
+},
+{
+"w": "Papa",
+"m": [
+"Wort für den eigenen Vater"
+],
+"x": "Mein ⟦Papa⟧ kocht heute Abend."
+},
+{
+"w": "Zehn",
+"m": [
+"die Zahl nach neun"
+],
+"x": "Der Film dauert ⟦zehn⟧ Minuten."
+},
+{
+"w": "Stunde",
+"m": [
+"60 Minuten"
+],
+"x": "Der Bus kommt in einer ⟦Stunde⟧."
+},
+{
+"w": "Sechs",
+"m": [
+"die Zahl nach fünf"
+],
+"x": "Wir sind ⟦sechs⟧ Personen."
+},
+{
+"w": "Stelle",
+"m": [
+"ein Platz oder Ort",
+"eine Arbeit, für die man bezahlt wird"
+],
+"x": "An dieser ⟦Stelle⟧ ist die Straße nass."
+},
+{
+"w": "Suche",
+"m": [
+"das Bemühen, etwas zu finden"
+],
+"x": "Ich bin auf der ⟦Suche⟧ nach meinem Schlüssel."
+},
+{
+"w": "Erde",
+"m": [
+"der Planet, auf dem wir leben",
+"der Boden, in dem Pflanzen wachsen"
+],
+"x": "Die ⟦Erde⟧ dreht sich um die Sonne."
+},
+{
+"w": "Körper",
+"m": [
+"alles, was einen Menschen oder ein Tier von außen ausmacht"
+],
+"x": "Sport ist gut für den ⟦Körper⟧."
+},
+{
+"w": "Schöne",
+"skip": true
+},
+{
+"w": "Stimme",
+"m": [
+"der Klang, den man beim Sprechen oder Singen macht"
+],
+"x": "Sie hat eine schöne ⟦Stimme⟧."
+},
+{
+"w": "Acht",
+"m": [
+"die Zahl nach sieben"
+],
+"x": "Die Schule beginnt um ⟦acht⟧ Uhr."
+},
+{
+"w": "Nähe",
+"m": [
+"kleine Entfernung"
+],
+"x": "Wir wohnen in der ⟦Nähe⟧ vom Bahnhof."
+},
+{
+"w": "Hole",
+"skip": true
+},
+{
+"w": "Sieben",
+"m": [
+"die Zahl nach sechs"
+],
+"x": "Die Woche hat ⟦sieben⟧ Tage."
+},
+{
+"w": "Ärger",
+"m": [
+"schlechtes Gefühl, wenn etwas nicht gut ist"
+],
+"x": "Sein Chef hat viel ⟦Ärger⟧ gemacht."
+},
+{
+"w": "Agent",
+"m": [
+"eine Person, die für andere Arbeit und Termine sucht"
+],
+"x": "Der ⟦Agent⟧ sucht Arbeit für den Sänger."
+},
+{
+"w": "Gedanken",
+"m": [
+"das, was man im Kopf denkt"
+],
+"x": "Ich mache mir ⟦Gedanken⟧ über morgen."
+},
+{
+"w": "Werd",
+"skip": true
+},
+{
+"w": "Klappe",
+"m": [
+"ein Deckel, den man öffnen kann"
+],
+"x": "Die ⟦Klappe⟧ vom Briefkasten ist kaputt."
+},
+{
+"w": "Tolle",
+"skip": true
+},
+{
+"w": "Sucht",
+"m": [
+"starker Wunsch, den man nicht stoppen kann"
+],
+"x": "Seine ⟦Sucht⟧ nach Zigaretten macht ihn krank."
+},
+{
+"w": "Ehre",
+"m": [
+"der gute Ruf und die Achtung vor einer Person"
+],
+"x": "Es ist mir eine ⟦Ehre⟧, Sie zu treffen."
+},
+{
+"w": "Süße",
+"m": [
+"der Geschmack von Zucker"
+],
+"x": "Ich mag die ⟦Süße⟧ von reifen Früchten."
+},
+{
+"w": "Wunder",
+"m": [
+"etwas, das fast nicht möglich scheint"
+],
+"x": "Es ist ein ⟦Wunder⟧, dass niemand verletzt wurde."
+},
+{
+"w": "Näher",
+"skip": true
+},
+{
+"w": "Haut",
+"m": [
+"die Hülle um den Körper von Menschen und Tieren"
+],
+"x": "Die Sonne ist schlecht für die ⟦Haut⟧."
+},
+{
+"w": "Wette",
+"m": [
+"ein Spiel, bei dem man sagt, was passiert, und etwas gewinnen kann"
+],
+"x": "Ich mache mit dir eine ⟦Wette⟧."
+},
+{
+"w": "Bleibe",
+"m": [
+"ein Ort, an dem man kurz wohnen kann"
+],
+"x": "Er sucht eine ⟦Bleibe⟧ für zwei Nächte."
+},
+{
+"w": "Sonne",
+"m": [
+"der große Stern, der uns Licht und Wärme gibt"
+],
+"x": "Heute scheint die ⟦Sonne⟧."
+},
+{
+"w": "Lust",
+"m": [
+"der Wunsch, etwas zu tun"
+],
+"x": "Ich habe keine ⟦Lust⟧ auf Arbeit."
+},
+{
+"w": "Anderer",
+"skip": true
+},
+{
+"w": "Zweite",
+"skip": true
+},
+{
+"w": "Hau",
+"skip": true
+},
+{
+"w": "Schritt",
+"m": [
+"eine Bewegung mit einem Fuß beim Gehen"
+],
+"x": "Mach einen ⟦Schritt⟧ nach vorn."
+},
+{
+"w": "Neun",
+"m": [
+"die Zahl nach acht"
+],
+"x": "Ich bin ⟦neun⟧ Jahre alt."
+},
+{
+"w": "Stopp",
+"m": [
+"eine Pause oder ein Halt"
+],
+"x": "Wir machen einen kurzen ⟦Stopp⟧ an der Tankstelle."
+},
+{
+"w": "Schlampe",
+"m": [
+"ein grobes, böses Wort für eine Frau"
+],
+"x": "Das Wort ⟦Schlampe⟧ ist sehr beleidigend."
+},
+{
+"w": "Schöner",
+"skip": true
+},
+{
+"w": "Eis",
+"m": [
+"Wasser, das sehr kalt und hart ist",
+"etwas Kaltes und Süßes zum Essen"
+],
+"x": "Im Winter liegt ⟦Eis⟧ auf dem See."
+},
+{
+"w": "Falle",
+"m": [
+"etwas, womit man Tiere oder Menschen fängt"
+],
+"x": "Die Maus ist in die ⟦Falle⟧ gelaufen."
+},
+{
+"w": "Unterschied",
+"m": [
+"das, was zwei Dinge nicht gleich macht"
+],
+"x": "Es gibt einen großen ⟦Unterschied⟧ zwischen den Autos."
+},
+{
+"w": "Wand",
+"m": [
+"die Seite eines Zimmers"
+],
+"x": "Das Bild hängt an der ⟦Wand⟧."
+},
+{
+"w": "Spreche",
+"skip": true
+},
+{
+"w": "Tommy",
+"skip": true
+},
+{
+"w": "Lüge",
+"m": [
+"etwas Falsches, das man sagt, um andere zu täuschen"
+],
+"x": "Das war eine ⟦Lüge⟧!"
+},
+{
+"w": "Bombe",
+"m": [
+"etwas, das explodiert und viel kaputt macht"
+],
+"x": "Die ⟦Bombe⟧ wurde sicher entfernt."
+},
+{
+"w": "Heilige",
+"skip": true
+},
+{
+"w": "Fräulein",
+"m": [
+"altes Wort für eine junge Frau, die nicht verheiratet ist"
+],
+"x": "Früher sagte man zu einer jungen Frau ⟦Fräulein⟧."
+},
+{
+"w": "Runde",
+"m": [
+"ein Weg, der wieder zum Anfang kommt",
+"eine kleine Gruppe von Menschen"
+],
+"x": "Er läuft jeden Morgen eine ⟦Runde⟧ im Park."
+},
+{
+"w": "Weiße",
+"skip": true
+},
+{
+"w": "Reihe",
+"m": [
+"Dinge oder Personen in einer Linie"
+],
+"x": "Wir sitzen in der ersten ⟦Reihe⟧."
+},
+{
+"w": "Rechte",
+"skip": true
+},
+{
+"w": "Griff",
+"m": [
+"der Teil, den man mit der Hand hält"
+],
+"x": "Der ⟦Griff⟧ von der Tasse ist kaputt."
+},
+{
+"w": "Wache",
+"m": [
+"Ort oder Person, die auf etwas aufpasst"
+],
+"x": "Die ⟦Wache⟧ steht vor dem Tor."
+},
+{
+"w": "Knie",
+"m": [
+"die Stelle in der Mitte vom Bein"
+],
+"x": "Mein ⟦Knie⟧ tut weh."
+},
+{
+"w": "Pfund",
+"m": [
+"Gewicht von ungefähr 500 Gramm"
+],
+"x": "Ich kaufe ein ⟦Pfund⟧ Äpfel."
+},
+{
+"w": "Trage",
+"m": [
+"ein Bett für kranke Menschen"
+],
+"x": "Der Mann wurde auf einer ⟦Trage⟧ ins Auto gebracht."
+},
+{
+"w": "Hexe",
+"m": [
+"in Märchen eine böse Frau, die zaubern kann"
+],
+"x": "Die ⟦Hexe⟧ im Märchen kocht einen Zaubertrank."
+},
+{
+"w": "Post",
+"m": [
+"Briefe und Pakete",
+"das Büro, wo man Briefe und Pakete schickt"
+],
+"x": "Die ⟦Post⟧ kommt jeden Morgen."
+},
+{
+"w": "Flucht",
+"m": [
+"schnelles Weglaufen vor Gefahr"
+],
+"x": "Die Familie ist auf der ⟦Flucht⟧ vor dem Krieg."
+},
+{
+"w": "Trottel",
+"m": [
+"grobes Wort für einen Menschen, den man dumm findet"
+],
+"x": "Du bist doch kein ⟦Trottel⟧!"
+},
+{
+"w": "Zwölf",
+"m": [
+"die Zahl nach elf"
+],
+"x": "Es ist ⟦zwölf⟧ Uhr, Zeit zum Essen."
+},
+{
+"w": "Schrieb",
+"skip": true
+},
+{
+"w": "Hure",
+"m": [
+"grobes Wort für eine Frau, die für Geld Sex hat"
+],
+"x": "Das Wort ⟦Hure⟧ ist ein grobes Schimpfwort."
+},
+{
+"w": "Leichter",
+"skip": true
+},
+{
+"w": "Dritte",
+"skip": true
+},
+{
+"w": "Presse",
+"m": [
+"Zeitungen und die Leute, die dort arbeiten"
+],
+"x": "Die ⟦Presse⟧ schreibt über den neuen Zug."
+},
+{
+"w": "Schreibe",
+"skip": true
+},
+{
+"w": "Bastard",
+"m": [
+"ein grobes, böses Wort für einen Mann"
+],
+"x": "Er nannte ihn einen ⟦Bastard⟧."
+},
+{
+"w": "Trug",
+"skip": true
+},
+{
+"w": "Rate",
+"m": [
+"ein Teil von einer Summe, die man nach und nach zahlt"
+],
+"x": "Ich zahle das Sofa in zehn ⟦Raten⟧."
+},
+{
+"w": "Schnauze",
+"m": [
+"Mund und Nase bei Tieren",
+"grobes Wort für Mund"
+],
+"x": "Der Hund steckt seine ⟦Schnauze⟧ in den Napf."
+},
+{
+"w": "Decke",
+"m": [
+"ein großes weiches Tuch, das warm macht",
+"die obere Seite in einem Zimmer"
+],
+"x": "Im Bett liegt eine warme ⟦Decke⟧."
+},
+{
+"w": "Ross",
+"skip": true
+},
+{
+"w": "Strafe",
+"m": [
+"etwas Unangenehmes, das man für einen Fehler bekommt"
+],
+"x": "Für das Zuschnellfahren gibt es eine ⟦Strafe⟧."
+},
+{
+"w": "Schwere",
+"m": [
+"das große Gewicht von etwas"
+],
+"x": "Die ⟦Schwere⟧ der Kiste überraschte mich."
+},
+{
+"w": "Schiffe",
+"skip": true
+},
+{
+"w": "Spitze",
+"m": [
+"das dünne obere Ende von etwas"
+],
+"x": "Die ⟦Spitze⟧ vom Stift ist abgebrochen."
+},
+{
+"w": "Esse",
+"skip": true
+},
+{
+"w": "Melde",
+"skip": true
+},
+{
+"w": "Null",
+"m": [
+"die Zahl vor eins"
+],
+"x": "Im Winter sind es manchmal unter ⟦null⟧ Grad."
+},
+{
+"w": "Pater",
+"m": [
+"ein Priester, der in einem Kloster lebt"
+],
+"x": "Der ⟦Pater⟧ liest in der Kirche."
+},
+{
+"w": "Angel",
+"m": [
+"ein Stock mit Faden, mit dem man Fische fängt"
+],
+"x": "Opa geht mit der ⟦Angel⟧ an den See."
+},
+{
+"w": "Tausend",
+"m": [
+"die Zahl 1000"
+],
+"x": "Das Fahrrad kostet ⟦tausend⟧ Euro."
+},
+{
+"w": "Frische",
+"m": [
+"das Gefühl, dass etwas neu und sauber ist"
+],
+"x": "Ich liebe die ⟦Frische⟧ am Morgen."
+},
+{
+"w": "Fliege",
+"m": [
+"ein kleines Tier mit Flügeln",
+"eine Schleife am Hals zum Anzug"
+],
+"x": "Eine ⟦Fliege⟧ sitzt auf dem Tisch."
+},
+{
+"w": "Ficken",
+"m": [
+"grobes Wort für Sex"
+],
+"x": "Das Wort ⟦Ficken⟧ ist sehr vulgär."
+},
+{
+"w": "Stärke",
+"m": [
+"viel Kraft haben"
+],
+"x": "Seine ⟦Stärke⟧ ist die Geduld."
+},
+{
+"w": "Klang",
+"m": [
+"das, was man hört, wenn etwas Musik macht"
+],
+"x": "Der ⟦Klang⟧ der Gitarre ist schön."
+},
+{
+"w": "Schnitt",
+"m": [
+"eine Stelle, wo etwas geschnitten wurde"
+],
+"x": "Er hat einen ⟦Schnitt⟧ am Finger."
+},
+{
+"w": "Fresse",
+"m": [
+"grobes Wort für Mund oder Gesicht"
+],
+"x": "Halt die ⟦Fresse⟧, ist ein grober Satz."
+},
+{
+"w": "Zeuge",
+"m": [
+"eine Person, die etwas gesehen hat und davon erzählen kann"
+],
+"x": "Der ⟦Zeuge⟧ sprach mit der Polizei."
+},
+{
+"w": "Führe",
+"skip": true
+},
+{
+"w": "Probe",
+"m": [
+"ein Treffen, bei dem man vor der Show lernt und trainiert"
+],
+"x": "Heute Abend ist ⟦Probe⟧ vom Chor."
+},
+{
+"w": "Elf",
+"m": [
+"ein kleines Wesen aus Märchen"
+],
+"x": "Im Märchen tanzt ein ⟦Elf⟧ im Wald."
+},
+{
+"w": "Viertel",
+"m": [
+"ein Teil von vier gleichen Teilen",
+"ein Teil einer Stadt"
+],
+"x": "Ich esse ein ⟦Viertel⟧ vom Kuchen."
+},
+{
+"w": "Schwachsinn",
+"m": [
+"grobes Wort für etwas, das sehr dumm ist"
+],
+"x": "Das ist doch ⟦Schwachsinn⟧!"
+},
+{
+"w": "Hundert",
+"m": [
+"die Zahl 100"
+],
+"x": "Er ist ⟦hundert⟧ Jahre alt geworden."
+},
+{
+"w": "Dusche",
+"m": [
+"ein Ort im Bad, wo man sich mit Wasser wäscht"
+],
+"x": "Ich nehme jeden Morgen eine ⟦Dusche⟧."
+},
+{
+"w": "Lese",
+"skip": true
+},
+{
+"w": "Stahl",
+"m": [
+"ein sehr hartes Metall"
+],
+"x": "Das Messer ist aus ⟦Stahl⟧."
+},
+{
+"w": "Höhle",
+"m": [
+"ein großer Raum in einem Berg oder unter der Erde"
+],
+"x": "Im Berg gibt es eine ⟦Höhle⟧."
+},
+{
+"w": "Nix",
+"skip": true
+},
+{
+"w": "Mauer",
+"m": [
+"eine feste Wand aus Steinen, oft draußen"
+],
+"x": "Die ⟦Mauer⟧ steht um den Garten."
+},
+{
+"w": "Eile",
+"m": [
+"das Gefühl, dass man schnell sein muss"
+],
+"x": "Ich bin in ⟦Eile⟧, der Zug fährt gleich."
+},
+{
+"w": "Schütze",
+"m": [
+"eine Person, die mit einer Waffe schießt"
+],
+"x": "Der ⟦Schütze⟧ traf das Ziel."
+},
+{
+"w": "Kette",
+"m": [
+"viele kleine Ringe, die zusammen hängen"
+],
+"x": "Sie trägt eine goldene ⟦Kette⟧."
+},
+{
+"w": "Vögeln",
+"m": [
+"grobes Wort für Sex"
+],
+"x": "Das Wort ⟦Vögeln⟧ ist sehr vulgär."
+},
+{
+"w": "Heiliger",
+"skip": true
+},
+{
+"w": "Jünger",
+"skip": true
+},
+{
+"w": "Stille",
+"m": [
+"Zustand ohne Geräusche"
+],
+"x": "In der Nacht herrscht ⟦Stille⟧."
+},
+{
+"w": "Linke",
+"skip": true
+},
+{
+"w": "Schwäche",
+"m": [
+"wenn man nicht genug Kraft hat"
+],
+"x": "Nach der Grippe spürte er eine große ⟦Schwäche⟧."
+},
+{
+"w": "Leere",
+"m": [
+"Zustand, in dem nichts da ist"
+],
+"x": "In dem Raum herrscht ⟦Leere⟧."
+},
+{
+"w": "Leib",
+"m": [
+"der Körper von Mensch oder Tier"
+],
+"x": "Er spürte die Kälte am ganzen ⟦Leib⟧."
+},
+{
+"w": "Knarre",
+"m": [
+"grobes Wort für eine Pistole"
+],
+"x": "Der Dieb hatte eine ⟦Knarre⟧ dabei."
+},
+{
+"w": "Beute",
+"m": [
+"das, was man gestohlen oder gejagt hat"
+],
+"x": "Der Fuchs trägt seine ⟦Beute⟧ weg."
+},
+{
+"w": "Weißer",
+"skip": true
+},
+{
+"w": "Strecke",
+"m": [
+"der Weg von einem Ort zu einem anderen"
+],
+"x": "Die ⟦Strecke⟧ nach Köln ist lang."
+},
+{
+"w": "Passe",
+"skip": true
+},
+{
+"w": "Dicke",
+"m": [
+"der Abstand von einer Seite zur anderen Seite"
+],
+"x": "Die ⟦Dicke⟧ des Buches überrascht mich."
+},
+{
+"w": "Bete",
+"skip": true
+},
+{
+"w": "Verdächtige",
+"skip": true
+},
+{
+"w": "Schlief",
+"skip": true
+},
+{
+"w": "Begriff",
+"m": [
+"ein Wort mit einer bestimmten Bedeutung"
+],
+"x": "Dieser ⟦Begriff⟧ ist schwer zu erklären."
+},
+{
+"w": "Freier",
+"skip": true
+},
+{
+"w": "Laute",
+"m": [
+"ein altes Instrument wie eine Gitarre"
+],
+"x": "Er spielt auf der ⟦Laute⟧ ein altes Lied."
+},
+{
+"w": "Furcht",
+"m": [
+"das Gefühl, wenn man vor etwas Angst hat"
+],
+"x": "Er hat ⟦Furcht⟧ vor großen Hunden."
+},
+{
+"w": "Summe",
+"m": [
+"das Ergebnis, wenn man Zahlen plus rechnet",
+"eine bestimmte Menge Geld"
+],
+"x": "Die ⟦Summe⟧ von drei und vier ist sieben."
+},
+{
+"w": "Lade",
+"skip": true
+},
+{
+"w": "Liege",
+"m": [
+"ein flaches Möbel zum Ausruhen"
+],
+"x": "Wir legen uns im Garten auf die ⟦Liege⟧."
+},
+{
+"w": "Grüne",
+"skip": true
+},
+{
+"w": "Trank",
+"m": [
+"eine Flüssigkeit zum Trinken"
+],
+"x": "Die Hexe kocht einen ⟦Trank⟧."
+},
+{
+"w": "Bestand",
+"m": [
+"die Menge von Dingen, die man hat"
+],
+"x": "Der ⟦Bestand⟧ im Laden ist klein."
+},
+{
+"w": "Achte",
+"skip": true
+},
+{
+"w": "Avenue",
+"m": [
+"eine breite, schöne Straße in einer Stadt"
+],
+"x": "Wir spazieren die ⟦Avenue⟧ entlang."
+},
+{
+"w": "Schnelle",
+"skip": true
+},
+{
+"w": "Socken",
+"m": [
+"Kleidung für die Füße"
+],
+"x": "Meine ⟦Socken⟧ sind nass."
+},
+{
+"w": "Stufe",
+"m": [
+"ein Teil einer Treppe, auf den man den Fuß setzt"
+],
+"x": "Pass auf die ⟦Stufe⟧ auf!"
+},
+{
+"w": "Klinge",
+"m": [
+"der scharfe Teil von einem Messer"
+],
+"x": "Die ⟦Klinge⟧ ist sehr scharf."
+},
+{
+"w": "Schließe",
+"skip": true
+},
+{
+"w": "Leine",
+"m": [
+"ein langer Faden, an dem ein Hund geht"
+],
+"x": "Der Hund geht an der ⟦Leine⟧."
+},
+{
+"w": "Klage",
+"m": [
+"Wörter, mit denen man Leid oder Schmerz zeigt"
+],
+"x": "Seine ⟦Klage⟧ über das Wetter nervt alle."
+},
+{
+"w": "Betrieb",
+"m": [
+"eine Firma, in der gearbeitet wird",
+"das Arbeiten von einer Maschine"
+],
+"x": "Er arbeitet in einem kleinen ⟦Betrieb⟧."
+},
+{
+"w": "Fette",
+"skip": true
+},
+{
+"w": "Zwang",
+"m": [
+"starker Druck, etwas tun zu müssen"
+],
+"x": "Er tut es ohne ⟦Zwang⟧."
+},
+{
+"w": "Schoss",
+"skip": true
+},
+{
+"w": "Pfeife",
+"m": [
+"ein kleines Ding, das laut ist, wenn man bläst"
+],
+"x": "Der Schiedsrichter bläst in die ⟦Pfeife⟧."
+},
+{
+"w": "Nadel",
+"m": [
+"ein dünnes, spitzes Werkzeug zum Nähen"
+],
+"x": "Sie näht den Knopf mit ⟦Nadel⟧ und Faden an."
+},
+{
+"w": "Zwanzig",
+"m": [
+"die Zahl 20"
+],
+"x": "Der Zug kommt in ⟦zwanzig⟧ Minuten."
+},
+{
+"w": "Riss",
+"m": [
+"eine Stelle, wo etwas kaputt ist"
+],
+"x": "In der Wand ist ein langer ⟦Riss⟧."
+},
+{
+"w": "Spritze",
+"m": [
+"ein Gerät, mit dem man Medizin in den Körper bringt"
+],
+"x": "Der Arzt gibt mir eine ⟦Spritze⟧."
+},
+{
+"w": "Loser",
+"m": [
+"grobes Wort für jemanden, der immer verliert"
+],
+"x": "Er nennt sich selbst einen ⟦Loser⟧."
+},
+{
+"w": "Schneide",
+"m": [
+"die scharfe Seite von einem Messer"
+],
+"x": "Die ⟦Schneide⟧ des Messers ist stumpf."
+},
+{
+"w": "Leite",
+"skip": true
+},
+{
+"w": "Bot",
+"m": [
+"ein Programm, das Aufgaben allein macht"
+],
+"x": "Der ⟦Bot⟧ antwortet auf Fragen im Chat."
+},
+{
+"w": "Drehe",
+"skip": true
+},
+{
+"w": "Dicker",
+"skip": true
+},
+{
+"w": "Angesicht",
+"m": [
+"das Gesicht eines Menschen"
+],
+"x": "Er sah ihm ins ⟦Angesicht⟧."
+},
+{
+"w": "Feste",
+"skip": true
+},
+{
+"w": "Schalte",
+"skip": true
+},
+{
+"w": "Irrer",
+"skip": true
+},
+{
+"w": "Schenke",
+"skip": true
+},
+{
+"w": "Kacke",
+"m": [
+"grobes Wort für das, was aus dem Po kommt"
+],
+"x": "Der Hund hat auf die Wiese gemacht, das ist ⟦Kacke⟧."
+},
+{
+"w": "Wuchs",
+"m": [
+"wie schnell oder wie hoch etwas wächst"
+],
+"x": "Die Pflanze hat einen schönen ⟦Wuchs⟧."
+},
+{
+"w": "Kürze",
+"m": [
+"wenig Zeit oder wenige Wörter"
+],
+"x": "In ⟦Kürze⟧ beginnt der Film."
+},
+{
+"w": "Flagge",
+"m": [
+"ein Tuch mit Farben, das für ein Land steht"
+],
+"x": "Auf dem Haus weht eine ⟦Flagge⟧."
+},
+{
+"w": "Seife",
+"m": [
+"etwas, womit man sich die Hände wäscht"
+],
+"x": "Wasch dir die Hände mit ⟦Seife⟧."
+},
+{
+"w": "Steige",
+"skip": true
+},
+{
+"w": "Gewann",
+"skip": true
+},
+{
+"w": "Non",
+"skip": true
+},
+{
+"w": "Eisen",
+"m": [
+"ein hartes Metall"
+],
+"x": "Das Tor ist aus ⟦Eisen⟧."
+},
+{
+"w": "Ernte",
+"m": [
+"das Sammeln von Obst und Gemüse vom Feld"
+],
+"x": "Die ⟦Ernte⟧ war in diesem Jahr gut."
+},
+{
+"w": "Wärme",
+"m": [
+"Zustand, wenn es nicht kalt ist"
+],
+"x": "Im Zimmer ist angenehme ⟦Wärme⟧."
+},
+{
+"w": "Klemme",
+"m": [
+"ein kleines Teil, das etwas fest hält",
+"eine schwierige Situation"
+],
+"x": "Sie steckt das Haar mit einer ⟦Klemme⟧ fest."
+},
+{
+"w": "Spinne",
+"m": [
+"ein kleines Tier mit acht Beinen, das ein Netz macht"
+],
+"x": "In der Ecke sitzt eine ⟦Spinne⟧."
+},
+{
+"w": "Gitter",
+"m": [
+"Stangen vor einem Fenster oder einer Tür"
+],
+"x": "Das Fenster hat ein ⟦Gitter⟧."
+},
+{
+"w": "Welle",
+"m": [
+"Wasser, das sich hoch und runter bewegt",
+"Licht oder Ton, die sich bewegen"
+],
+"x": "Eine große ⟦Welle⟧ kam an den Strand."
+},
+{
+"w": "Lehre",
+"m": [
+"eine Ausbildung, bei der man bei der Arbeit lernt"
+],
+"x": "Er macht eine ⟦Lehre⟧ als Bäcker."
+},
+{
+"w": "Karre",
+"m": [
+"ein einfacher Wagen oder ein altes Auto"
+],
+"x": "Mit der ⟦Karre⟧ fahre ich den Sand weg."
+},
+{
+"w": "Bedarf",
+"m": [
+"das, was man braucht"
+],
+"x": "Bei ⟦Bedarf⟧ rufen Sie mich an."
+},
+{
+"w": "Messe",
+"m": [
+"ein großer Markt, wo Firmen ihre Waren zeigen",
+"ein Gottesdienst in der Kirche"
+],
+"x": "Wir besuchen die ⟦Messe⟧ in Köln."
+},
+{
+"w": "Anwesen",
+"m": [
+"ein großes Haus mit Grundstück"
+],
+"x": "Das ⟦Anwesen⟧ liegt am See."
+},
+{
+"w": "Fotze",
+"m": [
+"ein sehr grobes Wort für einen Teil vom weiblichen Körper"
+],
+"x": "Das Wort ⟦Fotze⟧ ist sehr vulgär."
+},
+{
+"w": "Pflanze",
+"m": [
+"ein Lebewesen, das in der Erde wächst und grün ist"
+],
+"x": "Die ⟦Pflanze⟧ braucht Wasser."
+},
+{
+"w": "Schere",
+"m": [
+"ein Werkzeug, mit dem man Papier schneidet"
+],
+"x": "Gib mir bitte die ⟦Schere⟧."
+},
+{
+"w": "Kampagne",
+"m": [
+"eine geplante Aktion für ein bestimmtes Ziel"
+],
+"x": "Die ⟦Kampagne⟧ soll Müll vermeiden."
+},
+{
+"w": "Lache",
+"m": [
+"ein kleiner Fleck Wasser auf dem Boden"
+],
+"x": "Nach dem Regen steht eine ⟦Lache⟧ auf der Straße."
+},
+{
+"w": "Wende",
+"m": [
+"eine große Veränderung"
+],
+"x": "In seinem Leben gab es eine ⟦Wende⟧."
+},
+{
+"w": "Geschwister",
+"m": [
+"Brüder und Schwestern"
+],
+"x": "Ich habe drei ⟦Geschwister⟧."
+},
+{
+"w": "Schiss",
+"skip": true
+},
+{
+"w": "Verdächtiger",
+"skip": true
+},
+{
+"w": "Strich",
+"m": [
+"eine gerade Linie"
+],
+"x": "Zieh einen ⟦Strich⟧ unter die Zahl."
+},
+{
+"w": "Blase",
+"m": [
+"ein kleiner Ball aus Luft in Wasser",
+"ein Teil im Körper, wo man Pipi sammelt"
+],
+"x": "In der Seife sind viele ⟦Blasen⟧."
+},
+{
+"w": "Obst",
+"m": [
+"süße Früchte wie Äpfel"
+],
+"x": "Ich esse jeden Tag ⟦Obst⟧."
+},
+{
+"w": "Enge",
+"m": [
+"wenig Platz"
+],
+"x": "In dem Aufzug herrscht ⟦Enge⟧."
+},
+{
+"w": "Moses",
+"skip": true
+},
+{
+"w": "Schenk",
+"skip": true
+},
+{
+"w": "Agentin",
+"m": [
+"eine Frau, die für andere Arbeit und Termine sucht"
+],
+"x": "Die ⟦Agentin⟧ sucht Arbeit für die Sängerin."
+},
+{
+"w": "Bass",
+"m": [
+"eine sehr tiefe Stimme von einem Mann"
+],
+"x": "Der ⟦Bass⟧ singt ganz tief."
+},
+{
+"w": "Kurve",
+"m": [
+"eine Stelle, wo die Straße nicht gerade ist"
+],
+"x": "Fahr langsam in die ⟦Kurve⟧."
+},
+{
+"w": "Pest",
+"m": [
+"eine alte, sehr gefährliche Krankheit"
+],
+"x": "Im Mittelalter starben viele Menschen an der ⟦Pest⟧."
+},
+{
+"w": "Schwindel",
+"m": [
+"das Gefühl, dass sich alles dreht",
+"eine kleine Lüge"
+],
+"x": "Mir wird vom Fahren ⟦Schwindel⟧."
+},
+{
+"w": "Ana",
+"skip": true
+},
+{
+"w": "Biss",
+"m": [
+"wenn ein Tier oder Mensch mit den Zähnen packt"
+],
+"x": "Der ⟦Biss⟧ vom Hund tut weh."
+},
+{
+"w": "Quentin",
+"skip": true
+},
+{
+"w": "Verband",
+"m": [
+"ein Tuch, das auf einer Wunde liegt"
+],
+"x": "Der Arzt legt einen ⟦Verband⟧ an."
+},
+{
+"w": "Blicke",
+"skip": true
+},
+{
+"w": "Hülle",
+"m": [
+"etwas, das um eine Sache gelegt ist"
+],
+"x": "Mein Handy hat eine ⟦Hülle⟧."
+},
+{
+"w": "Floh",
+"m": [
+"ein sehr kleines Tier, das Blut trinkt"
+],
+"x": "Der Hund hat einen ⟦Floh⟧."
+},
+{
+"w": "Spende",
+"m": [
+"Geld oder Dinge, die man freiwillig für einen guten Zweck gibt"
+],
+"x": "Wir sammeln eine ⟦Spende⟧ für Kinder."
+}
+]
