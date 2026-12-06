@@ -215,36 +215,67 @@ function pickVoice() {
   deVoice = vs.find(v => /premium|enhanced|erweitert/i.test(v.name)) || vs.find(v => /Anna|Helena|Petra|Markus|Yannick|Martin/i.test(v.name)) || vs[0] || null;
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', pickVoice) : (speechSynthesis.onvoiceschanged = pickVoice); }
-let audioReady = false;
-// iPhone: route sound like a media app, so it plays through the speaker (Safari 17+ Audio Session API),
-// and play a moment of silence once from the tap to open the audio channel
-function iphoneAudio() {
-  if (audioReady) return; audioReady = true;
-  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
-  try { const a = new Audio('data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'); a.setAttribute('playsinline', ''); a.play().catch(() => {}); } catch (e) {}
+// iPhone and iPad (iPadOS reports itself as a Mac with touch)
+const APPLE_TOUCH = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let talking = [], speakBtn = null;  // keep the sentences referenced, or phones drop them mid-sentence
+function speakState(btn, on) {
+  if (speakBtn && speakBtn !== btn) speakBtn.classList.remove('speaking');
+  speakBtn = on ? btn : null;
+  if (btn) btn.classList.toggle('speaking', on);
 }
-let talking = [];  // keep the sentences referenced, or phones drop them mid-sentence
-function speak(text) {
+function speak(text, btn, opts = {}) {
   const S = window.speechSynthesis;
   if (!S || !window.SpeechSynthesisUtterance) return toast('Vorlesen geht hier nicht');
-  iphoneAudio();
   if (!deVoice) pickVoice();
+  // on the iPhone the plainest call is the one that works: German language, the phone's own German voice
+  const ownVoice = opts.voice !== undefined ? opts.voice : (APPLE_TOUCH ? null : deVoice);
   const parts = (String(text).match(/[^.!?]+[.!?]*/g) || [String(text)]).map(t => t.trim()).filter(Boolean);
   let warned = false;
-  talking = parts.map(t => {
+  talking = parts.map((t, i) => {
     const u = new SpeechSynthesisUtterance(t);
-    u.lang = deVoice ? deVoice.lang.replace('_', '-') : 'de-DE'; u.rate = 0.92;
-    if (deVoice) u.voice = deVoice;
-    u.onerror = e => { if (!warned && !/interrupted|canceled/.test(e.error)) { warned = true; toast('Vorlesen geht gerade nicht'); } };
+    u.lang = ownVoice ? ownVoice.lang.replace('_', '-') : 'de-DE';
+    if (!APPLE_TOUCH) u.rate = 0.92;
+    if (ownVoice) u.voice = ownVoice;
+    if (opts.log) ['start', 'end', 'error'].forEach(k => u.addEventListener(k, e => opts.log(k + (e.error ? ': ' + e.error : ''))));
+    u.onerror = e => { speakState(btn, false); if (!warned && !/interrupted|canceled/.test(e.error)) { warned = true; toast('Vorlesen geht gerade nicht'); } };
+    if (i === parts.length - 1) u.onend = () => speakState(btn, false);
     return u;
   });
+  speakState(btn, true);
+  setTimeout(() => { if (speakBtn === btn && !S.speaking) speakState(btn, false); }, 4000);
   // the iPhone only speaks from inside a tap, so speak right away; stop first only if something is playing
   const busy = S.speaking || S.pending, mine = talking;
   if (busy) S.cancel();
   if (S.paused) S.resume();
   mine.forEach(u => S.speak(u));
-  // some phones swallow the sentence right after a stop: try once more if nothing started
-  if (busy) setTimeout(() => { if (talking === mine && !S.speaking && !S.pending) mine.forEach(u => S.speak(u)); }, 300);
+  if (opts.log) opts.log('speak ' + (ownVoice ? ownVoice.name : 'Standard') + (busy ? ' (nach Stopp)' : ''));
+  // some phones swallow the sentence right after a stop: try once more if nothing started (not needed on the iPhone)
+  if (busy && !APPLE_TOUCH) setTimeout(() => { if (talking === mine && !S.speaking && !S.pending) mine.forEach(u => S.speak(u)); }, 300);
+}
+
+// Sound check: #/ton shows what this phone offers and logs what happens on each test
+function renderSoundCheck() {
+  view.className = '';
+  const S = window.speechSynthesis;
+  const vs = S ? S.getVoices().filter(v => /^de/i.test(v.lang)) : [];
+  view.innerHTML = `<div class="head"><h1 class="page-title">Ton-Test</h1><p class="page-sub">Tipp auf einen Knopf. Kommt ein Ton?</p></div>
+    <div class="card" style="padding:18px">
+      <button class="btn primary wide" data-t="std">Test 1: Standardstimme</button>
+      <button class="btn wide" style="margin-top:10px" data-t="pick">Test 2: ${esc(deVoice ? deVoice.name : 'keine Stimme gewählt')}</button>
+      <button class="btn wide" style="margin-top:10px" data-t="first">Test 3: ${esc(vs[0] ? vs[0].name : 'keine deutsche Stimme')}</button>
+    </div>
+    <pre id="tlog" style="white-space:pre-wrap;font-size:13px;margin-top:16px">${esc([
+      'Gerät: ' + navigator.userAgent.replace(/^Mozilla\/5.0 /, ''),
+      'iPhone/iPad: ' + APPLE_TOUCH + ' · als App: ' + !!(navigator.standalone || matchMedia('(display-mode: standalone)').matches),
+      'Vorlesen vorhanden: ' + !!S,
+      'Deutsche Stimmen (' + vs.length + '): ' + vs.map(v => v.name + (v.localService ? '' : ' (online)')).join(', '),
+    ].join('\n'))}</pre>`;
+  if (S && !vs.length && !renderSoundCheck.retried) { renderSoundCheck.retried = true; setTimeout(() => location.hash === '#/ton' && renderSoundCheck(), 1000); }  // voices can arrive late
+  const log = m => { $('#tlog').textContent += '\n' + new Date().toLocaleTimeString('de-DE') + '  ' + m; };
+  $$('[data-t]').forEach(b => b.onclick = () => {
+    const t = b.dataset.t;
+    speak('Hallo, das ist ein Test.', b, { log, voice: t === 'std' ? null : t === 'pick' ? deVoice : (vs[0] || null) });
+  });
 }
 
 // ---------- toast & sheet ----------
@@ -272,6 +303,7 @@ function route() {
   $$('.tabbar a').forEach(a => { const on = a.dataset.tab === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   document.body.classList.toggle('in-session', tab === 'ueben' && !!arg);
   window.scrollTo(0, 0);
+  if (tab === 'ton') return renderSoundCheck();
   if (tab === 'woerter') return renderWords(arg);
   if (tab === 'ueben') return arg ? startSession(arg) : renderPractice();
   if (tab === 'themen') return arg ? renderTheme(arg) : renderThemes();
@@ -521,8 +553,8 @@ function bindResult(r) {
   out.addEventListener('click', async ev => {
     const t = ev.target.closest('button');
     if (!t) return;
-    if (t.dataset.speak !== undefined) return speak(t.dataset.speak);
-    if (t.dataset.say !== undefined) return speak(t.dataset.say);
+    if (t.dataset.speak !== undefined) return speak(t.dataset.speak, t);
+    if (t.dataset.say !== undefined) return speak(t.dataset.say, t);
     if (t.hasAttribute('data-more')) { $$('.ex[hidden]', t.parentElement).forEach(x => x.hidden = false); t.remove(); return; }
     if (t.dataset.save !== undefined) {
       const e = r.entries[+t.dataset.save];
@@ -907,7 +939,7 @@ function flashSession(extra) {
       </div></div>`;
     bindQuit();
     $('#flip').onclick = () => { $('.answer').hidden = false; $('#flip').hidden = true; $('.rate').hidden = false; };
-    $('[data-speak]').onclick = ev => speak(ev.currentTarget.dataset.speak);
+    $('[data-speak]').onclick = ev => speak(ev.currentTarget.dataset.speak, ev.currentTarget);
     $$('.rate button').forEach(b => b.onclick = () => {
       const g = +b.dataset.g;
       schedule(w, g); saveWords(); countPractice();

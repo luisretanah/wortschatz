@@ -512,3 +512,7 @@ a.card { display: block; text-decoration: none; color: inherit; }
 /* exercise header: read answers aloud (off by default) */
 .session-top .snd { width: 38px; height: 38px; }
 .session-top .snd.on { background: var(--accent); color: #fff; }
+
+/* read-aloud: the button shows it heard the tap while the word is spoken */
+.speaking { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
+.speaking svg { color: #fff !important; }
