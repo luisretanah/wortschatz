@@ -203,18 +203,37 @@ function splitLabel(text) {
 
 // ---------- speech ----------
 let deVoice = null;
+// Apple's joke voices (Grandpa, Bubbles ...) are German too; never pick them
+const NOVELTY = /Eddy|Flo\b|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Bahh|Bells|Boing|Bubbles|Cellos|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Albert|News/i;
 function pickVoice() {
-  const vs = speechSynthesis.getVoices().filter(v => /^de(-|_|$)/i.test(v.lang));
-  deVoice = vs.find(v => /premium|enhanced|erweitert/i.test(v.name)) || vs.find(v => /Anna|Helena|Petra|Markus/i.test(v.name)) || vs[0] || null;
+  const all = speechSynthesis.getVoices().filter(v => /^de(-|_|$)/i.test(v.lang) && !NOVELTY.test(v.name));
+  const local = all.filter(v => v.localService !== false);       // voices on the device work offline and never stall
+  const pool = local.length ? local : all;
+  const de = pool.filter(v => /^de[-_]DE/i.test(v.lang));
+  const vs = de.length ? de : pool;
+  deVoice = vs.find(v => /premium|enhanced|erweitert/i.test(v.name)) || vs.find(v => /Anna|Helena|Petra|Markus|Yannick|Martin/i.test(v.name)) || vs[0] || null;
 }
-if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', pickVoice) : (speechSynthesis.onvoiceschanged = pickVoice); }
+let talking = [];  // keep the sentences referenced, or phones drop them mid-sentence
 function speak(text) {
-  if (!('speechSynthesis' in window)) return toast('Vorlesen geht hier nicht');
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'de-DE'; u.rate = 0.92;
-  if (deVoice) u.voice = deVoice;
-  speechSynthesis.speak(u);
+  const S = window.speechSynthesis;
+  if (!S || !window.SpeechSynthesisUtterance) return toast('Vorlesen geht hier nicht');
+  if (!deVoice) pickVoice();
+  const parts = (String(text).match(/[^.!?]+[.!?]*/g) || [String(text)]).map(t => t.trim()).filter(Boolean);
+  let warned = false;
+  talking = parts.map(t => {
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = deVoice ? deVoice.lang.replace('_', '-') : 'de-DE'; u.rate = 0.92;
+    if (deVoice) u.voice = deVoice;
+    u.onerror = e => { if (!warned && !/interrupted|canceled/.test(e.error)) { warned = true; toast('Vorlesen geht gerade nicht'); } };
+    return u;
+  });
+  // cancel right before speak swallows the new sentence on iPhone and Android: only cancel when something is playing
+  const busy = S.speaking || S.pending;
+  if (busy) S.cancel();
+  if (S.paused) S.resume();
+  const go = () => talking.forEach(u => S.speak(u));
+  busy ? setTimeout(go, 120) : go();
 }
 
 // ---------- toast & sheet ----------
