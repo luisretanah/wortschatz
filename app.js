@@ -17,6 +17,7 @@ const svg = (d, cls = 'i') => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidd
 const ICON = {
   search: svg('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>'),
   speak: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  mute: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/>'),
   play: svg('<path d="M8 5.5v13l10-6.5z"/>'),
   chev: svg('<path d="m9.5 6 6 6-6 6"/>'),
   back: svg('<path d="m14.5 6-6 6 6 6"/>'),
@@ -214,10 +215,19 @@ function pickVoice() {
   deVoice = vs.find(v => /premium|enhanced|erweitert/i.test(v.name)) || vs.find(v => /Anna|Helena|Petra|Markus|Yannick|Martin/i.test(v.name)) || vs[0] || null;
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged', pickVoice) : (speechSynthesis.onvoiceschanged = pickVoice); }
+let audioReady = false;
+// iPhone: route sound like a media app, so it plays through the speaker (Safari 17+ Audio Session API),
+// and play a moment of silence once from the tap to open the audio channel
+function iphoneAudio() {
+  if (audioReady) return; audioReady = true;
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+  try { const a = new Audio('data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA'); a.setAttribute('playsinline', ''); a.play().catch(() => {}); } catch (e) {}
+}
 let talking = [];  // keep the sentences referenced, or phones drop them mid-sentence
 function speak(text) {
   const S = window.speechSynthesis;
   if (!S || !window.SpeechSynthesisUtterance) return toast('Vorlesen geht hier nicht');
+  iphoneAudio();
   if (!deVoice) pickVoice();
   const parts = (String(text).match(/[^.!?]+[.!?]*/g) || [String(text)]).map(t => t.trim()).filter(Boolean);
   let warned = false;
@@ -228,12 +238,13 @@ function speak(text) {
     u.onerror = e => { if (!warned && !/interrupted|canceled/.test(e.error)) { warned = true; toast('Vorlesen geht gerade nicht'); } };
     return u;
   });
-  // cancel right before speak swallows the new sentence on iPhone and Android: only cancel when something is playing
-  const busy = S.speaking || S.pending;
+  // the iPhone only speaks from inside a tap, so speak right away; stop first only if something is playing
+  const busy = S.speaking || S.pending, mine = talking;
   if (busy) S.cancel();
   if (S.paused) S.resume();
-  const go = () => talking.forEach(u => S.speak(u));
-  busy ? setTimeout(go, 120) : go();
+  mine.forEach(u => S.speak(u));
+  // some phones swallow the sentence right after a stop: try once more if nothing started
+  if (busy) setTimeout(() => { if (talking === mine && !S.speaking && !S.pending) mine.forEach(u => S.speak(u)); }, 300);
 }
 
 // ---------- toast & sheet ----------
@@ -792,9 +803,20 @@ let backTo = '#/ueben';
 function countPractice() { stats.days[today()] = (stats.days[today()] || 0) + 1; saveStats(); }
 
 function sessionTop(i, n) {
-  return `<div class="session-top"><button class="round" id="quit" aria-label="Üben beenden">${ICON.x}</button><div class="progress" role="progressbar" aria-valuenow="${i}" aria-valuemax="${n}"><i style="width:${Math.round(i / n * 100)}%"></i></div><span class="num">${Math.min(i + 1, n)} / ${n}</span></div>`;
+  return `<div class="session-top"><button class="round" id="quit" aria-label="Üben beenden">${ICON.x}</button><div class="progress" role="progressbar" aria-valuenow="${i}" aria-valuemax="${n}"><i style="width:${Math.round(i / n * 100)}%"></i></div><span class="num">${Math.min(i + 1, n)} / ${n}</span>${sndBtn()}</div>`;
 }
-function bindQuit() { $('#quit').onclick = () => go(backTo); }
+const sndBtn = () => `<button class="round snd${prefs.sound ? ' on' : ''}" id="snd" aria-pressed="${!!prefs.sound}" aria-label="Antworten vorlesen">${prefs.sound ? ICON.speak : ICON.mute}</button>`;
+const autoSay = t => { if (prefs.sound) speak(t); };
+function bindQuit() {
+  $('#quit').onclick = () => go(backTo);
+  const b = $('#snd');
+  if (b) b.onclick = () => {
+    prefs.sound = !prefs.sound; store.set('prefs', prefs);
+    b.outerHTML = sndBtn(); bindQuit();
+    toast(prefs.sound ? 'Antworten werden vorgelesen' : 'Ton aus');
+    if (prefs.sound) speak('Ton an');
+  };
+}
 
 function doneScreen(title, statsHTML, again) {
   view.innerHTML = `<div class="done"><div class="glyph">${ICON.check.replace('class="i"', 'class="i" style="width:56px;height:56px;stroke-width:1.6"')}</div><div class="big">${title}</div>${statsHTML}
@@ -957,7 +979,7 @@ function genderSession() {
       $$('.gender-btns button').forEach(o => o.classList.add(o.dataset.g === x.g ? 'right' : 'wrong'));
       const rule = ruleFor(x.word);
       $('.res').innerHTML = `<span class="${ok ? 'ok' : 'bad'}">${ok ? 'Richtig' : 'Leider nicht'}:</span> <span class="art ${x.g}">${ART[x.g]}</span> ${esc(x.word)}${x.plural ? `<br><span class="pl">Plural: die ${esc(x.plural)}</span>` : ''}${x.virtual && simpleFor(x.word) ? `<br><span class="pl">${esc(simpleFor(x.word)[0][0])}</span>` : ''}`;
-      speak(ART[x.g] + ' ' + x.word);
+      autoSay(ART[x.g] + ' ' + x.word);
       if (ok && !x.virtual) { right++; stats.gender[x.word] = Math.max(0, (stats.gender[x.word] || 0) - 1); saveStats(); setTimeout(() => { idx++; show(); }, 900); }
       else if (ok) { right++; $('#after').innerHTML = `<div class="btn-row">${keepBtn(x.word, x.g)}<button class="btn primary" id="next">Weiter</button></div>`; $('#next').onclick = () => { idx++; show(); }; }
       else {
@@ -1035,7 +1057,7 @@ function clozeSession() {
       if (a === norm(c.target)) finish(true, `<span class="ok">Richtig!</span>`);
       else if (a === norm(c.e.title)) finish(false, `<span class="bad">Fast.</span> Das Wort stimmt, aber im Satz heißt es <b>${esc(c.target)}</b>.`);
       else finish(false, `<span class="bad">Richtig wäre:</span> <b>${esc(c.target)}</b>`);
-      speak(plainEx(c.x.text));
+      autoSay(plainEx(c.x.text));
     };
     $('#cf').onsubmit = ev => { ev.preventDefault(); finished ? (idx++, show()) : check(); };
     $('#check').onclick = check;
@@ -1088,7 +1110,7 @@ function formsSession() {
       $('.btn-row').innerHTML = `<button class="btn primary wide" id="next" type="button">Weiter</button>`;
       $('#next').onclick = () => { idx++; show(); };
       $('#next').focus();
-      speak((c.pre && c.pre !== 'er/sie' ? c.pre + ' ' : c.pre === 'er/sie' ? 'er ' : '') + c.answer);
+      autoSay((c.pre && c.pre !== 'er/sie' ? c.pre + ' ' : c.pre === 'er/sie' ? 'er ' : '') + c.answer);
     };
     const check = () => {
       if (finished) return;
@@ -1150,7 +1172,7 @@ function meaningSession() {
       countPractice();
       $$('.option').forEach(o => { o.disabled = true; if (opts[+o.dataset.i].ok) o.classList.add('right'); });
       if (!ok) b.classList.add('wrong'); else right++;
-      speak((isNoun(e) && e.genus.length ? artOf(e).split('/')[0] + ' ' : '') + e.title);
+      autoSay((isNoun(e) && e.genus.length ? artOf(e).split('/')[0] + ' ' : '') + e.title);
       $('#after').innerHTML = `${ex ? `<p class="ex">${markEx(ex.text)}</p>` : ''}<div class="btn-row">${w.virtual ? keepBtn(e.title, w.g) : ''}<button class="btn primary${w.virtual ? '' : ' wide'}" id="next">Weiter</button></div>`;
       $('#next').onclick = () => { idx++; show(); };
     });
