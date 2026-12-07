@@ -516,3 +516,22 @@ a.card { display: block; text-decoration: none; color: inherit; }
 /* read-aloud: the button shows it heard the tap while the word is spoken */
 .speaking { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
 .speaking svg { color: #fff !important; }
+
+/* Redewendungen */
+.ico.idi { font: 700 24px/1 var(--serif); }
+.card.rcard.idiom summary b { font-family: var(--serif); font-weight: 600; font-size: 19px; line-height: 1.3; }
+.idi-en { font-size: 15px; line-height: 1.45; color: var(--ink-2); margin: 0 0 12px; }
+.idi-en span { display: block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+.card.rcard.idiom .link-btn { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+.card.rcard.idiom .link-btn svg { width: 17px; height: 17px; }
+.idi-after { margin-top: 16px; }
+.idi-after p { margin: 0 0 8px; line-height: 1.45; }
+.idi-de { display: flex; align-items: center; gap: 10px; font: 600 19px/1.3 var(--serif); }
+.idi-de b { flex: 1; font-weight: 600; }
+.idi-de .say-btn { width: 38px; height: 38px; flex: none; border-radius: 50%; border: 0; background: var(--accent-soft); color: var(--accent); display: inline-grid; place-items: center; }
+.idi-de .say-btn svg { width: 18px; height: 18px; }
+.link-btn.speaking { background: none !important; color: var(--accent) !important; border-color: transparent !important; }
+.link-btn.speaking svg { color: var(--accent) !important; }
+.speaking svg { animation: say-pulse .9s ease-in-out infinite; }
+@keyframes say-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .speaking svg { animation: none; } }

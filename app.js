@@ -799,14 +799,16 @@ async function renderPractice() {
     const c = practiceCounts();
     const st = streak(), td = stats.days[today()] || 0;
   backTo = '#/ueben';
-  const mix = ['bedeutung', 'luecken', 'artikel', 'regeln-quiz'].filter(k => k !== 'artikel' || c.nouns).filter(k => k === 'regeln-quiz' || c.meaning)[new Date().getDate() % 4] || 'regeln-quiz';
+  const mixes = ['bedeutung', 'luecken', 'artikel', 'regeln-quiz', 'redewendungen-quiz'].filter(k => k !== 'artikel' || c.nouns).filter(k => /quiz/.test(k) || c.meaning);
+  const mix = mixes[new Date().getDate() % mixes.length] || 'regeln-quiz';
   const daily = c.due ? 'karten' : mix;
   view.innerHTML = `<div class="head"><h1 class="page-title">Üben, <em>jeden Tag ein bisschen.</em></h1>
     <p class="page-sub">${td ? `Heute ${td} ${td === 1 ? 'Aufgabe' : 'Aufgaben'} geübt` : 'Heute noch nicht geübt'}${st > 1 ? ` · ${st} Tage in Folge` : ''}</p></div>
     <button class="card today" data-go="${daily}"><div><h2>Heute üben</h2><p>${c.due ? 'Deine Karteikarten sind dran' : 'Eine gemischte Runde'}</p></div><span class="go-pill">Los</span></button>
     <div class="lbl" style="margin-top:22px">Oder selbst wählen</div>
     <button class="card mode" data-go="woerter"><span class="ico cards">${ICON.cards}</span><div><h2>Wörter</h2><p>Karteikarten, Bedeutung, Lückentext, eigener Satz</p></div><span class="chev">${ICON.chev}</span></button>
-    <button class="card mode" data-go="grammatik"><span class="ico tricks">der</span><div><h2>Grammatik</h2><p>Artikel, Formen, Satzbau wie USADO und je … desto</p></div><span class="chev">${ICON.chev}</span></button>`;
+    <button class="card mode" data-go="grammatik"><span class="ico tricks">der</span><div><h2>Grammatik</h2><p>Artikel, Formen, Satzbau wie USADO und je … desto</p></div><span class="chev">${ICON.chev}</span></button>
+    <button class="card mode" data-go="redewendungen"><span class="ico tricks idi">„“</span><div><h2>Redewendungen</h2><p>Da haben wir den Salat! Bedeutung, Englisch, üben</p></div><span class="chev">${ICON.chev}</span></button>`;
   $$('[data-go]').forEach(b => b.onclick = () => go('#/ueben/' + b.dataset.go));
   hydrate();
 }
@@ -868,6 +870,8 @@ async function startSession(kind) {
   if (kind === 'woerter') return wordsPage();
   if (kind === 'regeln' || kind === 'grammatik') return rulesPage();
   if (kind === 'regeln-quiz') return rulesQuiz();
+  if (kind === 'redewendungen') return idiomsPage();
+  if (kind === 'redewendungen-quiz') return idiomQuiz();
   if (kind.startsWith('regeln-')) return rulesQuiz(kind.slice(7));
   go('#/ueben');
 }
@@ -1290,6 +1294,72 @@ function rulesQuiz(only) {
       $$('.option').forEach(o => { o.disabled = true; if (opts[+o.dataset.i].ok) o.classList.add('right'); });
       if (!ok) b.classList.add('wrong'); else right++;
       $('#after').innerHTML = `<div class="rule-why">${it.why ? `<b>${esc(it.why)}</b>` : `<b>${esc(it.r.name)}:</b> ${esc(it.r.rule)}`}</div><div class="btn-row"><button class="btn primary wide" id="next">Weiter</button></div>`;
+      $('#next').onclick = () => { idx++; show(); };
+    });
+  };
+  show();
+}
+
+
+// --- Redewendungen: browse by group, then a mixed round (meaning, fill in, which idiom fits) ---
+const IDS = () => window.IDIOMS || [];
+let idiomMiss = store.get('idiomMiss', {});
+function idiomsPage() {
+  backTo = '#/ueben/redewendungen';
+  const card = (x, i) => `<details class="card rcard idiom"><summary><span><b lang="de">${esc(x.de)}</b><small>${esc(x.m)}</small></span>${ICON.chev}</summary>
+      <p class="rule-text">${esc(x.m)}</p>
+      <p class="ex">${esc(x.ex)}</p>
+      <p class="idi-en"><span>Englisch</span>${esc(x.en)}</p>
+      ${x.note ? `<p class="rule-tip">${esc(x.note)}</p>` : ''}
+      <button class="link-btn" data-say="${i}">${ICON.speak}Anhören</button></details>`;
+  view.innerHTML = `<div class="session-top"><button class="round" id="quit" aria-label="Zurück">${ICON.x}</button><div class="progress" style="visibility:hidden"></div></div>
+    <div class="head"><h1 class="page-title">Redewendungen</h1><p class="page-sub">Tipp auf eine Redewendung: Bedeutung, Beispiel, Englisch.</p></div>
+    <button class="btn primary wide" id="all">Redewendungen üben</button>
+    ${window.IDIOM_GROUPS.map((g, gi) => `<div class="lbl" style="margin-top:22px">${esc(g)}</div>${IDS().map((x, i) => x.g === gi ? card(x, i) : '').join('')}`).join('')}`;
+  $('#quit').onclick = () => go('#/ueben');
+  $('#all').onclick = () => go('#/ueben/redewendungen-quiz');
+  $$('[data-say]').forEach(b => b.onclick = () => speak(IDS()[+b.dataset.say].de, b));
+}
+function idiomQuiz() {
+  const hash = location.hash, all = IDS();
+  const others = (x, n) => shuffle(all.filter(y => y.s !== x.s)).slice(0, n);
+  // the ones she got wrong come back first, then the rest at random
+  const order = shuffle(all.slice()).sort((a, b) => (idiomMiss[b.de] || 0) - (idiomMiss[a.de] || 0));
+  const picked = order.slice(0, 10).map((x, i) => {
+    const kinds = ['bed', 'rev'].concat(x.k ? ['gap', 'gap'] : []);
+    const kind = kinds[(i + Math.floor(Math.random() * kinds.length)) % kinds.length];
+    if (kind === 'gap') return { x, eyebrow: 'Ergänze die Redewendung', q: esc(x.de).replace(esc(x.k), '<span class="gap-line">___</span>'), opts: [x.k, ...x.d] };
+    if (kind === 'rev') return { x, eyebrow: 'Was sagt man dazu?', q: esc(x.m), opts: [x.de, ...others(x, 3).map(y => y.de)] };
+    return { x, eyebrow: 'Was bedeutet das?', q: `<span lang="de">${esc(x.de)}</span>`, opts: [x.m, ...others(x, 3).map(y => y.m)] };
+  });
+  let idx = 0, right = 0;
+  const show = () => {
+    if (location.hash !== hash) return;
+    const it = picked[idx];
+    if (!it) return doneScreen(right === picked.length ? 'Alles richtig' : 'Runde geschafft', `<div class="stat-row"><div><b>${right} / ${picked.length}</b><span>richtig</span></div></div>`, idiomQuiz);
+    const opts = shuffle(it.opts.map((t, i) => ({ t, ok: i === 0 })));
+    view.innerHTML = sessionTop(idx, picked.length) + `
+      <div class="card ex-card">
+        <div class="eyebrow">${it.eyebrow}</div>
+        <p class="ex-def">${it.q}</p>
+        <div class="options">${opts.map((o, i) => `<button class="option" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>
+        <div id="after" aria-live="polite"></div>
+      </div>`;
+    bindQuit();
+    let answered = false;
+    $$('.option').forEach(b => b.onclick = () => {
+      if (answered) return; answered = true;
+      const ok = opts[+b.dataset.i].ok, x = it.x;
+      countPractice();
+      $$('.option').forEach(o => { o.disabled = true; if (opts[+o.dataset.i].ok) o.classList.add('right'); });
+      if (!ok) { b.classList.add('wrong'); idiomMiss[x.de] = (idiomMiss[x.de] || 0) + 2; }
+      else { right++; if (idiomMiss[x.de]) idiomMiss[x.de]--; if (!idiomMiss[x.de]) delete idiomMiss[x.de]; }
+      store.set('idiomMiss', idiomMiss);
+      autoSay(x.de);
+      $('#after').innerHTML = `<div class="idi-after"><p class="idi-de"><b lang="de">${esc(x.de)}</b><button class="say-btn" id="isay" aria-label="Vorlesen">${ICON.speak}</button></p>
+          <p>${esc(x.m)}</p><p class="ex">${esc(x.ex)}</p><p class="idi-en"><span>Englisch</span>${esc(x.en)}</p></div>
+        <div class="btn-row"><button class="btn primary wide" id="next">Weiter</button></div>`;
+      $('#isay').onclick = ev => speak(x.de, ev.currentTarget);
       $('#next').onclick = () => { idx++; show(); };
     });
   };
